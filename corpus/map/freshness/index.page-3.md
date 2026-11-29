@@ -2,10 +2,6 @@
 
 Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 
-- [cherryhq/cherry-studio](../repos/cherryhq/cherry-studio.md) [coverage: partial]
-- [choeng-rayu/rayu-cli](../repos/choeng-rayu/rayu-cli.md) [coverage: partial]
-- [choiyounggi/cliclaw](../repos/choiyounggi/cliclaw.md) [coverage: partial]
-- [civai-technologies/cursor-agent](../repos/civai-technologies/cursor-agent.md) [coverage: partial]
 - [clarisseio/python-agents](../repos/clarisseio/python-agents.md) [coverage: partial]
 - [clawplays/ospec](../repos/clawplays/ospec.md) [coverage: partial]
 - [cline/cline](../repos/cline/cline.md) [coverage: partial]
@@ -133,8 +129,11 @@ Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 - [hkuds/deepcode](../repos/hkuds/deepcode.md) [coverage: partial]
 - [hoangsonww/forge-agentic-coding-cli](../repos/hoangsonww/forge-agentic-coding-cli.md) [coverage: partial]
 - [honeydew-ai/honeydew-ai-coding-agents-plugins](../repos/honeydew-ai/honeydew-ai-coding-agents-plugins.md) [coverage: complete]
+- [huggingface/tau](../repos/huggingface/tau.md) [coverage: complete]
+- [human-agent-society/coral](../repos/human-agent-society/coral.md) [coverage: partial]
+- [humanlayer/humanlayer](../repos/humanlayer/humanlayer.md) [coverage: partial]
 
-## refresh-failed (72)
+## refresh-failed (73)
 
 - [0xpayne/gpt-migrate](../repos/0xpayne/gpt-migrate.md) -- FetchFailed
 - [airtai/fastagency](../repos/airtai/fastagency.md) -- FetchFailed
@@ -172,6 +171,7 @@ Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 - [hams-ollo/project-s.o.c.r.a.t.e.s.](../repos/hams-ollo/project-s.o.c.r.a.t.e.s..md) -- FetchFailed
 - [haseeb-heaven/code-interpreter](../repos/haseeb-heaven/code-interpreter.md) -- FetchFailed
 - [hexmammamia74/cursor-ai-pro-download-2026](../repos/hexmammamia74/cursor-ai-pro-download-2026.md) -- FetchFailed
+- [hotovo/aider-desk](../repos/hotovo/aider-desk.md) -- FetchFailed [coverage: partial]
 - [joaomdmoura/crewai](../repos/joaomdmoura/crewai.md) -- FetchFailed
 - [laris-co/multi-agent-workflow-kit](../repos/laris-co/multi-agent-workflow-kit.md) -- FetchFailed
 - [launsion-boop/echocoding](../repos/launsion-boop/echocoding.md) -- FetchFailed

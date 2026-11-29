@@ -1,9 +1,9 @@
 # human-agent-society/coral
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: none recorded
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 0123dfb939b3 @ c9eb36b50c78ec1e
+Latest snapshot: commit 0123dfb939b3 @ 30c64098a03f5c24
 
 ## Summary (orientation draft, not independently verified)
 

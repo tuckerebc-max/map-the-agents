@@ -5,7 +5,7 @@ Known-dossier source depth (distinct from freshness -- a current commit is not c
 
 Status counts: discovered=21, snapshotted=4, distilled=990, blocked=63
 
-Freshness counts: current=766, pending=25, stale=215, refresh-failed=72
+Freshness counts: current=762, pending=25, stale=218, refresh-failed=73
 
 Identity: 34 repo(s) carry a verified GitHub rename lineage (see their repo pages).
 
@@ -135,9 +135,9 @@ Full index: [freshness/index.md](freshness/index.md).
 - [almanaccode/codealmanac](repos/almanaccode/codealmanac.md): stale (stale)
 - [almogdepaz/wolfpack](repos/almogdepaz/wolfpack.md): stale (stale)
 - [alpbahadur/49agents](repos/alpbahadur/49agents.md): refresh-failed (FetchFailed)
-- ... 267 more; see freshness/index.md
+- ... 271 more; see freshness/index.md
 
 ## Directory
 
 Full index: [directory/index.md](directory/index.md).
-Catalog-evidence entries (no-repo included): 1423 (published=893, backing=1347, pages=250).
+Catalog-evidence entries (no-repo included): 1423 (published=893, backing=1347, pages=275).

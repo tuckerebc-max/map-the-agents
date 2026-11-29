@@ -2,10 +2,6 @@
 
 Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3.md)
 
-- [openhands/openhands](../repos/openhands/openhands.md) [coverage: partial]
-- [openhands/tom-swe](../repos/openhands/tom-swe.md) [coverage: complete]
-- [openinterpreter/openinterpreter](../repos/openinterpreter/openinterpreter.md) [coverage: partial]
-- [openmainframeproject/zorow](../repos/openmainframeproject/zorow.md) [coverage: complete]
 - [opensource03/harnss](../repos/opensource03/harnss.md) [coverage: partial]
 - [oracle-devrel/oracle-ai-developer-hub](../repos/oracle-devrel/oracle-ai-developer-hub.md) [coverage: partial]
 - [orionstarai/easycode](../repos/orionstarai/easycode.md) [coverage: partial]
@@ -370,7 +366,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [wuke123222/omnicode-agent](../repos/wuke123222/omnicode-agent.md)
 - [xerv-org/swades-agent](../repos/xerv-org/swades-agent.md)
 
-## stale (215)
+## stale (218)
 
 - [agentsmesh/agentsmesh](../repos/agentsmesh/agentsmesh.md) [coverage: partial]
 - [agnusdei1207/opencode-orchestrator](../repos/agnusdei1207/opencode-orchestrator.md) [coverage: partial]
@@ -456,3 +452,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [charmbracelet/crush](../repos/charmbracelet/crush.md) [coverage: partial]
 - [charmbracelet/fantasy](../repos/charmbracelet/fantasy.md) [coverage: complete]
 - [chaterm/chaterm](../repos/chaterm/chaterm.md) [coverage: partial]
+- [cherryhq/cherry-studio](../repos/cherryhq/cherry-studio.md) [coverage: partial]
+- [choeng-rayu/rayu-cli](../repos/choeng-rayu/rayu-cli.md) [coverage: partial]
+- [choiyounggi/cliclaw](../repos/choiyounggi/cliclaw.md) [coverage: partial]
+- [civai-technologies/cursor-agent](../repos/civai-technologies/cursor-agent.md) [coverage: partial]

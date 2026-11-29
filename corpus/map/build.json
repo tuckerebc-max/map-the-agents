@@ -1,7 +1,7 @@
 {
   "aliases_digest": "45e794f274843c5f03caf97be1960e30b6020bae012b4f1e02ea7024db0d96f2",
-  "catalog_digest": "94337eb2d3399b7005e042e48ab47c6ed604dc10b1f46085f004f3f1c16e5304",
-  "directory_digest": "8744582b89aac74c33ce120d69a657b3c616f0fb7e2b9860266ea01da15cdba4",
+  "catalog_digest": "03ec215bb0141ce39e45f7c90239d7674fef0f8d6ad663c55c299de2721bd24f",
+  "directory_digest": "9d66c636a9672d821349143d90cadc070f3ea23c0b6ecf1dfe160cdf52944648",
   "file_repos": {
     "map/repos/0xpayne/gpt-migrate.detail.md": "0xpayne/gpt-migrate",
     "map/repos/0xpayne/gpt-migrate.md": "0xpayne/gpt-migrate",
@@ -31279,10 +31279,15 @@
         "agent"
       ],
       "dossier": "wiki/dossiers/hotovo/aider-desk/cb7ee89bf2131d4006eae69c96c5f7121346a1d8/81767ba6a21ef502.json",
-      "freshness": "current",
+      "freshness": "refresh-failed",
       "indexed_commit": "cb7ee89bf2131d4006eae69c96c5f7121346a1d8",
       "indexed_operation_id": "op_c3b68b30a908496abe5ab36586526291",
       "indexed_snapshot_id": "81767ba6a21ef502",
+      "last_error": {
+        "code": "FetchFailed",
+        "locator": "https://github.com/hotovo/aider-desk",
+        "message": "redirect-refused http-301: https://api.github.com/repos/hotovo/aider-desk"
+      },
       "latest_commit": "cb7ee89bf2131d4006eae69c96c5f7121346a1d8",
       "latest_snapshot": {
         "commit": "cb7ee89bf2131d4006eae69c96c5f7121346a1d8",
@@ -31357,6 +31362,7 @@
       "owner": "huangd1999",
       "projects": [],
       "repo": "agentcoder",
+      "repository_id": 774779660,
       "sources": [
         {
           "catalog": "alltheagents.org-backing",
@@ -31388,19 +31394,19 @@
         "agent"
       ],
       "dossier": "wiki/dossiers/huggingface/tau/a8f18e7bc645d09d47d40b21bc602df97f2579fd/e787110266cc3f66.json",
-      "freshness": "current",
+      "freshness": "stale",
       "indexed_commit": "a8f18e7bc645d09d47d40b21bc602df97f2579fd",
       "indexed_operation_id": "op_18b90764f3294c6782d35304782d4e19",
       "indexed_snapshot_id": "e787110266cc3f66",
-      "latest_commit": "a8f18e7bc645d09d47d40b21bc602df97f2579fd",
+      "latest_commit": "775ed0519edab1ebedd340a1819940a2d98fc889",
       "latest_snapshot": {
-        "commit": "a8f18e7bc645d09d47d40b21bc602df97f2579fd",
-        "dir": "sources/github/huggingface/tau/a8f18e7bc645d09d47d40b21bc602df97f2579fd/e787110266cc3f66",
-        "package": "sources/github/huggingface/tau/a8f18e7bc645d09d47d40b21bc602df97f2579fd/e787110266cc3f66/manifest.json",
-        "snapshot": "sources/github/huggingface/tau/a8f18e7bc645d09d47d40b21bc602df97f2579fd/e787110266cc3f66/snapshot.json",
-        "snapshot_id": "e787110266cc3f66"
+        "commit": "775ed0519edab1ebedd340a1819940a2d98fc889",
+        "dir": "sources/github/huggingface/tau/775ed0519edab1ebedd340a1819940a2d98fc889/3e3f60f671d4c709",
+        "package": "sources/github/huggingface/tau/775ed0519edab1ebedd340a1819940a2d98fc889/3e3f60f671d4c709/manifest.json",
+        "snapshot": "sources/github/huggingface/tau/775ed0519edab1ebedd340a1819940a2d98fc889/3e3f60f671d4c709/snapshot.json",
+        "snapshot_id": "3e3f60f671d4c709"
       },
-      "latest_snapshot_id": "e787110266cc3f66",
+      "latest_snapshot_id": "3e3f60f671d4c709",
       "origins": [
         "alltheagents.org-backing"
       ],
@@ -31436,6 +31442,14 @@
           "package": "sources/github/huggingface/tau/a8f18e7bc645d09d47d40b21bc602df97f2579fd/e787110266cc3f66/manifest.json",
           "snapshot": "sources/github/huggingface/tau/a8f18e7bc645d09d47d40b21bc602df97f2579fd/e787110266cc3f66/snapshot.json",
           "snapshot_id": "e787110266cc3f66"
+        },
+        {
+          "commit": "775ed0519edab1ebedd340a1819940a2d98fc889",
+          "dir": "sources/github/huggingface/tau/775ed0519edab1ebedd340a1819940a2d98fc889/3e3f60f671d4c709",
+          "kind": "snapshot",
+          "package": "sources/github/huggingface/tau/775ed0519edab1ebedd340a1819940a2d98fc889/3e3f60f671d4c709/manifest.json",
+          "snapshot": "sources/github/huggingface/tau/775ed0519edab1ebedd340a1819940a2d98fc889/3e3f60f671d4c709/snapshot.json",
+          "snapshot_id": "3e3f60f671d4c709"
         }
       ],
       "status": "distilled",
@@ -31445,19 +31459,19 @@
       "claims": 17,
       "classes": [],
       "dossier": "wiki/dossiers/human-agent-society/coral/0123dfb939b35228cf2c1fde224cd0561e727408/c9eb36b50c78ec1e.json",
-      "freshness": "current",
+      "freshness": "stale",
       "indexed_commit": "0123dfb939b35228cf2c1fde224cd0561e727408",
       "indexed_operation_id": "op_2af64d625b21474f9bb084aa88c1dd00",
       "indexed_snapshot_id": "c9eb36b50c78ec1e",
       "latest_commit": "0123dfb939b35228cf2c1fde224cd0561e727408",
       "latest_snapshot": {
         "commit": "0123dfb939b35228cf2c1fde224cd0561e727408",
-        "dir": "sources/github/human-agent-society/coral/0123dfb939b35228cf2c1fde224cd0561e727408/c9eb36b50c78ec1e",
-        "package": "sources/github/human-agent-society/coral/0123dfb939b35228cf2c1fde224cd0561e727408/c9eb36b50c78ec1e/manifest.json",
-        "snapshot": "sources/github/human-agent-society/coral/0123dfb939b35228cf2c1fde224cd0561e727408/c9eb36b50c78ec1e/snapshot.json",
-        "snapshot_id": "c9eb36b50c78ec1e"
+        "dir": "sources/github/human-agent-society/coral/0123dfb939b35228cf2c1fde224cd0561e727408/30c64098a03f5c24",
+        "package": "sources/github/human-agent-society/coral/0123dfb939b35228cf2c1fde224cd0561e727408/30c64098a03f5c24/manifest.json",
+        "snapshot": "sources/github/human-agent-society/coral/0123dfb939b35228cf2c1fde224cd0561e727408/30c64098a03f5c24/snapshot.json",
+        "snapshot_id": "30c64098a03f5c24"
       },
-      "latest_snapshot_id": "c9eb36b50c78ec1e",
+      "latest_snapshot_id": "30c64098a03f5c24",
       "origins": [
         "alltheagents.org-backing"
       ],
@@ -31485,6 +31499,14 @@
           "package": "sources/github/human-agent-society/coral/0123dfb939b35228cf2c1fde224cd0561e727408/c9eb36b50c78ec1e/manifest.json",
           "snapshot": "sources/github/human-agent-society/coral/0123dfb939b35228cf2c1fde224cd0561e727408/c9eb36b50c78ec1e/snapshot.json",
           "snapshot_id": "c9eb36b50c78ec1e"
+        },
+        {
+          "commit": "0123dfb939b35228cf2c1fde224cd0561e727408",
+          "dir": "sources/github/human-agent-society/coral/0123dfb939b35228cf2c1fde224cd0561e727408/30c64098a03f5c24",
+          "kind": "snapshot",
+          "package": "sources/github/human-agent-society/coral/0123dfb939b35228cf2c1fde224cd0561e727408/30c64098a03f5c24/manifest.json",
+          "snapshot": "sources/github/human-agent-society/coral/0123dfb939b35228cf2c1fde224cd0561e727408/30c64098a03f5c24/snapshot.json",
+          "snapshot_id": "30c64098a03f5c24"
         }
       ],
       "status": "distilled",
@@ -31496,19 +31518,19 @@
         "agent"
       ],
       "dossier": "wiki/dossiers/humanlayer/humanlayer/99abe673498cf8bdcd5f989aebe9406a27185b3b/847cd17b149ba4c3.json",
-      "freshness": "current",
+      "freshness": "stale",
       "indexed_commit": "99abe673498cf8bdcd5f989aebe9406a27185b3b",
       "indexed_operation_id": "op_f17f8df65a784acd8e20fdd27adb5041",
       "indexed_snapshot_id": "847cd17b149ba4c3",
-      "latest_commit": "99abe673498cf8bdcd5f989aebe9406a27185b3b",
+      "latest_commit": "fb899cd8cba767f0392708efc20d00938dec6a87",
       "latest_snapshot": {
-        "commit": "99abe673498cf8bdcd5f989aebe9406a27185b3b",
-        "dir": "sources/github/humanlayer/humanlayer/99abe673498cf8bdcd5f989aebe9406a27185b3b/847cd17b149ba4c3",
-        "package": "sources/github/humanlayer/humanlayer/99abe673498cf8bdcd5f989aebe9406a27185b3b/847cd17b149ba4c3/manifest.json",
-        "snapshot": "sources/github/humanlayer/humanlayer/99abe673498cf8bdcd5f989aebe9406a27185b3b/847cd17b149ba4c3/snapshot.json",
-        "snapshot_id": "847cd17b149ba4c3"
+        "commit": "fb899cd8cba767f0392708efc20d00938dec6a87",
+        "dir": "sources/github/humanlayer/humanlayer/fb899cd8cba767f0392708efc20d00938dec6a87/25f3727ba3fcc418",
+        "package": "sources/github/humanlayer/humanlayer/fb899cd8cba767f0392708efc20d00938dec6a87/25f3727ba3fcc418/manifest.json",
+        "snapshot": "sources/github/humanlayer/humanlayer/fb899cd8cba767f0392708efc20d00938dec6a87/25f3727ba3fcc418/snapshot.json",
+        "snapshot_id": "25f3727ba3fcc418"
       },
-      "latest_snapshot_id": "847cd17b149ba4c3",
+      "latest_snapshot_id": "25f3727ba3fcc418",
       "origins": [
         "alltheagents.org-backing"
       ],
@@ -31544,6 +31566,14 @@
           "package": "sources/github/humanlayer/humanlayer/99abe673498cf8bdcd5f989aebe9406a27185b3b/847cd17b149ba4c3/manifest.json",
           "snapshot": "sources/github/humanlayer/humanlayer/99abe673498cf8bdcd5f989aebe9406a27185b3b/847cd17b149ba4c3/snapshot.json",
           "snapshot_id": "847cd17b149ba4c3"
+        },
+        {
+          "commit": "fb899cd8cba767f0392708efc20d00938dec6a87",
+          "dir": "sources/github/humanlayer/humanlayer/fb899cd8cba767f0392708efc20d00938dec6a87/25f3727ba3fcc418",
+          "kind": "snapshot",
+          "package": "sources/github/humanlayer/humanlayer/fb899cd8cba767f0392708efc20d00938dec6a87/25f3727ba3fcc418/manifest.json",
+          "snapshot": "sources/github/humanlayer/humanlayer/fb899cd8cba767f0392708efc20d00938dec6a87/25f3727ba3fcc418/snapshot.json",
+          "snapshot_id": "25f3727ba3fcc418"
         }
       ],
       "status": "distilled",

@@ -1,9 +1,9 @@
 # humanlayer/humanlayer
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: agent
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 99abe673498c @ 847cd17b149ba4c3
+Latest snapshot: commit fb899cd8cba7 @ 25f3727ba3fcc418
 
 ## Summary (orientation draft, not independently verified)
 

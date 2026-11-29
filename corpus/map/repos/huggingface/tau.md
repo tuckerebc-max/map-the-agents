@@ -1,9 +1,9 @@
 # huggingface/tau
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: agent
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit a8f18e7bc645 @ e787110266cc3f66
+Latest snapshot: commit 775ed0519eda @ 3e3f60f671d4c709
 
 ## Summary (orientation draft, not independently verified)
 

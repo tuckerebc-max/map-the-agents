@@ -111,6 +111,7 @@
 - [chatgpt-vscode](../entries/chatgpt-vscode-a56a1fe5d5.md)
 - [cherry-studio](../entries/cherry-studio-debe5096be.md)
 - [claude-code-merge-queue](../entries/claude-code-merge-queue-52bc0b66c6.md)
+- [claude-code-multi-agent](../entries/claude-code-multi-agent-cb55914b6f.md)
 - [claude-code-skeleton](../entries/claude-code-skeleton-19304317c3.md)
 - [claude-code-tools](../entries/claude-code-tools-657313a770.md)
 - [claude-html-test](../entries/claude-html-test-dfaa817a91.md)

@@ -8,7 +8,7 @@ Page 1 of 3. [First page](index.md) | [Next](index.page-2.md)
 
 Current means the dossier matches the latest locally collected snapshot. A lookup does not check upstream HEAD. Freshness does not measure evidence depth; see `coverage` for that.
 
-## current (766)
+## current (762)
 
 - [101dotxyz/gpteam](../repos/101dotxyz/gpteam.md) [coverage: complete]
 - [1jehuang/jcode](../repos/1jehuang/jcode.md) [coverage: partial]
@@ -188,11 +188,7 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [hhw-zhou/llm4mol](../repos/hhw-zhou/llm4mol.md) [coverage: complete]
 - [hofstadter-io/hof](../repos/hofstadter-io/hof.md) [coverage: complete]
 - [holasoymalva/deepseek-cli](../repos/holasoymalva/deepseek-cli.md) [coverage: complete]
-- [hotovo/aider-desk](../repos/hotovo/aider-desk.md) [coverage: partial]
 - [huangd1999/agentcoder](../repos/huangd1999/agentcoder.md) [coverage: complete]
-- [huggingface/tau](../repos/huggingface/tau.md) [coverage: complete]
-- [human-agent-society/coral](../repos/human-agent-society/coral.md) [coverage: partial]
-- [humanlayer/humanlayer](../repos/humanlayer/humanlayer.md) [coverage: partial]
 - [humanstack/vibe-coding-template](../repos/humanstack/vibe-coding-template.md) [coverage: complete]
 - [husnainpk/symdex](../repos/husnainpk/symdex.md) [coverage: complete]
 - [husu/loom](../repos/husu/loom.md) [coverage: complete]
@@ -437,3 +433,7 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [openbmb/repoagent](../repos/openbmb/repoagent.md) [coverage: partial]
 - [openchamber/openchamber](../repos/openchamber/openchamber.md) [coverage: partial]
 - [opendev-to/opendev](../repos/opendev-to/opendev.md) [coverage: partial]
+- [openhands/openhands](../repos/openhands/openhands.md) [coverage: partial]
+- [openhands/tom-swe](../repos/openhands/tom-swe.md) [coverage: complete]
+- [openinterpreter/openinterpreter](../repos/openinterpreter/openinterpreter.md) [coverage: partial]
+- [openmainframeproject/zorow](../repos/openmainframeproject/zorow.md) [coverage: complete]

@@ -1,9 +1,10 @@
 # hotovo/aider-desk
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: refresh-failed
 Catalog classes: agent
 Origins: alltheagents.org-backing - Projects: none
 Latest snapshot: commit cb7ee89bf213 @ 81767ba6a21ef502
+Last collection error: FetchFailed: redirect-refused http-301: https://api.github.com/repos/hotovo/aider-desk
 
 ## Summary (orientation draft, not independently verified)
 

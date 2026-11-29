@@ -91,11 +91,11 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [hofstadter-io/hof](../repos/hofstadter-io/hof.md) -- status=distilled, freshness=current
 - [holasoymalva/deepseek-cli](../repos/holasoymalva/deepseek-cli.md) -- status=distilled, freshness=current
 - [honeydew-ai/honeydew-ai-coding-agents-plugins](../repos/honeydew-ai/honeydew-ai-coding-agents-plugins.md) -- status=distilled, freshness=stale
-- [hotovo/aider-desk](../repos/hotovo/aider-desk.md) -- status=distilled, freshness=current
+- [hotovo/aider-desk](../repos/hotovo/aider-desk.md) -- status=distilled, freshness=refresh-failed
 - [huangd1999/agentcoder](../repos/huangd1999/agentcoder.md) -- status=distilled, freshness=current
-- [huggingface/tau](../repos/huggingface/tau.md) -- status=distilled, freshness=current
-- [human-agent-society/coral](../repos/human-agent-society/coral.md) -- status=distilled, freshness=current
-- [humanlayer/humanlayer](../repos/humanlayer/humanlayer.md) -- status=distilled, freshness=current
+- [huggingface/tau](../repos/huggingface/tau.md) -- status=distilled, freshness=stale
+- [human-agent-society/coral](../repos/human-agent-society/coral.md) -- status=distilled, freshness=stale
+- [humanlayer/humanlayer](../repos/humanlayer/humanlayer.md) -- status=distilled, freshness=stale
 - [humanstack/vibe-coding-template](../repos/humanstack/vibe-coding-template.md) -- status=distilled, freshness=current
 - [husnainpk/symdex](../repos/husnainpk/symdex.md) -- status=distilled, freshness=current
 - [husu/loom](../repos/husu/loom.md) -- status=distilled, freshness=current

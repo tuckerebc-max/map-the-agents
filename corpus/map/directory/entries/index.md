@@ -255,31 +255,31 @@ Page 1 of 5. [First page](index.md) | [Next](index.page-2.md)
 - [Canva Code (`canva-code`)](canva-code-14f1c66f2a.md) -- backing+pages
 - [carrycode (`carrycode`)](carrycode-44cf069857.md) -- published+backing+pages
 - [Cartlis (`cartlis`)](cartlis-b42ca4efc7.md) -- backing+pages
-- [cascadeflow (`cascadeflow`)](cascadeflow-3a559be66e.md) -- backing-only
-- [Catnip (`catnip`)](catnip-eb1b94cfd6.md) -- published+backing
-- [CatPaw (`catpaw`)](catpaw-9b3f33d40f.md) -- published+backing
-- [caveman-code (`caveman-code`)](caveman-code-0530562837.md) -- published+backing
-- [cavemem (`cavemem`)](cavemem-725057beda.md) -- backing-only
-- [Celebrimbot (`celebrimbot`)](celebrimbot-4637ad2a11.md) -- published+backing
-- [cersei (`cersei`)](cersei-557ae9fcd0.md) -- published+backing
-- [ChainlessChain IDE Bridge (`chainlesschain-ide-bridge`)](chainlesschain-ide-bridge-2bf7e91340.md) -- published+backing
-- [Chamberlain_Multimodal_Multiagent_Chatbot (`chamberlain-multimodal-multiagent-chatbot`)](chamberlain-multimodal-multiagent-chatbot-00e974f31b.md) -- backing-only
-- [Charlie Labs (`charlie-labs`)](charlie-labs-4502c20eeb.md) -- published+backing
-- [ChartGPT (`chartgpt`)](chartgpt-03323b1877.md) -- backing-only
-- [ChatDev (`chatdev`)](chatdev-dc8d2c750f.md) -- published+backing
-- [Chaterm (`chaterm`)](chaterm-d6a9b29328.md) -- published+backing
-- [chatgpt-vscode (`chatgpt-vscode`)](chatgpt-vscode-a56a1fe5d5.md) -- backing-only
-- [chef (`chef`)](chef-f59ac0828b.md) -- published+backing
-- [Cherry Studio (`cherry-studio`)](cherry-studio-debe5096be.md) -- backing-only
-- [Clacky (`clacky`)](clacky-feff48d00e.md) -- published+backing
-- [Claude Agent SDK (Python) (`claude-agent-sdk-python`)](claude-agent-sdk-python-dfef51e5f5.md) -- published+backing
-- [Claude Agent SDK (TypeScript) (`claude-agent-sdk-typescript`)](claude-agent-sdk-typescript-b52c0c1f60.md) -- published+backing
-- [Claude Autopilot (`claude-autopilot`)](claude-autopilot-b9479eeb3a.md) -- published+backing
-- [Claude Code (`claude-code`)](claude-code-28e1743960.md) -- published+backing
-- [claude-code-merge-queue (`claude-code-merge-queue`)](claude-code-merge-queue-52bc0b66c6.md) -- backing-only
-- [Claude-Code-Multi-Agent (`claude-code-multi-agent`)](claude-code-multi-agent-cb55914b6f.md) -- backing-only
-- [claude-code-plus (`claude-code-plus`)](claude-code-plus-1138752517.md) -- published+backing
-- [claude-code (`claude-code-skeleton`)](claude-code-skeleton-19304317c3.md) -- backing-only
+- [cascadeflow (`cascadeflow`)](cascadeflow-3a559be66e.md) -- backing+pages
+- [Catnip (`catnip`)](catnip-eb1b94cfd6.md) -- published+backing+pages
+- [CatPaw (`catpaw`)](catpaw-9b3f33d40f.md) -- published+backing+pages
+- [caveman-code (`caveman-code`)](caveman-code-0530562837.md) -- published+backing+pages
+- [cavemem (`cavemem`)](cavemem-725057beda.md) -- backing+pages
+- [Celebrimbot (`celebrimbot`)](celebrimbot-4637ad2a11.md) -- published+backing+pages
+- [cersei (`cersei`)](cersei-557ae9fcd0.md) -- published+backing+pages
+- [ChainlessChain IDE Bridge (`chainlesschain-ide-bridge`)](chainlesschain-ide-bridge-2bf7e91340.md) -- published+backing+pages
+- [Chamberlain_Multimodal_Multiagent_Chatbot (`chamberlain-multimodal-multiagent-chatbot`)](chamberlain-multimodal-multiagent-chatbot-00e974f31b.md) -- backing+pages
+- [Charlie Labs (`charlie-labs`)](charlie-labs-4502c20eeb.md) -- published+backing+pages
+- [ChartGPT (`chartgpt`)](chartgpt-03323b1877.md) -- backing+pages
+- [ChatDev (`chatdev`)](chatdev-dc8d2c750f.md) -- published+backing+pages
+- [Chaterm (`chaterm`)](chaterm-d6a9b29328.md) -- published+backing+pages
+- [chatgpt-vscode (`chatgpt-vscode`)](chatgpt-vscode-a56a1fe5d5.md) -- backing+pages
+- [chef (`chef`)](chef-f59ac0828b.md) -- published+backing+pages
+- [Cherry Studio (`cherry-studio`)](cherry-studio-debe5096be.md) -- backing+pages
+- [Clacky (`clacky`)](clacky-feff48d00e.md) -- published+backing+pages
+- [Claude Agent SDK (Python) (`claude-agent-sdk-python`)](claude-agent-sdk-python-dfef51e5f5.md) -- published+backing+pages
+- [Claude Agent SDK (TypeScript) (`claude-agent-sdk-typescript`)](claude-agent-sdk-typescript-b52c0c1f60.md) -- published+backing+pages
+- [Claude Autopilot (`claude-autopilot`)](claude-autopilot-b9479eeb3a.md) -- published+backing+pages
+- [Claude Code (`claude-code`)](claude-code-28e1743960.md) -- published+backing+pages
+- [claude-code-merge-queue (`claude-code-merge-queue`)](claude-code-merge-queue-52bc0b66c6.md) -- backing+pages
+- [Claude-Code-Multi-Agent (`claude-code-multi-agent`)](claude-code-multi-agent-cb55914b6f.md) -- backing+pages
+- [claude-code-plus (`claude-code-plus`)](claude-code-plus-1138752517.md) -- published+backing+pages
+- [claude-code (`claude-code-skeleton`)](claude-code-skeleton-19304317c3.md) -- backing+pages
 - [claude_code_sub_agents (`claude-code-sub-agents`)](claude-code-sub-agents-a64eb86355.md) -- backing-only
 - [Claude Code Tools (`claude-code-tools`)](claude-code-tools-657313a770.md) -- backing-only
 - [claude-code-viewer (`claude-code-viewer`)](claude-code-viewer-2453448258.md) -- published+backing
