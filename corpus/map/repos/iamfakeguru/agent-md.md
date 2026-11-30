@@ -1,9 +1,9 @@
 # iamfakeguru/agent-md
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: none recorded
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit ae8117e903fe @ a5409b0fff9c0932
+Latest snapshot: commit 65c6a8e8ca1b @ 63bb9ff06178a03c
 
 ## Summary (orientation draft, not independently verified)
 

@@ -2,6 +2,8 @@
 
 Page 2 of 5. [First page](index.md) | [Previous](index.md) | [Next](index.page-3.md)
 
+- [CodeAlta (`codealta`)](codealta-3092151208.md) -- published+backing
+- [codeany (`codeany`)](codeany-dc633210b8.md) -- published+backing
 - [codeassist (`codeassist`)](codeassist-0a73f164de.md) -- backing-only
 - [codebadger (`codebadger`)](codebadger-7d610dee00.md) -- backing-only
 - [codebase-argus (`codebase-argus`)](codebase-argus-58e8de5b97.md) -- published+backing
@@ -332,5 +334,3 @@ Page 2 of 5. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [h5i (`h5i`)](h5i-6d993d4705.md) -- backing-only
 - [hal-9000 (`hal-9000`)](hal-9000-be0b72f095.md) -- backing-only
 - [HALO (`halo`)](halo-a4e63bcacf.md) -- backing-only
-- [Halv (`halv`)](halv-f544d39eee.md) -- published-only
-- [handoff (`handoff`)](handoff-249215fed8.md) -- published+backing

@@ -1,9 +1,9 @@
 # hyperaiteam/clitrigger
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: multiplexer
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit d9dabe2c719d @ 2cd220238205759b
+Latest snapshot: commit 8ec414ad6e8f @ 10023cab3f57a4f3
 
 ## Summary (orientation draft, not independently verified)
 

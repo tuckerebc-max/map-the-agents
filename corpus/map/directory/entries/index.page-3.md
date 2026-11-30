@@ -2,6 +2,8 @@
 
 Page 3 of 5. [First page](index.md) | [Previous](index.page-2.md) | [Next](index.page-4.md)
 
+- [Halv (`halv`)](halv-f544d39eee.md) -- published-only
+- [handoff (`handoff`)](handoff-249215fed8.md) -- published+backing
 - [Handshake (`handshake`)](handshake-dfff30d188.md) -- published-only
 - [hapi (`hapi`)](hapi-0a98f7946d.md) -- published+backing
 - [harness-engineering-from-cc-to-ai-coding (`harness-engineering-from-cc-to-ai-coding`)](harness-engineering-from-cc-to-ai-coding-5982fd9cf5.md) -- backing-only
@@ -328,5 +330,3 @@ Page 3 of 5. [First page](index.md) | [Previous](index.page-2.md) | [Next](index
 - [openclaw-code-agent (`openclaw-code-agent`)](openclaw-code-agent-3923cac69c.md) -- published+backing
 - [OpenCode (`opencode`)](opencode-62f8e1ec09.md) -- published+backing
 - [opencode-android (`opencode-android`)](opencode-android-a9e449ec55.md) -- backing-only
-- [opencode-orchestrator (`opencode-orchestrator`)](opencode-orchestrator-3718d01eb0.md) -- backing-only
-- [opencode-plusplus (`opencode-plusplus`)](opencode-plusplus-b135259cb5.md) -- backing-only

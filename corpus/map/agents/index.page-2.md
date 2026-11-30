@@ -99,8 +99,8 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [humanstack/vibe-coding-template](../repos/humanstack/vibe-coding-template.md) -- status=distilled, freshness=current
 - [husnainpk/symdex](../repos/husnainpk/symdex.md) -- status=distilled, freshness=current
 - [husu/loom](../repos/husu/loom.md) -- status=distilled, freshness=current
-- [hyperaiteam/clitrigger](../repos/hyperaiteam/clitrigger.md) -- status=distilled, freshness=current
-- [iamfakeguru/agent-md](../repos/iamfakeguru/agent-md.md) -- status=distilled, freshness=current
+- [hyperaiteam/clitrigger](../repos/hyperaiteam/clitrigger.md) -- status=distilled, freshness=stale
+- [iamfakeguru/agent-md](../repos/iamfakeguru/agent-md.md) -- status=distilled, freshness=stale
 - [iamunbounded/devctx](../repos/iamunbounded/devctx.md) -- status=distilled, freshness=current
 - [ibm/ibm-bob-java](../repos/ibm/ibm-bob-java.md) -- status=distilled, freshness=current
 - [icebaker/nano-bots](../repos/icebaker/nano-bots.md) -- status=distilled, freshness=current

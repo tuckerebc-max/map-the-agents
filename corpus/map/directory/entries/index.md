@@ -280,30 +280,31 @@ Page 1 of 5. [First page](index.md) | [Next](index.page-2.md)
 - [Claude-Code-Multi-Agent (`claude-code-multi-agent`)](claude-code-multi-agent-cb55914b6f.md) -- backing+pages
 - [claude-code-plus (`claude-code-plus`)](claude-code-plus-1138752517.md) -- published+backing+pages
 - [claude-code (`claude-code-skeleton`)](claude-code-skeleton-19304317c3.md) -- backing+pages
-- [claude_code_sub_agents (`claude-code-sub-agents`)](claude-code-sub-agents-a64eb86355.md) -- backing-only
-- [Claude Code Tools (`claude-code-tools`)](claude-code-tools-657313a770.md) -- backing-only
-- [claude-code-viewer (`claude-code-viewer`)](claude-code-viewer-2453448258.md) -- published+backing
-- [claude_codex_bridge (`claude-codex-bridge`)](claude-codex-bridge-9d315f5fc5.md) -- published+backing
-- [Claude Engineer (`claude-engineer`)](claude-engineer-1a2f7f48a8.md) -- published+backing
-- [claude-flow (`claude-flow`)](claude-flow-e5c9870fa9.md) -- published+backing
-- [Claude-Html-Test (`claude-html-test`)](claude-html-test-dfaa817a91.md) -- backing-only
-- [claude-memory-compiler (`claude-memory-compiler`)](claude-memory-compiler-2bdfb94452.md) -- backing-only
-- [claude-northstar (`claude-northstar`)](claude-northstar-412cb1adbe.md) -- backing-only
-- [claude-orchestration (`claude-orchestration`)](claude-orchestration-11cfd64b80.md) -- backing-only
-- [Claude Squad (`claude-squad`)](claude-squad-67acc7bb84.md) -- published+backing
-- [Claude Subscription ACP Agent (`claude-subscription-acp-agent`)](claude-subscription-acp-agent-4a937becf7.md) -- published+backing
-- [claude-swarm (`claude-swarm`)](claude-swarm-11b9095d66.md) -- published+backing
-- [claudecode-orchestrator (`claudecode-orchestrator`)](claudecode-orchestrator-ce11cfba2a.md) -- backing-only
-- [claudemacs (`claudemacs`)](claudemacs-d58e855cf9.md) -- backing-only
-- [claude.vim (`claudevim`)](claudevim-1127386f3a.md) -- published+backing
-- [Claudexor (`claudexor`)](claudexor-2b64301286.md) -- published+backing
-- [Claudraband (`claudraband`)](claudraband-853186ab4d.md) -- published+backing
-- [Claurst (`claurst`)](claurst-3b24d6f8f1.md) -- published+backing
-- [Claw Code (`claw-code`)](claw-code-959f9d8922.md) -- published+backing
-- [claw-code-agent (`claw-code-agent`)](claw-code-agent-8464312501.md) -- published+backing
-- [clawcodex (`clawcodex`)](clawcodex-d7ca84ab1c.md) -- published+backing
-- [Clawde_Code (`clawde-code`)](clawde-code-a5efdff06a.md) -- backing-only
-- [clawdstrike (`clawdstrike`)](clawdstrike-ab34fbd603.md) -- backing-only
+- [claude_code_sub_agents (`claude-code-sub-agents`)](claude-code-sub-agents-a64eb86355.md) -- backing+pages
+- [Claude Code Tools (`claude-code-tools`)](claude-code-tools-657313a770.md) -- backing+pages
+- [claude-code-viewer (`claude-code-viewer`)](claude-code-viewer-2453448258.md) -- published+backing+pages
+- [claude_codex_bridge (`claude-codex-bridge`)](claude-codex-bridge-9d315f5fc5.md) -- published+backing+pages
+- [Claude Engineer (`claude-engineer`)](claude-engineer-1a2f7f48a8.md) -- published+backing+pages
+- [claude-flow (`claude-flow`)](claude-flow-e5c9870fa9.md) -- published+backing+pages
+- [Claude-Html-Test (`claude-html-test`)](claude-html-test-dfaa817a91.md) -- backing+pages
+- [claude-memory-compiler (`claude-memory-compiler`)](claude-memory-compiler-2bdfb94452.md) -- backing+pages
+- [claude-northstar (`claude-northstar`)](claude-northstar-412cb1adbe.md) -- backing+pages
+- [claude-orchestration (`claude-orchestration`)](claude-orchestration-11cfd64b80.md) -- backing+pages
+- [2389 Claude Plugins (`claude-plugins-2389`)](claude-plugins-2389-b2e1eba16a.md) -- pages-only
+- [Claude Squad (`claude-squad`)](claude-squad-67acc7bb84.md) -- published+backing+pages
+- [Claude Subscription ACP Agent (`claude-subscription-acp-agent`)](claude-subscription-acp-agent-4a937becf7.md) -- published+backing+pages
+- [claude-swarm (`claude-swarm`)](claude-swarm-11b9095d66.md) -- published+backing+pages
+- [claudecode-orchestrator (`claudecode-orchestrator`)](claudecode-orchestrator-ce11cfba2a.md) -- backing+pages
+- [claudemacs (`claudemacs`)](claudemacs-d58e855cf9.md) -- backing+pages
+- [claude.vim (`claudevim`)](claudevim-1127386f3a.md) -- published+backing+pages
+- [Claudexor (`claudexor`)](claudexor-2b64301286.md) -- published+backing+pages
+- [Claudraband (`claudraband`)](claudraband-853186ab4d.md) -- published+backing+pages
+- [Claurst (`claurst`)](claurst-3b24d6f8f1.md) -- published+backing+pages
+- [Claw Code (`claw-code`)](claw-code-959f9d8922.md) -- published+backing+pages
+- [claw-code-agent (`claw-code-agent`)](claw-code-agent-8464312501.md) -- published+backing+pages
+- [clawcodex (`clawcodex`)](clawcodex-d7ca84ab1c.md) -- published+backing+pages
+- [Clawde_Code (`clawde-code`)](clawde-code-a5efdff06a.md) -- backing+pages
+- [clawdstrike (`clawdstrike`)](clawdstrike-ab34fbd603.md) -- backing+pages
 - [CLI Agent Dock (`cli-agent-dock`)](cli-agent-dock-9adf6b0dd7.md) -- published+backing
 - [CLI Agent Orchestrator (CAO) (`cli-agent-orchestrator-cao`)](cli-agent-orchestrator-cao-a6324bebeb.md) -- published+backing
 - [cli-llm-coding (`cli-llm-coding`)](cli-llm-coding-2507787da5.md) -- backing-only
@@ -331,5 +332,3 @@ Page 1 of 5. [First page](index.md) | [Next](index.page-2.md)
 - [CodeActAgent (`codeactagent`)](codeactagent-b9323aefee.md) -- published+backing
 - [CodeAGI (`codeagi`)](codeagi-f6026b7cca.md) -- backing-only
 - [codealmanac (`codealmanac`)](codealmanac-d33cea4b20.md) -- backing-only
-- [CodeAlta (`codealta`)](codealta-3092151208.md) -- published+backing
-- [codeany (`codeany`)](codeany-dc633210b8.md) -- published+backing

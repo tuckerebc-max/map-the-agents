@@ -2,8 +2,6 @@
 
 Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3.md)
 
-- [opensource03/harnss](../repos/opensource03/harnss.md) [coverage: partial]
-- [oracle-devrel/oracle-ai-developer-hub](../repos/oracle-devrel/oracle-ai-developer-hub.md) [coverage: partial]
 - [orionstarai/easycode](../repos/orionstarai/easycode.md) [coverage: partial]
 - [oso95/codirigent](../repos/oso95/codirigent.md) [coverage: partial]
 - [ouijit/ouijit](../repos/ouijit/ouijit.md) [coverage: partial]
@@ -366,7 +364,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [wuke123222/omnicode-agent](../repos/wuke123222/omnicode-agent.md)
 - [xerv-org/swades-agent](../repos/xerv-org/swades-agent.md)
 
-## stale (218)
+## stale (220)
 
 - [agentsmesh/agentsmesh](../repos/agentsmesh/agentsmesh.md) [coverage: partial]
 - [agnusdei1207/opencode-orchestrator](../repos/agnusdei1207/opencode-orchestrator.md) [coverage: partial]
@@ -456,3 +454,5 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [choeng-rayu/rayu-cli](../repos/choeng-rayu/rayu-cli.md) [coverage: partial]
 - [choiyounggi/cliclaw](../repos/choiyounggi/cliclaw.md) [coverage: partial]
 - [civai-technologies/cursor-agent](../repos/civai-technologies/cursor-agent.md) [coverage: partial]
+- [clarisseio/python-agents](../repos/clarisseio/python-agents.md) [coverage: partial]
+- [clawplays/ospec](../repos/clawplays/ospec.md) [coverage: partial]

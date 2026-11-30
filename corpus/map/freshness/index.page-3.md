@@ -2,8 +2,6 @@
 
 Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 
-- [clarisseio/python-agents](../repos/clarisseio/python-agents.md) [coverage: partial]
-- [clawplays/ospec](../repos/clawplays/ospec.md) [coverage: partial]
 - [cline/cline](../repos/cline/cline.md) [coverage: partial]
 - [cloudflare/vibesdk](../repos/cloudflare/vibesdk.md) [coverage: partial]
 - [codeaholicguy/ai-devkit](../repos/codeaholicguy/ai-devkit.md) [coverage: partial]
@@ -132,6 +130,8 @@ Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 - [huggingface/tau](../repos/huggingface/tau.md) [coverage: complete]
 - [human-agent-society/coral](../repos/human-agent-society/coral.md) [coverage: partial]
 - [humanlayer/humanlayer](../repos/humanlayer/humanlayer.md) [coverage: partial]
+- [hyperaiteam/clitrigger](../repos/hyperaiteam/clitrigger.md) [coverage: partial]
+- [iamfakeguru/agent-md](../repos/iamfakeguru/agent-md.md) [coverage: complete]
 
 ## refresh-failed (73)
 

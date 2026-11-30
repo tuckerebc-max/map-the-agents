@@ -8,7 +8,7 @@ Page 1 of 3. [First page](index.md) | [Next](index.page-2.md)
 
 Current means the dossier matches the latest locally collected snapshot. A lookup does not check upstream HEAD. Freshness does not measure evidence depth; see `coverage` for that.
 
-## current (762)
+## current (760)
 
 - [101dotxyz/gpteam](../repos/101dotxyz/gpteam.md) [coverage: complete]
 - [1jehuang/jcode](../repos/1jehuang/jcode.md) [coverage: partial]
@@ -192,8 +192,6 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [humanstack/vibe-coding-template](../repos/humanstack/vibe-coding-template.md) [coverage: complete]
 - [husnainpk/symdex](../repos/husnainpk/symdex.md) [coverage: complete]
 - [husu/loom](../repos/husu/loom.md) [coverage: complete]
-- [hyperaiteam/clitrigger](../repos/hyperaiteam/clitrigger.md) [coverage: partial]
-- [iamfakeguru/agent-md](../repos/iamfakeguru/agent-md.md) [coverage: complete]
 - [iamunbounded/devctx](../repos/iamunbounded/devctx.md) [coverage: partial]
 - [ibm/ibm-bob-java](../repos/ibm/ibm-bob-java.md) [coverage: complete]
 - [icebaker/nano-bots](../repos/icebaker/nano-bots.md) [coverage: complete]
@@ -437,3 +435,5 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [openhands/tom-swe](../repos/openhands/tom-swe.md) [coverage: complete]
 - [openinterpreter/openinterpreter](../repos/openinterpreter/openinterpreter.md) [coverage: partial]
 - [openmainframeproject/zorow](../repos/openmainframeproject/zorow.md) [coverage: complete]
+- [opensource03/harnss](../repos/opensource03/harnss.md) [coverage: partial]
+- [oracle-devrel/oracle-ai-developer-hub](../repos/oracle-devrel/oracle-ai-developer-hub.md) [coverage: partial]

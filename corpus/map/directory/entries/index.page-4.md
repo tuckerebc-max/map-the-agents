@@ -2,6 +2,8 @@
 
 Page 4 of 5. [First page](index.md) | [Previous](index.page-3.md) | [Next](index.page-5.md)
 
+- [opencode-orchestrator (`opencode-orchestrator`)](opencode-orchestrator-3718d01eb0.md) -- backing-only
+- [opencode-plusplus (`opencode-plusplus`)](opencode-plusplus-b135259cb5.md) -- backing-only
 - [opencode-swarm (`opencode-swarm`)](opencode-swarm-7fffa3faac.md) -- backing-only
 - [OpenCode_UI (`opencode-ui`)](opencode-ui-469931bd4e.md) -- backing-only
 - [opencode.nvim (`opencodenvim`)](opencodenvim-a96493ba54.md) -- backing-only
@@ -333,5 +335,3 @@ Page 4 of 5. [First page](index.md) | [Previous](index.page-3.md) | [Next](index
 - [UltraGameStudio (`ultragamestudio`)](ultragamestudio-4b8b016e0e.md) -- published+backing
 - [umadev (`umadev`)](umadev-19c32adb29.md) -- published+backing
 - [UnodeAi (`unodeai`)](unodeai-072815024a.md) -- published+backing
-- [Unpeel (`unpeel`)](unpeel-c24f44ff8e.md) -- published+backing
-- [Untether (`untether`)](untether-b5eb0a3784.md) -- published+backing
