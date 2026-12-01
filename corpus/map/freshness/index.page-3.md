@@ -2,10 +2,6 @@
 
 Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 
-- [cline/cline](../repos/cline/cline.md) [coverage: partial]
-- [cloudflare/vibesdk](../repos/cloudflare/vibesdk.md) [coverage: partial]
-- [codeaholicguy/ai-devkit](../repos/codeaholicguy/ai-devkit.md) [coverage: partial]
-- [codealta/codealta](../repos/codealta/codealta.md) [coverage: partial]
 - [codebuffai/freebuff](../repos/codebuffai/freebuff.md) [coverage: partial]
 - [codeflash-ai/codeflash](../repos/codeflash-ai/codeflash.md) [coverage: partial]
 - [codefox-lab/codefox-cli](../repos/codefox-lab/codefox-cli.md) [coverage: partial]
@@ -132,6 +128,10 @@ Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 - [humanlayer/humanlayer](../repos/humanlayer/humanlayer.md) [coverage: partial]
 - [hyperaiteam/clitrigger](../repos/hyperaiteam/clitrigger.md) [coverage: partial]
 - [iamfakeguru/agent-md](../repos/iamfakeguru/agent-md.md) [coverage: complete]
+- [iamunbounded/devctx](../repos/iamunbounded/devctx.md) [coverage: partial]
+- [ibm/ibm-bob-java](../repos/ibm/ibm-bob-java.md) [coverage: complete]
+- [icebear0828/clio](../repos/icebear0828/clio.md) [coverage: complete]
+- [ikamensh/kodo](../repos/ikamensh/kodo.md) [coverage: partial]
 
 ## refresh-failed (73)
 

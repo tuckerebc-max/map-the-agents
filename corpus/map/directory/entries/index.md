@@ -305,30 +305,30 @@ Page 1 of 5. [First page](index.md) | [Next](index.page-2.md)
 - [clawcodex (`clawcodex`)](clawcodex-d7ca84ab1c.md) -- published+backing+pages
 - [Clawde_Code (`clawde-code`)](clawde-code-a5efdff06a.md) -- backing+pages
 - [clawdstrike (`clawdstrike`)](clawdstrike-ab34fbd603.md) -- backing+pages
-- [CLI Agent Dock (`cli-agent-dock`)](cli-agent-dock-9adf6b0dd7.md) -- published+backing
-- [CLI Agent Orchestrator (CAO) (`cli-agent-orchestrator-cao`)](cli-agent-orchestrator-cao-a6324bebeb.md) -- published+backing
-- [cli-llm-coding (`cli-llm-coding`)](cli-llm-coding-2507787da5.md) -- backing-only
-- [CLI Manager (`cli-manager`)](cli-manager-689d4cd6d2.md) -- published+backing
-- [cliclaw (`cliclaw`)](cliclaw-2ff68be93c.md) -- published+backing
-- [CliDeck (`clideck`)](clideck-5a9e5e1553.md) -- published+backing
-- [Cline (`cline`)](cline-84829dbd81.md) -- published+backing
-- [clio (`clio`)](clio-c38c694be0.md) -- published+backing
-- [CLITrigger (`clitrigger`)](clitrigger-b226cf8cfc.md) -- published+backing
-- [clodex-ide (`clodex-ide`)](clodex-ide-082b969807.md) -- published+backing
-- [cloi (`cloi`)](cloi-1181f0a25f.md) -- published+backing
-- [clu (`clu`)](clu-04361edad3.md) -- backing-only
-- [Cluely (`cluely`)](cluely-18758646e2.md) -- backing-only
-- [cmux (`cmux`)](cmux-548d4fabc5.md) -- published+backing
-- [codai (`codai`)](codai-fa535ba818.md) -- published+backing
-- [codayinid (`codayinid`)](codayinid-0106d1c88f.md) -- published+backing
-- [code-agent (`code-agent`)](code-agent-57314920a1.md) -- published+backing
-- [Code-Agent-Survey (`code-agent-survey`)](code-agent-survey-cfbd745b28.md) -- backing-only
-- [code-assistant (`code-assistant`)](code-assistant-bb67f42f1a.md) -- published+backing
-- [Code-Interpreter (`code-interpreter`)](code-interpreter-2287a5a76a.md) -- published+backing
-- [Code-Interpreter-Api (`code-interpreter-api`)](code-interpreter-api-820783a693.md) -- backing-only
-- [Code Metal (`code-metal`)](code-metal-47a4723b46.md) -- published+backing
-- [code-review (`code-review`)](code-review-717d32bb32.md) -- backing-only
-- [Code2Prompt (`code2prompt`)](code2prompt-1cd55f951d.md) -- backing-only
-- [CodeActAgent (`codeactagent`)](codeactagent-b9323aefee.md) -- published+backing
+- [CLI Agent Dock (`cli-agent-dock`)](cli-agent-dock-9adf6b0dd7.md) -- published+backing+pages
+- [CLI Agent Orchestrator (CAO) (`cli-agent-orchestrator-cao`)](cli-agent-orchestrator-cao-a6324bebeb.md) -- published+backing+pages
+- [cli-llm-coding (`cli-llm-coding`)](cli-llm-coding-2507787da5.md) -- backing+pages
+- [CLI Manager (`cli-manager`)](cli-manager-689d4cd6d2.md) -- published+backing+pages
+- [cliclaw (`cliclaw`)](cliclaw-2ff68be93c.md) -- published+backing+pages
+- [CliDeck (`clideck`)](clideck-5a9e5e1553.md) -- published+backing+pages
+- [Cline (`cline`)](cline-84829dbd81.md) -- published+backing+pages
+- [clio (`clio`)](clio-c38c694be0.md) -- published+backing+pages
+- [CLITrigger (`clitrigger`)](clitrigger-b226cf8cfc.md) -- published+backing+pages
+- [clodex-ide (`clodex-ide`)](clodex-ide-082b969807.md) -- published+backing+pages
+- [cloi (`cloi`)](cloi-1181f0a25f.md) -- published+backing+pages
+- [clu (`clu`)](clu-04361edad3.md) -- backing+pages
+- [Cluely (`cluely`)](cluely-18758646e2.md) -- backing+pages
+- [cmux (`cmux`)](cmux-548d4fabc5.md) -- published+backing+pages
+- [codai (`codai`)](codai-fa535ba818.md) -- published+backing+pages
+- [codayinid (`codayinid`)](codayinid-0106d1c88f.md) -- published+backing+pages
+- [code-agent (`code-agent`)](code-agent-57314920a1.md) -- published+backing+pages
+- [Code-Agent-Survey (`code-agent-survey`)](code-agent-survey-cfbd745b28.md) -- backing+pages
+- [code-assistant (`code-assistant`)](code-assistant-bb67f42f1a.md) -- published+backing+pages
+- [Code-Interpreter (`code-interpreter`)](code-interpreter-2287a5a76a.md) -- published+backing+pages
+- [Code-Interpreter-Api (`code-interpreter-api`)](code-interpreter-api-820783a693.md) -- backing+pages
+- [Code Metal (`code-metal`)](code-metal-47a4723b46.md) -- published+backing+pages
+- [code-review (`code-review`)](code-review-717d32bb32.md) -- backing+pages
+- [Code2Prompt (`code2prompt`)](code2prompt-1cd55f951d.md) -- backing+pages
+- [CodeActAgent (`codeactagent`)](codeactagent-b9323aefee.md) -- published+backing+pages
 - [CodeAGI (`codeagi`)](codeagi-f6026b7cca.md) -- backing-only
 - [codealmanac (`codealmanac`)](codealmanac-d33cea4b20.md) -- backing-only

@@ -8,7 +8,7 @@ Page 1 of 3. [First page](index.md) | [Next](index.page-2.md)
 
 Current means the dossier matches the latest locally collected snapshot. A lookup does not check upstream HEAD. Freshness does not measure evidence depth; see `coverage` for that.
 
-## current (760)
+## current (756)
 
 - [101dotxyz/gpteam](../repos/101dotxyz/gpteam.md) [coverage: complete]
 - [1jehuang/jcode](../repos/1jehuang/jcode.md) [coverage: partial]
@@ -192,11 +192,7 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [humanstack/vibe-coding-template](../repos/humanstack/vibe-coding-template.md) [coverage: complete]
 - [husnainpk/symdex](../repos/husnainpk/symdex.md) [coverage: complete]
 - [husu/loom](../repos/husu/loom.md) [coverage: complete]
-- [iamunbounded/devctx](../repos/iamunbounded/devctx.md) [coverage: partial]
-- [ibm/ibm-bob-java](../repos/ibm/ibm-bob-java.md) [coverage: complete]
 - [icebaker/nano-bots](../repos/icebaker/nano-bots.md) [coverage: complete]
-- [icebear0828/clio](../repos/icebear0828/clio.md) [coverage: complete]
-- [ikamensh/kodo](../repos/ikamensh/kodo.md) [coverage: partial]
 - [incredibledevhq/incredible.dev](../repos/incredibledevhq/incredible.dev.md) [coverage: complete]
 - [inmve/free-ai-coding](../repos/inmve/free-ai-coding.md) [coverage: partial]
 - [insforge/insforge](../repos/insforge/insforge.md) [coverage: partial]
@@ -437,3 +433,7 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [openmainframeproject/zorow](../repos/openmainframeproject/zorow.md) [coverage: complete]
 - [opensource03/harnss](../repos/opensource03/harnss.md) [coverage: partial]
 - [oracle-devrel/oracle-ai-developer-hub](../repos/oracle-devrel/oracle-ai-developer-hub.md) [coverage: partial]
+- [orionstarai/easycode](../repos/orionstarai/easycode.md) [coverage: partial]
+- [oso95/codirigent](../repos/oso95/codirigent.md) [coverage: partial]
+- [ouijit/ouijit](../repos/ouijit/ouijit.md) [coverage: partial]
+- [ovh/shai](../repos/ovh/shai.md) [coverage: complete]

@@ -2,10 +2,6 @@
 
 Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3.md)
 
-- [orionstarai/easycode](../repos/orionstarai/easycode.md) [coverage: partial]
-- [oso95/codirigent](../repos/oso95/codirigent.md) [coverage: partial]
-- [ouijit/ouijit](../repos/ouijit/ouijit.md) [coverage: partial]
-- [ovh/shai](../repos/ovh/shai.md) [coverage: complete]
 - [oxgeneral/orch](../repos/oxgeneral/orch.md) [coverage: partial]
 - [pablopunk/pi.nvim](../repos/pablopunk/pi.nvim.md) [coverage: complete]
 - [pacifio/cersei](../repos/pacifio/cersei.md) [coverage: partial]
@@ -364,7 +360,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [wuke123222/omnicode-agent](../repos/wuke123222/omnicode-agent.md)
 - [xerv-org/swades-agent](../repos/xerv-org/swades-agent.md)
 
-## stale (220)
+## stale (224)
 
 - [agentsmesh/agentsmesh](../repos/agentsmesh/agentsmesh.md) [coverage: partial]
 - [agnusdei1207/opencode-orchestrator](../repos/agnusdei1207/opencode-orchestrator.md) [coverage: partial]
@@ -456,3 +452,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [civai-technologies/cursor-agent](../repos/civai-technologies/cursor-agent.md) [coverage: partial]
 - [clarisseio/python-agents](../repos/clarisseio/python-agents.md) [coverage: partial]
 - [clawplays/ospec](../repos/clawplays/ospec.md) [coverage: partial]
+- [cline/cline](../repos/cline/cline.md) [coverage: partial]
+- [cloudflare/vibesdk](../repos/cloudflare/vibesdk.md) [coverage: partial]
+- [codeaholicguy/ai-devkit](../repos/codeaholicguy/ai-devkit.md) [coverage: partial]
+- [codealta/codealta](../repos/codealta/codealta.md) [coverage: partial]

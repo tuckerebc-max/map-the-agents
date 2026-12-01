@@ -1,9 +1,9 @@
 # iamunbounded/devctx
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: none recorded
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 7308ec5a514e @ 1681c23458a06fb3
+Latest snapshot: commit d867925b5868 @ 523191378fb41a95
 
 ## Summary (orientation draft, not independently verified)
 

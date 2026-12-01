@@ -1,9 +1,9 @@
 # ibm/ibm-bob-java
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: agent
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 4fcfbdf947ec @ cba65145881bc2a7
+Latest snapshot: commit ae2920b0c29d @ c4fe24d486798c02
 
 ## Summary (orientation draft, not independently verified)
 

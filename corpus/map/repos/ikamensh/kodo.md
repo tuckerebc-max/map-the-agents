@@ -1,9 +1,9 @@
 # ikamensh/kodo
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: multiplexer
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 51aebbfe5a30 @ f4e77a0c0e2eb4e7
+Latest snapshot: commit 1933f9a84cc4 @ 5595249d2e2202a7
 
 ## Summary (orientation draft, not independently verified)
 

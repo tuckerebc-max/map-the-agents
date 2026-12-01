@@ -101,11 +101,11 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [husu/loom](../repos/husu/loom.md) -- status=distilled, freshness=current
 - [hyperaiteam/clitrigger](../repos/hyperaiteam/clitrigger.md) -- status=distilled, freshness=stale
 - [iamfakeguru/agent-md](../repos/iamfakeguru/agent-md.md) -- status=distilled, freshness=stale
-- [iamunbounded/devctx](../repos/iamunbounded/devctx.md) -- status=distilled, freshness=current
-- [ibm/ibm-bob-java](../repos/ibm/ibm-bob-java.md) -- status=distilled, freshness=current
+- [iamunbounded/devctx](../repos/iamunbounded/devctx.md) -- status=distilled, freshness=stale
+- [ibm/ibm-bob-java](../repos/ibm/ibm-bob-java.md) -- status=distilled, freshness=stale
 - [icebaker/nano-bots](../repos/icebaker/nano-bots.md) -- status=distilled, freshness=current
-- [icebear0828/clio](../repos/icebear0828/clio.md) -- status=distilled, freshness=current
-- [ikamensh/kodo](../repos/ikamensh/kodo.md) -- status=distilled, freshness=current
+- [icebear0828/clio](../repos/icebear0828/clio.md) -- status=distilled, freshness=stale
+- [ikamensh/kodo](../repos/ikamensh/kodo.md) -- status=distilled, freshness=stale
 - [incredibledevhq/incredible.dev](../repos/incredibledevhq/incredible.dev.md) -- status=distilled, freshness=current
 - [inmve/free-ai-coding](../repos/inmve/free-ai-coding.md) -- status=distilled, freshness=current
 - [insforge/insforge](../repos/insforge/insforge.md) -- status=distilled, freshness=current

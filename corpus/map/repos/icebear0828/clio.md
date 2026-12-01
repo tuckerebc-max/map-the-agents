@@ -1,9 +1,9 @@
 # icebear0828/clio
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: agent
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit e3f5864678d1 @ 8da84aac3b00a168
+Latest snapshot: commit e3f5864678d1 @ 14a526a7c051139a
 
 ## Summary (orientation draft, not independently verified)
 

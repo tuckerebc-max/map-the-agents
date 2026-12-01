@@ -117,7 +117,6 @@
 - [code-assistant](../entries/code-assistant-bb67f42f1a.md)
 - [code-interpreter](../entries/code-interpreter-2287a5a76a.md)
 - [code-metal](../entries/code-metal-47a4723b46.md)
-- [code-review](../entries/code-review-717d32bb32.md)
 - [codeactagent](../entries/codeactagent-b9323aefee.md)
 - [codeagi](../entries/codeagi-f6026b7cca.md)
 - [codeany](../entries/codeany-dc633210b8.md)
