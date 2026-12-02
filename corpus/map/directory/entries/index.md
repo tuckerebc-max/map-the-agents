@@ -330,5 +330,5 @@ Page 1 of 5. [First page](index.md) | [Next](index.page-2.md)
 - [code-review (`code-review`)](code-review-717d32bb32.md) -- backing+pages
 - [Code2Prompt (`code2prompt`)](code2prompt-1cd55f951d.md) -- backing+pages
 - [CodeActAgent (`codeactagent`)](codeactagent-b9323aefee.md) -- published+backing+pages
-- [CodeAGI (`codeagi`)](codeagi-f6026b7cca.md) -- backing-only
-- [codealmanac (`codealmanac`)](codealmanac-d33cea4b20.md) -- backing-only
+- [CodeAGI (`codeagi`)](codeagi-f6026b7cca.md) -- backing+pages
+- [codealmanac (`codealmanac`)](codealmanac-d33cea4b20.md) -- backing+pages

@@ -1,9 +1,9 @@
 # insforge/insforge
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: none recorded
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit fca20f318722 @ 4305e1ce136d7730
+Latest snapshot: commit 4c7e5c2699d8 @ 439145a6122bf213
 
 ## Summary (orientation draft, not independently verified)
 

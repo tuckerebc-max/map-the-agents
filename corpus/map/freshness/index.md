@@ -8,7 +8,7 @@ Page 1 of 3. [First page](index.md) | [Next](index.page-2.md)
 
 Current means the dossier matches the latest locally collected snapshot. A lookup does not check upstream HEAD. Freshness does not measure evidence depth; see `coverage` for that.
 
-## current (756)
+## current (753)
 
 - [101dotxyz/gpteam](../repos/101dotxyz/gpteam.md) [coverage: complete]
 - [1jehuang/jcode](../repos/1jehuang/jcode.md) [coverage: partial]
@@ -193,9 +193,6 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [husnainpk/symdex](../repos/husnainpk/symdex.md) [coverage: complete]
 - [husu/loom](../repos/husu/loom.md) [coverage: complete]
 - [icebaker/nano-bots](../repos/icebaker/nano-bots.md) [coverage: complete]
-- [incredibledevhq/incredible.dev](../repos/incredibledevhq/incredible.dev.md) [coverage: complete]
-- [inmve/free-ai-coding](../repos/inmve/free-ai-coding.md) [coverage: partial]
-- [insforge/insforge](../repos/insforge/insforge.md) [coverage: partial]
 - [instadeepai/mava](../repos/instadeepai/mava.md) [coverage: complete]
 - [intellegix/intellegix-code-agent-toolkit](../repos/intellegix/intellegix-code-agent-toolkit.md) [coverage: complete]
 - [invariantlabs-ai/explorer](../repos/invariantlabs-ai/explorer.md) [coverage: complete]
@@ -437,3 +434,6 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [oso95/codirigent](../repos/oso95/codirigent.md) [coverage: partial]
 - [ouijit/ouijit](../repos/ouijit/ouijit.md) [coverage: partial]
 - [ovh/shai](../repos/ovh/shai.md) [coverage: complete]
+- [oxgeneral/orch](../repos/oxgeneral/orch.md) [coverage: partial]
+- [pablopunk/pi.nvim](../repos/pablopunk/pi.nvim.md) [coverage: complete]
+- [pacifio/cersei](../repos/pacifio/cersei.md) [coverage: partial]

@@ -2,7 +2,7 @@
 
 [Back to directory index](../index.md)
 
-Directory membership: published+backing.
+Directory membership: published+backing+pages.
 
 - Category: agent
 - Provider/maker: olasunkanmi-SE
@@ -22,6 +22,8 @@ Repository map entry: [olasunkanmi-se/codebuddy](../../repos/olasunkanmi-se/code
 
 ## Description
 
-(published index `description`, not a verified repo-code finding)
-Codebuddy embeds an autonomous software engineer into VS Code, built on the LangGraph DeepAgents framework: a Developer Agent coordinates seven specialized subagents (analyzer, architect, debugger, re
-Sources: [published index (sha256:dbc3ded38a45)](https://alltheagents.org/agents.json); [backing feed @ 59c63290fc63](https://github.com/prime-radiant-inc/alltheagents.org/blob/59c63290fc6391f18c769634a4982f7f5e63fe99/_data/agents.json)
+Highlight (site page `what_makes_it_special`): Autonomous multi-agent AI engineer in VS Code; self-healing execution loop; provider failover with cooldowns; hybrid memory/search (vector + FTS4 + MMR); enterprise-grade security (credential proxy, permission profiles, access control, doctor diagnostics); Tree-sitter AST parsing for 7 languages; OpenTelemetry observability; 20+ built-in tools; 7 specialized subagents; 16 bundled skills; 17 pre-configured connectors.
+
+(captured site page body (agents/codebuddy.md), not a verified repo-code finding)
+Codebuddy embeds an autonomous software engineer into VS Code, built on the LangGraph DeepAgents framework: a Developer Agent coordinates seven specialized subagents (analyzer, architect, debugger, reviewer, tester, doc writer, file organizer) while planning, editing, running terminal commands, and self-correcting until tasks complete. It supports ten model providers with automatic failover and cooldowns, MCP integration through Docker's MCP Gateway or direct SSE/stdio servers, and hybrid memory combining vector search with SQLite FTS4 and MMR reranking. Enterprise-oriented controls include a credential proxy, permission profiles, doctor diagnostics, OpenTelemetry tracing, and cost tracking across 25+ models, alongside 20+ built-in tools, 16 bundled skills, and 17 service connectors. The public repository was archived on August 28, 2026 and development continues in a private repository.
+Sources: [published index (sha256:dbc3ded38a45)](https://alltheagents.org/agents.json); [backing feed @ 59c63290fc63](https://github.com/prime-radiant-inc/alltheagents.org/blob/59c63290fc6391f18c769634a4982f7f5e63fe99/_data/agents.json); [site page @ 59c63290fc63](https://github.com/prime-radiant-inc/alltheagents.org/blob/59c63290fc6391f18c769634a4982f7f5e63fe99/agents/codebuddy.md)

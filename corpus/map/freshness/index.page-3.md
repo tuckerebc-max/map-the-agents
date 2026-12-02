@@ -2,9 +2,6 @@
 
 Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 
-- [codebuffai/freebuff](../repos/codebuffai/freebuff.md) [coverage: partial]
-- [codeflash-ai/codeflash](../repos/codeflash-ai/codeflash.md) [coverage: partial]
-- [codefox-lab/codefox-cli](../repos/codefox-lab/codefox-cli.md) [coverage: partial]
 - [codefuse-ai/codefuse-chatbot](../repos/codefuse-ai/codefuse-chatbot.md) [coverage: partial]
 - [codefuse-ai/codefuse-muagent](../repos/codefuse-ai/codefuse-muagent.md) [coverage: partial]
 - [coder/xum](../repos/coder/xum.md) [coverage: partial]
@@ -132,8 +129,10 @@ Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 - [ibm/ibm-bob-java](../repos/ibm/ibm-bob-java.md) [coverage: complete]
 - [icebear0828/clio](../repos/icebear0828/clio.md) [coverage: complete]
 - [ikamensh/kodo](../repos/ikamensh/kodo.md) [coverage: partial]
+- [inmve/free-ai-coding](../repos/inmve/free-ai-coding.md) [coverage: partial]
+- [insforge/insforge](../repos/insforge/insforge.md) [coverage: partial]
 
-## refresh-failed (73)
+## refresh-failed (74)
 
 - [0xpayne/gpt-migrate](../repos/0xpayne/gpt-migrate.md) -- FetchFailed
 - [airtai/fastagency](../repos/airtai/fastagency.md) -- FetchFailed
@@ -172,6 +171,7 @@ Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 - [haseeb-heaven/code-interpreter](../repos/haseeb-heaven/code-interpreter.md) -- FetchFailed
 - [hexmammamia74/cursor-ai-pro-download-2026](../repos/hexmammamia74/cursor-ai-pro-download-2026.md) -- FetchFailed
 - [hotovo/aider-desk](../repos/hotovo/aider-desk.md) -- FetchFailed [coverage: partial]
+- [incredibledevhq/incredible.dev](../repos/incredibledevhq/incredible.dev.md) -- FetchFailed [coverage: complete]
 - [joaomdmoura/crewai](../repos/joaomdmoura/crewai.md) -- FetchFailed
 - [laris-co/multi-agent-workflow-kit](../repos/laris-co/multi-agent-workflow-kit.md) -- FetchFailed
 - [launsion-boop/echocoding](../repos/launsion-boop/echocoding.md) -- FetchFailed

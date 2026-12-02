@@ -1,9 +1,10 @@
 # incredibledevhq/incredible.dev
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: refresh-failed
 Catalog classes: agent
 Origins: alltheagents.org-backing - Projects: none
 Latest snapshot: commit 1b55becdf70b @ 179bc0fda6c1f825
+Last collection error: FetchFailed: http-404: https://api.github.com/repos/incredibledevhq/incredible.dev
 
 ## Summary (orientation draft, not independently verified)
 

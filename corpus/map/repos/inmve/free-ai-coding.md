@@ -1,9 +1,9 @@
 # inmve/free-ai-coding
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: none recorded
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 2b80a87a3b1a @ 8040bb3b58d8efed
+Latest snapshot: commit d1536333ad7a @ b5cca24fc07b45c5
 
 ## Summary (orientation draft, not independently verified)
 

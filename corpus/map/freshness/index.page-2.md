@@ -2,9 +2,6 @@
 
 Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3.md)
 
-- [oxgeneral/orch](../repos/oxgeneral/orch.md) [coverage: partial]
-- [pablopunk/pi.nvim](../repos/pablopunk/pi.nvim.md) [coverage: complete]
-- [pacifio/cersei](../repos/pacifio/cersei.md) [coverage: partial]
 - [packtpublishing/30-agents-every-ai-engineer-must-build](../repos/packtpublishing/30-agents-every-ai-engineer-must-build.md) [coverage: complete]
 - [packtpublishing/agentic-coding-with-claude-code](../repos/packtpublishing/agentic-coding-with-claude-code.md) [coverage: complete]
 - [paean-ai/deeptide](../repos/paean-ai/deeptide.md) [coverage: partial]
@@ -360,7 +357,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [wuke123222/omnicode-agent](../repos/wuke123222/omnicode-agent.md)
 - [xerv-org/swades-agent](../repos/xerv-org/swades-agent.md)
 
-## stale (224)
+## stale (226)
 
 - [agentsmesh/agentsmesh](../repos/agentsmesh/agentsmesh.md) [coverage: partial]
 - [agnusdei1207/opencode-orchestrator](../repos/agnusdei1207/opencode-orchestrator.md) [coverage: partial]
@@ -456,3 +453,6 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [cloudflare/vibesdk](../repos/cloudflare/vibesdk.md) [coverage: partial]
 - [codeaholicguy/ai-devkit](../repos/codeaholicguy/ai-devkit.md) [coverage: partial]
 - [codealta/codealta](../repos/codealta/codealta.md) [coverage: partial]
+- [codebuffai/freebuff](../repos/codebuffai/freebuff.md) [coverage: partial]
+- [codeflash-ai/codeflash](../repos/codeflash-ai/codeflash.md) [coverage: partial]
+- [codefox-lab/codefox-cli](../repos/codefox-lab/codefox-cli.md) [coverage: partial]
