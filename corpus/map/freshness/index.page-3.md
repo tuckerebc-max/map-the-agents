@@ -2,7 +2,6 @@
 
 Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 
-- [codefuse-ai/codefuse-chatbot](../repos/codefuse-ai/codefuse-chatbot.md) [coverage: partial]
 - [codefuse-ai/codefuse-muagent](../repos/codefuse-ai/codefuse-muagent.md) [coverage: partial]
 - [coder/xum](../repos/coder/xum.md) [coverage: partial]
 - [coderamp-labs/gitingest](../repos/coderamp-labs/gitingest.md) [coverage: partial]
@@ -131,6 +130,7 @@ Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 - [ikamensh/kodo](../repos/ikamensh/kodo.md) [coverage: partial]
 - [inmve/free-ai-coding](../repos/inmve/free-ai-coding.md) [coverage: partial]
 - [insforge/insforge](../repos/insforge/insforge.md) [coverage: partial]
+- [ishandutta2007/awesome-ai-code-editor](../repos/ishandutta2007/awesome-ai-code-editor.md) [coverage: complete]
 
 ## refresh-failed (74)
 

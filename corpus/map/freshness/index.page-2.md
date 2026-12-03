@@ -2,7 +2,6 @@
 
 Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3.md)
 
-- [packtpublishing/30-agents-every-ai-engineer-must-build](../repos/packtpublishing/30-agents-every-ai-engineer-must-build.md) [coverage: complete]
 - [packtpublishing/agentic-coding-with-claude-code](../repos/packtpublishing/agentic-coding-with-claude-code.md) [coverage: complete]
 - [paean-ai/deeptide](../repos/paean-ai/deeptide.md) [coverage: partial]
 - [palm1r/qodeassist](../repos/palm1r/qodeassist.md) [coverage: partial]
@@ -329,10 +328,11 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [zoo-code-org/zoo-code](../repos/zoo-code-org/zoo-code.md) [coverage: partial]
 - [zykjshadow/async](../repos/zykjshadow/async.md) [coverage: partial]
 
-## pending (25)
+## pending (26)
 
 - [andreylukin/bough](../repos/andreylukin/bough.md)
 - [clawdotnet/sharpclawcode](../repos/clawdotnet/sharpclawcode.md)
+- [coderbaba-si/coderbaba](../repos/coderbaba-si/coderbaba.md)
 - [datasette/datasette-agent](../repos/datasette/datasette-agent.md)
 - [duggasco/yoyo-evolve-clean](../repos/duggasco/yoyo-evolve-clean.md)
 - [gi-dellav/multistack](../repos/gi-dellav/multistack.md)
@@ -357,7 +357,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [wuke123222/omnicode-agent](../repos/wuke123222/omnicode-agent.md)
 - [xerv-org/swades-agent](../repos/xerv-org/swades-agent.md)
 
-## stale (226)
+## stale (227)
 
 - [agentsmesh/agentsmesh](../repos/agentsmesh/agentsmesh.md) [coverage: partial]
 - [agnusdei1207/opencode-orchestrator](../repos/agnusdei1207/opencode-orchestrator.md) [coverage: partial]
@@ -456,3 +456,4 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [codebuffai/freebuff](../repos/codebuffai/freebuff.md) [coverage: partial]
 - [codeflash-ai/codeflash](../repos/codeflash-ai/codeflash.md) [coverage: partial]
 - [codefox-lab/codefox-cli](../repos/codefox-lab/codefox-cli.md) [coverage: partial]
+- [codefuse-ai/codefuse-chatbot](../repos/codefuse-ai/codefuse-chatbot.md) [coverage: partial]

@@ -25,31 +25,31 @@ Page 2 of 5. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [codeium-react-code-editor (`codeium-react-code-editor`)](codeium-react-code-editor-03ce615d8b.md) -- backing+pages
 - [CodeKanban (`codekanban`)](codekanban-a2486f10fb.md) -- published+backing+pages
 - [Codel (`codel`)](codel-0ef4129c70.md) -- published+backing+pages
-- [CodeLlama (`codellama`)](codellama-5d7269a515.md) -- backing-only
-- [CodeLLMSurvey (`codellmsurvey`)](codellmsurvey-c756bc9b5c.md) -- backing-only
-- [CodeMachine-CLI (`codemachine-cli`)](codemachine-cli-39574ac3f9.md) -- published+backing
-- [CodeMate AI - Full Stack Coding Agent (`codemate-ai-full-stack-coding-agent`)](codemate-ai-full-stack-coding-agent-a509beb0c4.md) -- published+backing
-- [Codemini-CLI (`codemini-cli`)](codemini-cli-b3b1f125f4.md) -- published+backing
-- [Codemod (`codemod`)](codemod-62f91ae1fd.md) -- published+backing
-- [CodeNext.ai (`codenextai`)](codenextai-31af82b447.md) -- published+backing
-- [CodeRabbit (`coderabbit`)](coderabbit-fc34547c4b.md) -- published+backing
-- [coderabbit-review-helper (`coderabbit-review-helper`)](coderabbit-review-helper-bc88226e2e.md) -- backing-only
-- [CoderBaba (`coderbaba`)](coderbaba-893431633c.md) -- published-only
-- [CodeReview-AI-Agent (`codereview-ai-agent`)](codereview-ai-agent-497031857c.md) -- published+backing
-- [CodeReviewAgent (`codereviewagent`)](codereviewagent-af39be6655.md) -- published+backing
-- [CodeRider (`coderider`)](coderider-b39211dfe6.md) -- published+backing
-- [codeshell-vscode (`codeshell-vscode`)](codeshell-vscode-88332e740f.md) -- backing-only
-- [Codev (`codev`)](codev-e654cb6610.md) -- backing-only
-- [codevibes (`codevibes`)](codevibes-dfdcd6b44c.md) -- backing-only
-- [Codex CLI (`codex-cli`)](codex-cli-a2861dc12c.md) -- published+backing
-- [Codex-JetBrains (`codex-jetbrains`)](codex-jetbrains-4bec627e1c.md) -- published+backing
-- [codex-mobile (`codex-mobile`)](codex-mobile-c56a73ee73.md) -- published+backing
-- [codex-multi-agents (`codex-multi-agents`)](codex-multi-agents-589fa21a16.md) -- published+backing
-- [Codex (OpenAI) (`codex-openai`)](codex-openai-8cec996f7c.md) -- published+backing
-- [codex-profiles (`codex-profiles`)](codex-profiles-bc53aeaee2.md) -- backing-only
-- [Codex Security (`codex-security`)](codex-security-7b7fe1faf5.md) -- published+backing
-- [Codey (`codey`)](codey-1075e9f416.md) -- published+backing
-- [Codiga (`codiga`)](codiga-63be7276f5.md) -- backing-only
+- [CodeLlama (`codellama`)](codellama-5d7269a515.md) -- backing+pages
+- [CodeLLMSurvey (`codellmsurvey`)](codellmsurvey-c756bc9b5c.md) -- backing+pages
+- [CodeMachine-CLI (`codemachine-cli`)](codemachine-cli-39574ac3f9.md) -- published+backing+pages
+- [CodeMate AI - Full Stack Coding Agent (`codemate-ai-full-stack-coding-agent`)](codemate-ai-full-stack-coding-agent-a509beb0c4.md) -- published+backing+pages
+- [Codemini-CLI (`codemini-cli`)](codemini-cli-b3b1f125f4.md) -- published+backing+pages
+- [Codemod (`codemod`)](codemod-62f91ae1fd.md) -- published+backing+pages
+- [CodeNext.ai (`codenextai`)](codenextai-31af82b447.md) -- published+backing+pages
+- [CodeRabbit (`coderabbit`)](coderabbit-fc34547c4b.md) -- published+backing+pages
+- [coderabbit-review-helper (`coderabbit-review-helper`)](coderabbit-review-helper-bc88226e2e.md) -- backing+pages
+- [CoderBaba (`coderbaba`)](coderbaba-893431633c.md) -- published+pages
+- [CodeReview-AI-Agent (`codereview-ai-agent`)](codereview-ai-agent-497031857c.md) -- published+backing+pages
+- [CodeReviewAgent (`codereviewagent`)](codereviewagent-af39be6655.md) -- published+backing+pages
+- [CodeRider (`coderider`)](coderider-b39211dfe6.md) -- published+backing+pages
+- [codeshell-vscode (`codeshell-vscode`)](codeshell-vscode-88332e740f.md) -- backing+pages
+- [Codev (`codev`)](codev-e654cb6610.md) -- backing+pages
+- [codevibes (`codevibes`)](codevibes-dfdcd6b44c.md) -- backing+pages
+- [Codex CLI (`codex-cli`)](codex-cli-a2861dc12c.md) -- published+backing+pages
+- [Codex-JetBrains (`codex-jetbrains`)](codex-jetbrains-4bec627e1c.md) -- published+backing+pages
+- [codex-mobile (`codex-mobile`)](codex-mobile-c56a73ee73.md) -- published+backing+pages
+- [codex-multi-agents (`codex-multi-agents`)](codex-multi-agents-589fa21a16.md) -- published+backing+pages
+- [Codex (OpenAI) (`codex-openai`)](codex-openai-8cec996f7c.md) -- published+backing+pages
+- [codex-profiles (`codex-profiles`)](codex-profiles-bc53aeaee2.md) -- backing+pages
+- [Codex Security (`codex-security`)](codex-security-7b7fe1faf5.md) -- published+backing+pages
+- [Codey (`codey`)](codey-1075e9f416.md) -- published+backing+pages
+- [Codiga (`codiga`)](codiga-63be7276f5.md) -- backing+pages
 - [coding-agent (`coding-agent`)](coding-agent-cc928dc9c6.md) -- published+backing
 - [coding_agent_account_manager (`coding-agent-account-manager`)](coding-agent-account-manager-bca0de7a9f.md) -- backing-only
 - [coding_agent_session_search (`coding-agent-session-search`)](coding-agent-session-search-a3c158bbc8.md) -- backing-only

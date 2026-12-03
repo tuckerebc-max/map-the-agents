@@ -2,6 +2,7 @@
 
 Page 3 of 4. [First page](index.md) | [Previous](index.page-2.md) | [Next](index.page-4.md)
 
+- [open-ide/debugai](../repos/open-ide/debugai.md) -- status=blocked, freshness=refresh-failed
 - [open-multi-agent/open-multi-agent](../repos/open-multi-agent/open-multi-agent.md) -- status=distilled, freshness=current
 - [openai/codex](../repos/openai/codex.md) -- status=distilled, freshness=current
 - [openai/codex-security](../repos/openai/codex-security.md) -- status=distilled, freshness=current
@@ -351,4 +352,3 @@ Page 3 of 4. [First page](index.md) | [Previous](index.page-2.md) | [Next](index
 - [yeachan-heo/oh-my-claudecode](../repos/yeachan-heo/oh-my-claudecode.md) -- status=distilled, freshness=current
 - [yeagerai/yeagerai-agent](../repos/yeagerai/yeagerai-agent.md) -- status=blocked, freshness=refresh-failed
 - [yeoman/yeoman](../repos/yeoman/yeoman.md) -- status=distilled, freshness=current
-- [yerbapage/swe-debate](../repos/yerbapage/swe-debate.md) -- status=distilled, freshness=current

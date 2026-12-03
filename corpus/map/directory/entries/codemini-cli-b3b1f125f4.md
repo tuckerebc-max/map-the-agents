@@ -2,7 +2,7 @@
 
 [Back to directory index](../index.md)
 
-Directory membership: published+backing.
+Directory membership: published+backing+pages.
 
 - Category: agent
 - Provider/maker: havingautism
@@ -22,6 +22,8 @@ Repository map entry: [havingautism/codemini-cli](../../repos/havingautism/codem
 
 ## Description
 
-(published index `description`, not a verified repo-code finding)
-Codemini-CLI is a terminal-first agent for coding and operational tasks, built around minimizing unnecessary context consumption: managed compaction, lazy-loaded skills, and project-aware retrieval th
-Sources: [published index (sha256:dbc3ded38a45)](https://alltheagents.org/agents.json); [backing feed @ 59c63290fc63](https://github.com/prime-radiant-inc/alltheagents.org/blob/59c63290fc6391f18c769634a4982f7f5e63fe99/_data/agents.json)
+Highlight (site page `what_makes_it_special`): Restrained coding + tasks CLI with both TUI and browser Web UI sharing the same runtime; minimizes unnecessary context usage via managed compaction, lazy-loaded skills, project-aware retrieval (Tree-sitter AST, dependency/knowledge graphs, CodeWiki), proportional risk-based approvals, local persistence, and Microsandbox isolation. All sessions, memory, and state remain local.
+
+(captured site page body (agents/codemini-cli.md), not a verified repo-code finding)
+Codemini-CLI is a terminal-first agent for coding and operational tasks, built around minimizing unnecessary context consumption: managed compaction, lazy-loaded skills, and project-aware retrieval through Tree-sitter AST parsing, dependency and knowledge graphs, and a generated CodeWiki keep prompts small. Its tool runtime includes plans, todos, subagents, background tasks, and parallel tool calls, with approvals proportional to the risk of each change and sandbox modes from read-only through workspace-write to full access, optionally backed by Microsandbox microVMs with Landlock/Seatbelt fallbacks. Claude-compatible hooks observe or gate lifecycle events, and MCP servers extend the tool surface without runtime changes. A TUI and a browser Web UI share the same session engine and local persistence, so a session started in the terminal continues in the browser.
+Sources: [published index (sha256:dbc3ded38a45)](https://alltheagents.org/agents.json); [backing feed @ 59c63290fc63](https://github.com/prime-radiant-inc/alltheagents.org/blob/59c63290fc6391f18c769634a4982f7f5e63fe99/_data/agents.json); [site page @ 59c63290fc63](https://github.com/prime-radiant-inc/alltheagents.org/blob/59c63290fc6391f18c769634a4982f7f5e63fe99/agents/codemini-cli.md)

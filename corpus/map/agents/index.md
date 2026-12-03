@@ -4,7 +4,7 @@ Page 1 of 4. [First page](index.md) | [Next](index.page-2.md)
 
 # Agents -- full index
 
-1078 repositories.
+1079 repositories.
 
 [Back to map index](../index.md)
 
@@ -229,6 +229,7 @@ Page 1 of 4. [First page](index.md) | [Next](index.page-2.md)
 - [coder/mux](../repos/coder/mux.md) -- status=blocked, freshness=refresh-failed
 - [coder/xum](../repos/coder/xum.md) -- status=distilled, freshness=stale
 - [coderamp-labs/gitingest](../repos/coderamp-labs/gitingest.md) -- status=distilled, freshness=stale
+- [coderbaba-si/coderbaba](../repos/coderbaba-si/coderbaba.md) -- status=discovered, freshness=pending
 - [coderluii/holyclaude](../repos/coderluii/holyclaude.md) -- status=distilled, freshness=stale
 - [codingmoh/open-codex](../repos/codingmoh/open-codex.md) -- status=distilled, freshness=current
 - [codingthefuturewithai/software-dev-prompt-library](../repos/codingthefuturewithai/software-dev-prompt-library.md) -- status=distilled, freshness=current
@@ -354,4 +355,3 @@ Page 1 of 4. [First page](index.md) | [Next](index.page-2.md)
 - [foundationagents/metagpt](../repos/foundationagents/metagpt.md) -- status=distilled, freshness=stale
 - [foundationagents/recode](../repos/foundationagents/recode.md) -- status=distilled, freshness=current
 - [fredericvan/pku_mdagent](../repos/fredericvan/pku_mdagent.md) -- status=distilled, freshness=stale
-- [friuns2/codex-mobile](../repos/friuns2/codex-mobile.md) -- status=distilled, freshness=refresh-failed

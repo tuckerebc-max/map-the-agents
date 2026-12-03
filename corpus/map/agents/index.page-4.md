@@ -2,6 +2,7 @@
 
 Page 4 of 4. [First page](index.md) | [Previous](index.page-3.md)
 
+- [yerbapage/swe-debate](../repos/yerbapage/swe-debate.md) -- status=distilled, freshness=current
 - [yoanwai/agent-manager](../repos/yoanwai/agent-manager.md) -- status=distilled, freshness=current
 - [youssefvdel/qwengate](../repos/youssefvdel/qwengate.md) -- status=distilled, freshness=current
 - [youwangd/sagecli](../repos/youwangd/sagecli.md) -- status=distilled, freshness=current

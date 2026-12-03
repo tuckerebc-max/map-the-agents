@@ -8,7 +8,7 @@ Page 1 of 3. [First page](index.md) | [Next](index.page-2.md)
 
 Current means the dossier matches the latest locally collected snapshot. A lookup does not check upstream HEAD. Freshness does not measure evidence depth; see `coverage` for that.
 
-## current (753)
+## current (752)
 
 - [101dotxyz/gpteam](../repos/101dotxyz/gpteam.md) [coverage: complete]
 - [1jehuang/jcode](../repos/1jehuang/jcode.md) [coverage: partial]
@@ -198,7 +198,6 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [invariantlabs-ai/explorer](../repos/invariantlabs-ai/explorer.md) [coverage: complete]
 - [irgolic/autopr](../repos/irgolic/autopr.md) [coverage: complete]
 - [ise-uiuc/magicoder](../repos/ise-uiuc/magicoder.md) [coverage: complete]
-- [ishandutta2007/awesome-ai-code-editor](../repos/ishandutta2007/awesome-ai-code-editor.md) [coverage: complete]
 - [ismorphism/deepgame](../repos/ismorphism/deepgame.md) [coverage: complete]
 - [isrengel/installcursoreditorlinux](../repos/isrengel/installcursoreditorlinux.md) [coverage: complete]
 - [itayinbarr/little-coder](../repos/itayinbarr/little-coder.md) [coverage: partial]
@@ -437,3 +436,4 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [oxgeneral/orch](../repos/oxgeneral/orch.md) [coverage: partial]
 - [pablopunk/pi.nvim](../repos/pablopunk/pi.nvim.md) [coverage: complete]
 - [pacifio/cersei](../repos/pacifio/cersei.md) [coverage: partial]
+- [packtpublishing/30-agents-every-ai-engineer-must-build](../repos/packtpublishing/30-agents-every-ai-engineer-must-build.md) [coverage: complete]

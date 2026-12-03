@@ -1,9 +1,9 @@
 # ishandutta2007/awesome-ai-code-editor
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: none recorded
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit d916131f0395 @ 1f1d3070cc25f32b
+Latest snapshot: commit f1b8c0291619 @ a8898196191a8c13
 
 ## Summary (orientation draft, not independently verified)
 

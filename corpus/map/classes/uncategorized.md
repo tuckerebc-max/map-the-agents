@@ -91,6 +91,7 @@
 - [codefox-lab/codefox-cli](../repos/codefox-lab/codefox-cli.md)
 - [codefuse-ai/codefuse-muagent](../repos/codefuse-ai/codefuse-muagent.md)
 - [coderamp-labs/gitingest](../repos/coderamp-labs/gitingest.md)
+- [coderbaba-si/coderbaba](../repos/coderbaba-si/coderbaba.md)
 - [coderluii/holyclaude](../repos/coderluii/holyclaude.md)
 - [codingthefuturewithai/software-dev-prompt-library](../repos/codingthefuturewithai/software-dev-prompt-library.md)
 - [coleam00/claude-memory-compiler](../repos/coleam00/claude-memory-compiler.md)

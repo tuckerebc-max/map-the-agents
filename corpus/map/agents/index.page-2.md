@@ -2,6 +2,7 @@
 
 Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3.md)
 
+- [friuns2/codex-mobile](../repos/friuns2/codex-mobile.md) -- status=distilled, freshness=refresh-failed
 - [fsoft-ai4code/hyperagent](../repos/fsoft-ai4code/hyperagent.md) -- status=distilled, freshness=current
 - [fstandhartinger/ralph-wiggum](../repos/fstandhartinger/ralph-wiggum.md) -- status=distilled, freshness=stale
 - [fullive-ai/anima](../repos/fullive-ai/anima.md) -- status=distilled, freshness=stale
@@ -114,7 +115,7 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [invariantlabs-ai/explorer](../repos/invariantlabs-ai/explorer.md) -- status=distilled, freshness=current
 - [irgolic/autopr](../repos/irgolic/autopr.md) -- status=distilled, freshness=current
 - [ise-uiuc/magicoder](../repos/ise-uiuc/magicoder.md) -- status=distilled, freshness=current
-- [ishandutta2007/awesome-ai-code-editor](../repos/ishandutta2007/awesome-ai-code-editor.md) -- status=distilled, freshness=current
+- [ishandutta2007/awesome-ai-code-editor](../repos/ishandutta2007/awesome-ai-code-editor.md) -- status=distilled, freshness=stale
 - [ismorphism/deepgame](../repos/ismorphism/deepgame.md) -- status=distilled, freshness=current
 - [isrengel/installcursoreditorlinux](../repos/isrengel/installcursoreditorlinux.md) -- status=distilled, freshness=current
 - [itayinbarr/little-coder](../repos/itayinbarr/little-coder.md) -- status=distilled, freshness=current
@@ -351,4 +352,3 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [onecli/onecli](../repos/onecli/onecli.md) -- status=distilled, freshness=current
 - [onllm-dev/onui](../repos/onllm-dev/onui.md) -- status=distilled, freshness=current
 - [oooscoos/benzi](../repos/oooscoos/benzi.md) -- status=distilled, freshness=current
-- [open-ide/debugai](../repos/open-ide/debugai.md) -- status=blocked, freshness=refresh-failed
