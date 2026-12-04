@@ -1,9 +1,9 @@
 # itspecialist111/hass-ai-orchestrator
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: none recorded
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit cebfdff5d5a9 @ 9cd40944db7532c2
+Latest snapshot: commit cebfdff5d5a9 @ 225869b6a8f2bd7a
 
 ## Summary (orientation draft, not independently verified)
 

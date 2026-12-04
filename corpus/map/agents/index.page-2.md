@@ -118,10 +118,10 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [ishandutta2007/awesome-ai-code-editor](../repos/ishandutta2007/awesome-ai-code-editor.md) -- status=distilled, freshness=stale
 - [ismorphism/deepgame](../repos/ismorphism/deepgame.md) -- status=distilled, freshness=current
 - [isrengel/installcursoreditorlinux](../repos/isrengel/installcursoreditorlinux.md) -- status=distilled, freshness=current
-- [itayinbarr/little-coder](../repos/itayinbarr/little-coder.md) -- status=distilled, freshness=current
-- [its-maestro-baby/maestro](../repos/its-maestro-baby/maestro.md) -- status=distilled, freshness=current
-- [itspecialist111/hass-ai-orchestrator](../repos/itspecialist111/hass-ai-orchestrator.md) -- status=distilled, freshness=current
-- [itwanger/paiagent](../repos/itwanger/paiagent.md) -- status=distilled, freshness=current
+- [itayinbarr/little-coder](../repos/itayinbarr/little-coder.md) -- status=distilled, freshness=stale
+- [its-maestro-baby/maestro](../repos/its-maestro-baby/maestro.md) -- status=distilled, freshness=stale
+- [itspecialist111/hass-ai-orchestrator](../repos/itspecialist111/hass-ai-orchestrator.md) -- status=distilled, freshness=stale
+- [itwanger/paiagent](../repos/itwanger/paiagent.md) -- status=distilled, freshness=stale
 - [ivan-magda/swift-coding-agent](../repos/ivan-magda/swift-coding-agent.md) -- status=distilled, freshness=current
 - [ivanwng97/pixtuoid](../repos/ivanwng97/pixtuoid.md) -- status=distilled, freshness=current
 - [ivy-interactive/ivy-tendril](../repos/ivy-interactive/ivy-tendril.md) -- status=distilled, freshness=current

@@ -1,9 +1,9 @@
 # its-maestro-baby/maestro
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: multiplexer
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit a10500d09983 @ 2540374749b8bbe4
+Latest snapshot: commit a10500d09983 @ 34de115dcf8dfb5e
 
 ## Summary (orientation draft, not independently verified)
 

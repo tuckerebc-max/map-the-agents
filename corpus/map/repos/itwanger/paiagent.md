@@ -1,9 +1,9 @@
 # itwanger/paiagent
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: none recorded
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 05297308189f @ 136f02042d8f4a25
+Latest snapshot: commit 05297308189f @ 491a7f01e7c1307c
 
 ## Summary (orientation draft, not independently verified)
 

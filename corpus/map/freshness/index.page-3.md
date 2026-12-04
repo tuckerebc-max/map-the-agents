@@ -2,10 +2,6 @@
 
 Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 
-- [codefuse-ai/codefuse-muagent](../repos/codefuse-ai/codefuse-muagent.md) [coverage: partial]
-- [coder/xum](../repos/coder/xum.md) [coverage: partial]
-- [coderamp-labs/gitingest](../repos/coderamp-labs/gitingest.md) [coverage: partial]
-- [coderluii/holyclaude](../repos/coderluii/holyclaude.md) [coverage: partial]
 - [coleam00/archon](../repos/coleam00/archon.md) [coverage: partial]
 - [commandcodeai/command-code](../repos/commandcodeai/command-code.md) [coverage: complete]
 - [construct-worlds/construct](../repos/construct-worlds/construct.md) [coverage: partial]
@@ -131,6 +127,10 @@ Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 - [inmve/free-ai-coding](../repos/inmve/free-ai-coding.md) [coverage: partial]
 - [insforge/insforge](../repos/insforge/insforge.md) [coverage: partial]
 - [ishandutta2007/awesome-ai-code-editor](../repos/ishandutta2007/awesome-ai-code-editor.md) [coverage: complete]
+- [itayinbarr/little-coder](../repos/itayinbarr/little-coder.md) [coverage: partial]
+- [its-maestro-baby/maestro](../repos/its-maestro-baby/maestro.md) [coverage: partial]
+- [itspecialist111/hass-ai-orchestrator](../repos/itspecialist111/hass-ai-orchestrator.md) [coverage: partial]
+- [itwanger/paiagent](../repos/itwanger/paiagent.md) [coverage: partial]
 
 ## refresh-failed (74)
 

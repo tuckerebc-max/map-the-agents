@@ -2,10 +2,6 @@
 
 Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3.md)
 
-- [packtpublishing/agentic-coding-with-claude-code](../repos/packtpublishing/agentic-coding-with-claude-code.md) [coverage: complete]
-- [paean-ai/deeptide](../repos/paean-ai/deeptide.md) [coverage: partial]
-- [palm1r/qodeassist](../repos/palm1r/qodeassist.md) [coverage: partial]
-- [paoloanzn/microcodex](../repos/paoloanzn/microcodex.md) [coverage: complete]
 - [pardesco/hypernovum](../repos/pardesco/hypernovum.md) [coverage: partial]
 - [parthsareen/ducky](../repos/parthsareen/ducky.md) [coverage: complete]
 - [paseru/sinew](../repos/paseru/sinew.md) [coverage: complete]
@@ -357,7 +353,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [wuke123222/omnicode-agent](../repos/wuke123222/omnicode-agent.md)
 - [xerv-org/swades-agent](../repos/xerv-org/swades-agent.md)
 
-## stale (227)
+## stale (231)
 
 - [agentsmesh/agentsmesh](../repos/agentsmesh/agentsmesh.md) [coverage: partial]
 - [agnusdei1207/opencode-orchestrator](../repos/agnusdei1207/opencode-orchestrator.md) [coverage: partial]
@@ -457,3 +453,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [codeflash-ai/codeflash](../repos/codeflash-ai/codeflash.md) [coverage: partial]
 - [codefox-lab/codefox-cli](../repos/codefox-lab/codefox-cli.md) [coverage: partial]
 - [codefuse-ai/codefuse-chatbot](../repos/codefuse-ai/codefuse-chatbot.md) [coverage: partial]
+- [codefuse-ai/codefuse-muagent](../repos/codefuse-ai/codefuse-muagent.md) [coverage: partial]
+- [coder/xum](../repos/coder/xum.md) [coverage: partial]
+- [coderamp-labs/gitingest](../repos/coderamp-labs/gitingest.md) [coverage: partial]
+- [coderluii/holyclaude](../repos/coderluii/holyclaude.md) [coverage: partial]

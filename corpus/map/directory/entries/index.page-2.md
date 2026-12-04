@@ -50,31 +50,31 @@ Page 2 of 5. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [Codex Security (`codex-security`)](codex-security-7b7fe1faf5.md) -- published+backing+pages
 - [Codey (`codey`)](codey-1075e9f416.md) -- published+backing+pages
 - [Codiga (`codiga`)](codiga-63be7276f5.md) -- backing+pages
-- [coding-agent (`coding-agent`)](coding-agent-cc928dc9c6.md) -- published+backing
-- [coding_agent_account_manager (`coding-agent-account-manager`)](coding-agent-account-manager-bca0de7a9f.md) -- backing-only
-- [coding_agent_session_search (`coding-agent-session-search`)](coding-agent-session-search-a3c158bbc8.md) -- backing-only
-- [coding-agent-tips (`coding-agent-tips`)](coding-agent-tips-fa75180677.md) -- backing-only
-- [coding-agents-databricks-apps (`coding-agents-databricks-apps`)](coding-agents-databricks-apps-93e8eccf57.md) -- backing-only
-- [coding-agents-workshop (`coding-agents-workshop`)](coding-agents-workshop-17607c93a1.md) -- backing-only
-- [coding-the-coding-agents (`coding-the-coding-agents`)](coding-the-coding-agents-c5adb7cab4.md) -- backing-only
-- [Coding-Tutor (`coding-tutor`)](coding-tutor-7fe4bbd7a2.md) -- backing-only
-- [CodingAgentExplorer (`codingagentexplorer`)](codingagentexplorer-e65c783e6c.md) -- backing-only
-- [CodingIT (`codingit`)](codingit-e57f44bbf2.md) -- published+backing
-- [codinit-dev (`codinit-dev`)](codinit-dev-b8831a75b8.md) -- published+backing
-- [Codirigent (`codirigent`)](codirigent-be56bb030a.md) -- published+backing
-- [Cody by Sourcegraph (`cody-by-sourcegraph`)](cody-by-sourcegraph-193d245ac8.md) -- published+backing
-- [cody-public-snapshot (`cody-public-snapshot`)](cody-public-snapshot-f43138b78f.md) -- published+backing
-- [Cody (Sourcegraph) (`cody-sourcegraph`)](cody-sourcegraph-72e877b87b.md) -- published+backing
-- [colony repo (`colony-repo`)](colony-repo-6f4f359dbd.md) -- backing-only
-- [Comet (`comet`)](comet-d51f791051.md) -- backing-only
-- [Comfyui_Workflows (`comfyui-workflows`)](comfyui-workflows-4cd4bc2bc6.md) -- backing-only
-- [Command Code (`command-code`)](command-code-510abdbcad.md) -- published+backing
-- [companion (`companion`)](companion-c989edf182.md) -- backing-only
-- [companion-vscode (`companion-vscode`)](companion-vscode-058e8ace88.md) -- backing-only
-- [conch (`conch`)](conch-5fdde7b0e7.md) -- published+backing
-- [Concord (`concord-mcp`)](concord-mcp-1bb70bdbd3.md) -- backing-only
-- [Conductor (`conductor`)](conductor-0380db97ec.md) -- published+backing
-- [conduit-release (`conduit-release`)](conduit-release-b93fa9513c.md) -- published+backing
+- [coding-agent (`coding-agent`)](coding-agent-cc928dc9c6.md) -- published+backing+pages
+- [coding_agent_account_manager (`coding-agent-account-manager`)](coding-agent-account-manager-bca0de7a9f.md) -- backing+pages
+- [coding_agent_session_search (`coding-agent-session-search`)](coding-agent-session-search-a3c158bbc8.md) -- backing+pages
+- [coding-agent-tips (`coding-agent-tips`)](coding-agent-tips-fa75180677.md) -- backing+pages
+- [coding-agents-databricks-apps (`coding-agents-databricks-apps`)](coding-agents-databricks-apps-93e8eccf57.md) -- backing+pages
+- [coding-agents-workshop (`coding-agents-workshop`)](coding-agents-workshop-17607c93a1.md) -- backing+pages
+- [coding-the-coding-agents (`coding-the-coding-agents`)](coding-the-coding-agents-c5adb7cab4.md) -- backing+pages
+- [Coding-Tutor (`coding-tutor`)](coding-tutor-7fe4bbd7a2.md) -- backing+pages
+- [CodingAgentExplorer (`codingagentexplorer`)](codingagentexplorer-e65c783e6c.md) -- backing+pages
+- [CodingIT (`codingit`)](codingit-e57f44bbf2.md) -- published+backing+pages
+- [codinit-dev (`codinit-dev`)](codinit-dev-b8831a75b8.md) -- published+backing+pages
+- [Codirigent (`codirigent`)](codirigent-be56bb030a.md) -- published+backing+pages
+- [Cody by Sourcegraph (`cody-by-sourcegraph`)](cody-by-sourcegraph-193d245ac8.md) -- published+backing+pages
+- [cody-public-snapshot (`cody-public-snapshot`)](cody-public-snapshot-f43138b78f.md) -- published+backing+pages
+- [Cody (Sourcegraph) (`cody-sourcegraph`)](cody-sourcegraph-72e877b87b.md) -- published+backing+pages
+- [colony repo (`colony-repo`)](colony-repo-6f4f359dbd.md) -- backing+pages
+- [Comet (`comet`)](comet-d51f791051.md) -- backing+pages
+- [Comfyui_Workflows (`comfyui-workflows`)](comfyui-workflows-4cd4bc2bc6.md) -- backing+pages
+- [Command Code (`command-code`)](command-code-510abdbcad.md) -- published+backing+pages
+- [companion (`companion`)](companion-c989edf182.md) -- backing+pages
+- [companion-vscode (`companion-vscode`)](companion-vscode-058e8ace88.md) -- backing+pages
+- [conch (`conch`)](conch-5fdde7b0e7.md) -- published+backing+pages
+- [Concord (`concord-mcp`)](concord-mcp-1bb70bdbd3.md) -- backing+pages
+- [Conductor (`conductor`)](conductor-0380db97ec.md) -- published+backing+pages
+- [conduit-release (`conduit-release`)](conduit-release-b93fa9513c.md) -- published+backing+pages
 - [construct (`construct`)](construct-b252d4eb5a.md) -- published+backing
 - [context-engine-ai (`context-engine-ai`)](context-engine-ai-62e690d0f5.md) -- backing-only
 - [context-engineering-intro (`context-engineering-intro`)](context-engineering-intro-2aee74570c.md) -- backing-only

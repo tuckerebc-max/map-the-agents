@@ -1,9 +1,9 @@
 # itayinbarr/little-coder
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: agent
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit a9e467f2be43 @ c1c886905f97db58
+Latest snapshot: commit 89d4fa0af864 @ 460555b4cf27185e
 
 ## Summary (orientation draft, not independently verified)
 
