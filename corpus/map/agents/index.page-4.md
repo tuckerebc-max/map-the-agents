@@ -2,6 +2,9 @@
 
 Page 4 of 4. [First page](index.md) | [Previous](index.page-3.md)
 
+- [yeachan-heo/oh-my-claudecode](../repos/yeachan-heo/oh-my-claudecode.md) -- status=distilled, freshness=current
+- [yeagerai/yeagerai-agent](../repos/yeagerai/yeagerai-agent.md) -- status=blocked, freshness=refresh-failed
+- [yeoman/yeoman](../repos/yeoman/yeoman.md) -- status=distilled, freshness=current
 - [yerbapage/swe-debate](../repos/yerbapage/swe-debate.md) -- status=distilled, freshness=current
 - [yoanwai/agent-manager](../repos/yoanwai/agent-manager.md) -- status=distilled, freshness=current
 - [youssefvdel/qwengate](../repos/youssefvdel/qwengate.md) -- status=distilled, freshness=current

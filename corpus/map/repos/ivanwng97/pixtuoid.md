@@ -1,9 +1,10 @@
 # ivanwng97/pixtuoid
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: refresh-failed
 Catalog classes: multiplexer
 Origins: alltheagents.org-backing - Projects: none
 Latest snapshot: commit 61fa3012895f @ d6a2848ae934438e
+Last collection error: FetchFailed: redirect-refused http-301: https://api.github.com/repos/ivanwng97/pixtuoid
 
 ## Summary (orientation draft, not independently verified)
 

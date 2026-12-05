@@ -4,7 +4,7 @@ Page 1 of 4. [First page](index.md) | [Next](index.page-2.md)
 
 # Agents -- full index
 
-1079 repositories.
+1082 repositories.
 
 [Back to map index](../index.md)
 
@@ -36,6 +36,7 @@ Page 1 of 4. [First page](index.md) | [Next](index.page-2.md)
 - [a115/icodes](../repos/a115/icodes.md) -- status=distilled, freshness=current
 - [aaif-goose/goose](../repos/aaif-goose/goose.md) -- status=distilled, freshness=current
 - [aannoo/hcom](../repos/aannoo/hcom.md) -- status=distilled, freshness=current
+- [aarondfrancis/counselors](../repos/aarondfrancis/counselors.md) -- status=discovered, freshness=pending
 - [aaronkub/machine-learning-examples](../repos/aaronkub/machine-learning-examples.md) -- status=distilled, freshness=current
 - [aaronz345/codebase-argus](../repos/aaronz345/codebase-argus.md) -- status=distilled, freshness=current
 - [aattaran/deepclaude](../repos/aattaran/deepclaude.md) -- status=distilled, freshness=current
@@ -69,6 +70,7 @@ Page 1 of 4. [First page](index.md) | [Next](index.page-2.md)
 - [ai-maker-space/interactive-dev-environment-for-ai-engineers](../repos/ai-maker-space/interactive-dev-environment-for-ai-engineers.md) -- status=distilled, freshness=current
 - [ai4finance-foundation/finrobot](../repos/ai4finance-foundation/finrobot.md) -- status=distilled, freshness=stale
 - [aider-ai/aider](../repos/aider-ai/aider.md) -- status=distilled, freshness=stale
+- [aidreamy/co-sh](../repos/aidreamy/co-sh.md) -- status=discovered, freshness=pending
 - [airtai/fastagency](../repos/airtai/fastagency.md) -- status=blocked, freshness=refresh-failed
 - [aiwaves-cn/agents](../repos/aiwaves-cn/agents.md) -- status=distilled, freshness=current
 - [aizen-stack/aizen](../repos/aizen-stack/aizen.md) -- status=blocked, freshness=refresh-failed
@@ -353,5 +355,3 @@ Page 1 of 4. [First page](index.md) | [Next](index.page-2.md)
 - [flexigpt/agent-repoguardian](../repos/flexigpt/agent-repoguardian.md) -- status=blocked, freshness=refresh-failed
 - [flexpilot-ai/vscode-extension](../repos/flexpilot-ai/vscode-extension.md) -- status=distilled, freshness=current
 - [foundationagents/metagpt](../repos/foundationagents/metagpt.md) -- status=distilled, freshness=stale
-- [foundationagents/recode](../repos/foundationagents/recode.md) -- status=distilled, freshness=current
-- [fredericvan/pku_mdagent](../repos/fredericvan/pku_mdagent.md) -- status=distilled, freshness=stale

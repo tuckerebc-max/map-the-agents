@@ -1,9 +1,9 @@
 # ivy-interactive/ivy-tendril
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: multiplexer
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 3c17eb4573b3 @ 59bc3ebe842b1475
+Latest snapshot: commit ae5064bed7e7 @ 7895ecdd46ed519e
 
 ## Summary (orientation draft, not independently verified)
 

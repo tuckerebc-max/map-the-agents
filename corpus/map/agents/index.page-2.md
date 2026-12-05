@@ -2,6 +2,8 @@
 
 Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3.md)
 
+- [foundationagents/recode](../repos/foundationagents/recode.md) -- status=distilled, freshness=current
+- [fredericvan/pku_mdagent](../repos/fredericvan/pku_mdagent.md) -- status=distilled, freshness=stale
 - [friuns2/codex-mobile](../repos/friuns2/codex-mobile.md) -- status=distilled, freshness=refresh-failed
 - [fsoft-ai4code/hyperagent](../repos/fsoft-ai4code/hyperagent.md) -- status=distilled, freshness=current
 - [fstandhartinger/ralph-wiggum](../repos/fstandhartinger/ralph-wiggum.md) -- status=distilled, freshness=stale
@@ -122,11 +124,11 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [its-maestro-baby/maestro](../repos/its-maestro-baby/maestro.md) -- status=distilled, freshness=stale
 - [itspecialist111/hass-ai-orchestrator](../repos/itspecialist111/hass-ai-orchestrator.md) -- status=distilled, freshness=stale
 - [itwanger/paiagent](../repos/itwanger/paiagent.md) -- status=distilled, freshness=stale
-- [ivan-magda/swift-coding-agent](../repos/ivan-magda/swift-coding-agent.md) -- status=distilled, freshness=current
-- [ivanwng97/pixtuoid](../repos/ivanwng97/pixtuoid.md) -- status=distilled, freshness=current
-- [ivy-interactive/ivy-tendril](../repos/ivy-interactive/ivy-tendril.md) -- status=distilled, freshness=current
+- [ivan-magda/swift-coding-agent](../repos/ivan-magda/swift-coding-agent.md) -- status=distilled, freshness=stale
+- [ivanwng97/pixtuoid](../repos/ivanwng97/pixtuoid.md) -- status=distilled, freshness=refresh-failed
+- [ivy-interactive/ivy-tendril](../repos/ivy-interactive/ivy-tendril.md) -- status=distilled, freshness=stale
 - [iwangjian/coding-tutor](../repos/iwangjian/coding-tutor.md) -- status=distilled, freshness=current
-- [jacopone/antigravity-nix](../repos/jacopone/antigravity-nix.md) -- status=distilled, freshness=current
+- [jacopone/antigravity-nix](../repos/jacopone/antigravity-nix.md) -- status=distilled, freshness=stale
 - [jalalx/httpclientcodegenerator](../repos/jalalx/httpclientcodegenerator.md) -- status=distilled, freshness=current
 - [jawerty/autostartup](../repos/jawerty/autostartup.md) -- status=distilled, freshness=current
 - [jaycrl/mobilevc](../repos/jaycrl/mobilevc.md) -- status=distilled, freshness=current
@@ -350,5 +352,3 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [omnigent-ai/omnigent](../repos/omnigent-ai/omnigent.md) -- status=distilled, freshness=current
 - [ondateta/teta](../repos/ondateta/teta.md) -- status=distilled, freshness=current
 - [onecli/onecli](../repos/onecli/onecli.md) -- status=distilled, freshness=current
-- [onllm-dev/onui](../repos/onllm-dev/onui.md) -- status=distilled, freshness=current
-- [oooscoos/benzi](../repos/oooscoos/benzi.md) -- status=distilled, freshness=current

@@ -2,10 +2,6 @@
 
 Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3.md)
 
-- [pardesco/hypernovum](../repos/pardesco/hypernovum.md) [coverage: partial]
-- [parthsareen/ducky](../repos/parthsareen/ducky.md) [coverage: complete]
-- [paseru/sinew](../repos/paseru/sinew.md) [coverage: complete]
-- [pasky/claude.vim](../repos/pasky/claude.vim.md) [coverage: complete]
 - [patched-codes/patchwork](../repos/patched-codes/patchwork.md) [coverage: partial]
 - [patilshreyas/debroid](../repos/patilshreyas/debroid.md) [coverage: complete]
 - [patriceckhart/zot](../repos/patriceckhart/zot.md) [coverage: partial]
@@ -324,8 +320,10 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [zoo-code-org/zoo-code](../repos/zoo-code-org/zoo-code.md) [coverage: partial]
 - [zykjshadow/async](../repos/zykjshadow/async.md) [coverage: partial]
 
-## pending (26)
+## pending (29)
 
+- [aarondfrancis/counselors](../repos/aarondfrancis/counselors.md)
+- [aidreamy/co-sh](../repos/aidreamy/co-sh.md)
 - [andreylukin/bough](../repos/andreylukin/bough.md)
 - [clawdotnet/sharpclawcode](../repos/clawdotnet/sharpclawcode.md)
 - [coderbaba-si/coderbaba](../repos/coderbaba-si/coderbaba.md)
@@ -348,12 +346,13 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [scronkfinkle/byob](../repos/scronkfinkle/byob.md)
 - [shisa-ai/jouzu](../repos/shisa-ai/jouzu.md)
 - [staks-sor/ai-free](../repos/staks-sor/ai-free.md)
+- [tals/corgi](../repos/tals/corgi.md)
 - [tejas-soni/omnipilot](../repos/tejas-soni/omnipilot.md)
 - [tontinton/maki](../repos/tontinton/maki.md)
 - [wuke123222/omnicode-agent](../repos/wuke123222/omnicode-agent.md)
 - [xerv-org/swades-agent](../repos/xerv-org/swades-agent.md)
 
-## stale (231)
+## stale (234)
 
 - [agentsmesh/agentsmesh](../repos/agentsmesh/agentsmesh.md) [coverage: partial]
 - [agnusdei1207/opencode-orchestrator](../repos/agnusdei1207/opencode-orchestrator.md) [coverage: partial]
@@ -457,3 +456,5 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [coder/xum](../repos/coder/xum.md) [coverage: partial]
 - [coderamp-labs/gitingest](../repos/coderamp-labs/gitingest.md) [coverage: partial]
 - [coderluii/holyclaude](../repos/coderluii/holyclaude.md) [coverage: partial]
+- [coleam00/archon](../repos/coleam00/archon.md) [coverage: partial]
+- [commandcodeai/command-code](../repos/commandcodeai/command-code.md) [coverage: complete]

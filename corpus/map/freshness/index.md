@@ -8,7 +8,7 @@ Page 1 of 3. [First page](index.md) | [Next](index.page-2.md)
 
 Current means the dossier matches the latest locally collected snapshot. A lookup does not check upstream HEAD. Freshness does not measure evidence depth; see `coverage` for that.
 
-## current (748)
+## current (744)
 
 - [101dotxyz/gpteam](../repos/101dotxyz/gpteam.md) [coverage: complete]
 - [1jehuang/jcode](../repos/1jehuang/jcode.md) [coverage: partial]
@@ -200,11 +200,7 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [ise-uiuc/magicoder](../repos/ise-uiuc/magicoder.md) [coverage: complete]
 - [ismorphism/deepgame](../repos/ismorphism/deepgame.md) [coverage: complete]
 - [isrengel/installcursoreditorlinux](../repos/isrengel/installcursoreditorlinux.md) [coverage: complete]
-- [ivan-magda/swift-coding-agent](../repos/ivan-magda/swift-coding-agent.md) [coverage: partial]
-- [ivanwng97/pixtuoid](../repos/ivanwng97/pixtuoid.md) [coverage: partial]
-- [ivy-interactive/ivy-tendril](../repos/ivy-interactive/ivy-tendril.md) [coverage: partial]
 - [iwangjian/coding-tutor](../repos/iwangjian/coding-tutor.md) [coverage: complete]
-- [jacopone/antigravity-nix](../repos/jacopone/antigravity-nix.md) [coverage: complete]
 - [jalalx/httpclientcodegenerator](../repos/jalalx/httpclientcodegenerator.md) [coverage: complete]
 - [jawerty/autostartup](../repos/jawerty/autostartup.md) [coverage: complete]
 - [jaycrl/mobilevc](../repos/jaycrl/mobilevc.md) [coverage: partial]
@@ -437,3 +433,7 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [paean-ai/deeptide](../repos/paean-ai/deeptide.md) [coverage: partial]
 - [palm1r/qodeassist](../repos/palm1r/qodeassist.md) [coverage: partial]
 - [paoloanzn/microcodex](../repos/paoloanzn/microcodex.md) [coverage: complete]
+- [pardesco/hypernovum](../repos/pardesco/hypernovum.md) [coverage: partial]
+- [parthsareen/ducky](../repos/parthsareen/ducky.md) [coverage: complete]
+- [paseru/sinew](../repos/paseru/sinew.md) [coverage: complete]
+- [pasky/claude.vim](../repos/pasky/claude.vim.md) [coverage: complete]

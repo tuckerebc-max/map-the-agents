@@ -1,9 +1,9 @@
 # jacopone/antigravity-nix
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: none recorded
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 0d6f9760ee4d @ 29a598b1659b814e
+Latest snapshot: commit 6e1ea646aeb4 @ a1569d80684fceaf
 
 ## Summary (orientation draft, not independently verified)
 

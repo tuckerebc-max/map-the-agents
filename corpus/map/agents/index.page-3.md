@@ -2,6 +2,8 @@
 
 Page 3 of 4. [First page](index.md) | [Previous](index.page-2.md) | [Next](index.page-4.md)
 
+- [onllm-dev/onui](../repos/onllm-dev/onui.md) -- status=distilled, freshness=current
+- [oooscoos/benzi](../repos/oooscoos/benzi.md) -- status=distilled, freshness=current
 - [open-ide/debugai](../repos/open-ide/debugai.md) -- status=blocked, freshness=refresh-failed
 - [open-multi-agent/open-multi-agent](../repos/open-multi-agent/open-multi-agent.md) -- status=distilled, freshness=current
 - [openai/codex](../repos/openai/codex.md) -- status=distilled, freshness=current
@@ -232,6 +234,7 @@ Page 3 of 4. [First page](index.md) | [Previous](index.page-2.md) | [Next](index
 - [talha-ali-5365/instantrun](../repos/talha-ali-5365/instantrun.md) -- status=distilled, freshness=current
 - [talkcody/talkcody](../repos/talkcody/talkcody.md) -- status=distilled, freshness=current
 - [talmetis-labs/aizen](../repos/talmetis-labs/aizen.md) -- status=distilled, freshness=current
+- [tals/corgi](../repos/tals/corgi.md) -- status=discovered, freshness=pending
 - [tartarus-ai/tartarusai-cli](../repos/tartarus-ai/tartarusai-cli.md) -- status=distilled, freshness=current
 - [tarunms7/forge-orchestrator](../repos/tarunms7/forge-orchestrator.md) -- status=distilled, freshness=current
 - [tastyeffectco/sandboxd](../repos/tastyeffectco/sandboxd.md) -- status=distilled, freshness=current
@@ -349,6 +352,3 @@ Page 3 of 4. [First page](index.md) | [Previous](index.page-2.md) | [Next](index
 - [yashdev9274/supercli](../repos/yashdev9274/supercli.md) -- status=distilled, freshness=current
 - [yasinonline/agenticai](../repos/yasinonline/agenticai.md) -- status=blocked, freshness=refresh-failed
 - [yc-software/qm](../repos/yc-software/qm.md) -- status=distilled, freshness=current
-- [yeachan-heo/oh-my-claudecode](../repos/yeachan-heo/oh-my-claudecode.md) -- status=distilled, freshness=current
-- [yeagerai/yeagerai-agent](../repos/yeagerai/yeagerai-agent.md) -- status=blocked, freshness=refresh-failed
-- [yeoman/yeoman](../repos/yeoman/yeoman.md) -- status=distilled, freshness=current

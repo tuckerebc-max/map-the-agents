@@ -1,9 +1,9 @@
 # ivan-magda/swift-coding-agent
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: agent
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 88ed290dff95 @ 025e7d256d46b7f0
+Latest snapshot: commit 6a14b8156e9c @ 246c6f64c3334f0f
 
 ## Summary (orientation draft, not independently verified)
 

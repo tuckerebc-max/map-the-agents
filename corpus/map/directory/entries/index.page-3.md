@@ -2,6 +2,7 @@
 
 Page 3 of 5. [First page](index.md) | [Previous](index.page-2.md) | [Next](index.page-4.md)
 
+- [HALO (`halo`)](halo-a4e63bcacf.md) -- backing-only
 - [Halv (`halv`)](halv-f544d39eee.md) -- published-only
 - [handoff (`handoff`)](handoff-249215fed8.md) -- published+backing
 - [Handshake (`handshake`)](handshake-dfff30d188.md) -- published-only
@@ -329,4 +330,3 @@ Page 3 of 5. [First page](index.md) | [Previous](index.page-2.md) | [Next](index
 - [OpenChamber (`openchamber`)](openchamber-d926af35e9.md) -- published+backing
 - [openclaw-code-agent (`openclaw-code-agent`)](openclaw-code-agent-3923cac69c.md) -- published+backing
 - [OpenCode (`opencode`)](opencode-62f8e1ec09.md) -- published+backing
-- [opencode-android (`opencode-android`)](opencode-android-a9e449ec55.md) -- backing-only

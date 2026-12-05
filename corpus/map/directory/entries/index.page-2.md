@@ -75,30 +75,31 @@ Page 2 of 5. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [Concord (`concord-mcp`)](concord-mcp-1bb70bdbd3.md) -- backing+pages
 - [Conductor (`conductor`)](conductor-0380db97ec.md) -- published+backing+pages
 - [conduit-release (`conduit-release`)](conduit-release-b93fa9513c.md) -- published+backing+pages
-- [construct (`construct`)](construct-b252d4eb5a.md) -- published+backing
-- [context-engine-ai (`context-engine-ai`)](context-engine-ai-62e690d0f5.md) -- backing-only
-- [context-engineering-intro (`context-engineering-intro`)](context-engineering-intro-2aee74570c.md) -- backing-only
-- [context-hub (`context-hub`)](context-hub-663b92ba0a.md) -- backing-only
-- [ContextCode by ContextStream (`contextcode-by-contextstream`)](contextcode-by-contextstream-bafbba530a.md) -- backing-only
-- [contextvc (`contextvc`)](contextvc-71236aef99.md) -- backing-only
-- [Continous AI (`continous-ai`)](continous-ai-f73eee736c.md) -- backing-only
-- [Continue (`continue`)](continue-e256ee8e7a.md) -- published+backing
-- [Contral (`contral`)](contral-f2eb735ab0.md) -- published+backing
-- [Copilot Workspace (`copilot-workspace`)](copilot-workspace-abb10e3a29.md) -- published+backing
-- [CORAL (`coral`)](coral-f39fd90734.md) -- backing-only
-- [core-termux (`core-termux`)](core-termux-24049b06b8.md) -- backing-only
-- [CoreCoder (`corecoder`)](corecoder-12f0b02b5d.md) -- published+backing
-- [Corgea (`corgea`)](corgea-49b3b74133.md) -- published+backing
-- [Corgi (`corgi`)](corgi-54b6ca6e5c.md) -- published-only
-- [CornMCP (`cornmcp`)](cornmcp-809100cc6b.md) -- backing-only
-- [Coro Code (`coro-code`)](coro-code-d6f7b8cdff.md) -- published+backing
-- [cortex (`cortex`)](cortex-1ee11af4ed.md) -- backing-only
-- [Cortex Code CLI (`cortex-code-cli`)](cortex-code-cli-9cae66ca22.md) -- published+backing
-- [co-sh (`cosh`)](cosh-9b34fd93d0.md) -- published-only
-- [Cosmo (`cosmo`)](cosmo-98f4270f09.md) -- backing-only
-- [counselors (`counselors`)](counselors-9d296ea2fc.md) -- published-only
-- [Coven (`coven`)](coven-eb30e82be2.md) -- published-only
-- [cowork-to-code-bridge (`cowork-to-code-bridge`)](cowork-to-code-bridge-efa3032906.md) -- backing-only
+- [construct (`construct`)](construct-b252d4eb5a.md) -- published+backing+pages
+- [context-engine-ai (`context-engine-ai`)](context-engine-ai-62e690d0f5.md) -- backing+pages
+- [context-engineering-intro (`context-engineering-intro`)](context-engineering-intro-2aee74570c.md) -- backing+pages
+- [context-hub (`context-hub`)](context-hub-663b92ba0a.md) -- backing+pages
+- [ContextCode by ContextStream (`contextcode-by-contextstream`)](contextcode-by-contextstream-bafbba530a.md) -- backing+pages
+- [contextvc (`contextvc`)](contextvc-71236aef99.md) -- backing+pages
+- [Continous AI (`continous-ai`)](continous-ai-f73eee736c.md) -- backing+pages
+- [Continue (`continue`)](continue-e256ee8e7a.md) -- published+backing+pages
+- [Contral (`contral`)](contral-f2eb735ab0.md) -- published+backing+pages
+- [Copilot Workspace (`copilot-workspace`)](copilot-workspace-abb10e3a29.md) -- published+backing+pages
+- [CORAL (`coral`)](coral-f39fd90734.md) -- backing+pages
+- [core-termux (`core-termux`)](core-termux-24049b06b8.md) -- backing+pages
+- [CoreCoder (`corecoder`)](corecoder-12f0b02b5d.md) -- published+backing+pages
+- [Corgea (`corgea`)](corgea-49b3b74133.md) -- published+backing+pages
+- [Corgi (`corgi`)](corgi-54b6ca6e5c.md) -- published+pages
+- [CornMCP (`cornmcp`)](cornmcp-809100cc6b.md) -- backing+pages
+- [Coro Code (`coro-code`)](coro-code-d6f7b8cdff.md) -- published+backing+pages
+- [cortex (`cortex`)](cortex-1ee11af4ed.md) -- backing+pages
+- [Cortex Code CLI (`cortex-code-cli`)](cortex-code-cli-9cae66ca22.md) -- published+backing+pages
+- [co-sh (`cosh`)](cosh-9b34fd93d0.md) -- published+pages
+- [Cosmo (`cosmo`)](cosmo-98f4270f09.md) -- backing+pages
+- [counselors (`counselors`)](counselors-9d296ea2fc.md) -- published+pages
+- [Coven (`coven`)](coven-eb30e82be2.md) -- published+pages
+- [Coven Gateway (`coven-gateway`)](coven-gateway-c70ff94a93.md) -- pages-only
+- [cowork-to-code-bridge (`cowork-to-code-bridge`)](cowork-to-code-bridge-efa3032906.md) -- backing+pages
 - [coze-studio (`coze-studio`)](coze-studio-47d58acde7.md) -- backing-only
 - [cre-acquisition-orchestrator (`cre-acquisition-orchestrator`)](cre-acquisition-orchestrator-b28e102612.md) -- backing-only
 - [Create-Actionsprs (`create-actionsprs`)](create-actionsprs-f12f24fb31.md) -- backing-only
@@ -333,4 +334,3 @@ Page 2 of 5. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [gwq (`gwq`)](gwq-28b19240f9.md) -- backing-only
 - [h5i (`h5i`)](h5i-6d993d4705.md) -- backing-only
 - [hal-9000 (`hal-9000`)](hal-9000-be0b72f095.md) -- backing-only
-- [HALO (`halo`)](halo-a4e63bcacf.md) -- backing-only

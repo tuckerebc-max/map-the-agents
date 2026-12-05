@@ -2,8 +2,6 @@
 
 Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 
-- [coleam00/archon](../repos/coleam00/archon.md) [coverage: partial]
-- [commandcodeai/command-code](../repos/commandcodeai/command-code.md) [coverage: complete]
 - [construct-worlds/construct](../repos/construct-worlds/construct.md) [coverage: partial]
 - [continuedev/continue](../repos/continuedev/continue.md) [coverage: partial]
 - [cortexkit/aft](../repos/cortexkit/aft.md) [coverage: partial]
@@ -131,8 +129,11 @@ Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 - [its-maestro-baby/maestro](../repos/its-maestro-baby/maestro.md) [coverage: partial]
 - [itspecialist111/hass-ai-orchestrator](../repos/itspecialist111/hass-ai-orchestrator.md) [coverage: partial]
 - [itwanger/paiagent](../repos/itwanger/paiagent.md) [coverage: partial]
+- [ivan-magda/swift-coding-agent](../repos/ivan-magda/swift-coding-agent.md) [coverage: partial]
+- [ivy-interactive/ivy-tendril](../repos/ivy-interactive/ivy-tendril.md) [coverage: partial]
+- [jacopone/antigravity-nix](../repos/jacopone/antigravity-nix.md) [coverage: complete]
 
-## refresh-failed (74)
+## refresh-failed (75)
 
 - [0xpayne/gpt-migrate](../repos/0xpayne/gpt-migrate.md) -- FetchFailed
 - [airtai/fastagency](../repos/airtai/fastagency.md) -- FetchFailed
@@ -172,6 +173,7 @@ Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 - [hexmammamia74/cursor-ai-pro-download-2026](../repos/hexmammamia74/cursor-ai-pro-download-2026.md) -- FetchFailed
 - [hotovo/aider-desk](../repos/hotovo/aider-desk.md) -- FetchFailed [coverage: partial]
 - [incredibledevhq/incredible.dev](../repos/incredibledevhq/incredible.dev.md) -- FetchFailed [coverage: complete]
+- [ivanwng97/pixtuoid](../repos/ivanwng97/pixtuoid.md) -- FetchFailed [coverage: partial]
 - [joaomdmoura/crewai](../repos/joaomdmoura/crewai.md) -- FetchFailed
 - [laris-co/multi-agent-workflow-kit](../repos/laris-co/multi-agent-workflow-kit.md) -- FetchFailed
 - [launsion-boop/echocoding](../repos/launsion-boop/echocoding.md) -- FetchFailed
