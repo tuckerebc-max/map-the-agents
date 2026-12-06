@@ -100,31 +100,31 @@ Page 2 of 5. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [Coven (`coven`)](coven-eb30e82be2.md) -- published+pages
 - [Coven Gateway (`coven-gateway`)](coven-gateway-c70ff94a93.md) -- pages-only
 - [cowork-to-code-bridge (`cowork-to-code-bridge`)](cowork-to-code-bridge-efa3032906.md) -- backing+pages
-- [coze-studio (`coze-studio`)](coze-studio-47d58acde7.md) -- backing-only
-- [cre-acquisition-orchestrator (`cre-acquisition-orchestrator`)](cre-acquisition-orchestrator-b28e102612.md) -- backing-only
-- [Create-Actionsprs (`create-actionsprs`)](create-actionsprs-f12f24fb31.md) -- backing-only
-- [Create.xyz (`createxyz`)](createxyz-05ea2f34f3.md) -- published+backing
-- [Creatr (`creatr`)](creatr-d92312626d.md) -- published+backing
-- [Crew44 (`crew44`)](crew44-983aec9c99.md) -- published+backing
-- [CrewAI (`crewai`)](crewai-57090017a8.md) -- published+backing
-- [Crewai-101 (`crewai-101`)](crewai-101-3829d2859f.md) -- backing-only
-- [CrewArgo (`crewargo`)](crewargo-02cbf46292.md) -- published+backing
-- [Crewplane (`crewplane`)](crewplane-068742bbba.md) -- published+backing
-- [CrickCoder AI IDE (`crickcoder-ai-ide`)](crickcoder-ai-ide-39845e567d.md) -- published+backing
-- [Crispy (`crispy`)](crispy-127c2817bd.md) -- published+backing
-- [Crush (`crush`)](crush-daecc0bd28.md) -- published+backing
-- [Crystal (`crystal`)](crystal-60a0f78b50.md) -- published+backing
-- [crystl (`crystl`)](crystl-161e855d78.md) -- published+backing
-- [CS146S_CN (`cs146s-cn`)](cs146s-cn-03abd06617.md) -- backing-only
-- [cto.new (`ctonew`)](ctonew-594305ef75.md) -- published+backing
-- [cuga-agent (`cuga-agent`)](cuga-agent-b8ff91417e.md) -- published+backing
-- [Cursor (`cursor`)](cursor-46a4eebd20.md) -- published+backing
-- [cursor-agent (`cursor-agent`)](cursor-agent-4bae6fa054.md) -- published+backing
-- [Cursor AI Automated Team (`cursor-ai-automated-team`)](cursor-ai-automated-team-49307ac658.md) -- backing-only
-- [Cursor-AI-Pro-Download-2026 (`cursor-ai-pro-download-2026`)](cursor-ai-pro-download-2026-a11a7f74f6.md) -- backing-only
-- [cursor-bridge (`cursor-bridge`)](cursor-bridge-797ce8126a.md) -- backing-only
-- [cursor-in-browser (`cursor-in-browser`)](cursor-in-browser-7ab42a72b9.md) -- backing-only
-- [Cursor Memories / Automations (CMA) (`cursor-memories-automations-cma`)](cursor-memories-automations-cma-3337385c28.md) -- backing-only
+- [coze-studio (`coze-studio`)](coze-studio-47d58acde7.md) -- backing+pages
+- [cre-acquisition-orchestrator (`cre-acquisition-orchestrator`)](cre-acquisition-orchestrator-b28e102612.md) -- backing+pages
+- [Create-Actionsprs (`create-actionsprs`)](create-actionsprs-f12f24fb31.md) -- backing+pages
+- [Create.xyz (`createxyz`)](createxyz-05ea2f34f3.md) -- published+backing+pages
+- [Creatr (`creatr`)](creatr-d92312626d.md) -- published+backing+pages
+- [Crew44 (`crew44`)](crew44-983aec9c99.md) -- published+backing+pages
+- [CrewAI (`crewai`)](crewai-57090017a8.md) -- published+backing+pages
+- [Crewai-101 (`crewai-101`)](crewai-101-3829d2859f.md) -- backing+pages
+- [CrewArgo (`crewargo`)](crewargo-02cbf46292.md) -- published+backing+pages
+- [Crewplane (`crewplane`)](crewplane-068742bbba.md) -- published+backing+pages
+- [CrickCoder AI IDE (`crickcoder-ai-ide`)](crickcoder-ai-ide-39845e567d.md) -- published+backing+pages
+- [Crispy (`crispy`)](crispy-127c2817bd.md) -- published+backing+pages
+- [Crush (`crush`)](crush-daecc0bd28.md) -- published+backing+pages
+- [Crystal (`crystal`)](crystal-60a0f78b50.md) -- published+backing+pages
+- [crystl (`crystl`)](crystl-161e855d78.md) -- published+backing+pages
+- [CS146S_CN (`cs146s-cn`)](cs146s-cn-03abd06617.md) -- backing+pages
+- [cto.new (`ctonew`)](ctonew-594305ef75.md) -- published+backing+pages
+- [cuga-agent (`cuga-agent`)](cuga-agent-b8ff91417e.md) -- published+backing+pages
+- [Cursor (`cursor`)](cursor-46a4eebd20.md) -- published+backing+pages
+- [cursor-agent (`cursor-agent`)](cursor-agent-4bae6fa054.md) -- published+backing+pages
+- [Cursor AI Automated Team (`cursor-ai-automated-team`)](cursor-ai-automated-team-49307ac658.md) -- backing+pages
+- [Cursor-AI-Pro-Download-2026 (`cursor-ai-pro-download-2026`)](cursor-ai-pro-download-2026-a11a7f74f6.md) -- backing+pages
+- [cursor-bridge (`cursor-bridge`)](cursor-bridge-797ce8126a.md) -- backing+pages
+- [cursor-in-browser (`cursor-in-browser`)](cursor-in-browser-7ab42a72b9.md) -- backing+pages
+- [Cursor Memories / Automations (CMA) (`cursor-memories-automations-cma`)](cursor-memories-automations-cma-3337385c28.md) -- backing+pages
 - [CybeDefend (`cybedefend`)](cybedefend-1013dce338.md) -- published+backing
 - [Cyclops (`cyclops`)](cyclops-9ad08878dc.md) -- published+backing
 - [CyCode (`cycode`)](cycode-5d776c6bd1.md) -- published+backing

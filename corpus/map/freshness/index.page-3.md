@@ -2,9 +2,6 @@
 
 Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 
-- [construct-worlds/construct](../repos/construct-worlds/construct.md) [coverage: partial]
-- [continuedev/continue](../repos/continuedev/continue.md) [coverage: partial]
-- [cortexkit/aft](../repos/cortexkit/aft.md) [coverage: partial]
 - [cosai-oasis/project-codeguard](../repos/cosai-oasis/project-codeguard.md) [coverage: partial]
 - [cpoile/claudemacs](../repos/cpoile/claudemacs.md) [coverage: complete]
 - [crewaiinc/crewai](../repos/crewaiinc/crewai.md) [coverage: partial]
@@ -132,6 +129,9 @@ Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 - [ivan-magda/swift-coding-agent](../repos/ivan-magda/swift-coding-agent.md) [coverage: partial]
 - [ivy-interactive/ivy-tendril](../repos/ivy-interactive/ivy-tendril.md) [coverage: partial]
 - [jacopone/antigravity-nix](../repos/jacopone/antigravity-nix.md) [coverage: complete]
+- [jaycrl/mobilevc](../repos/jaycrl/mobilevc.md) [coverage: partial]
+- [jazzenchen/vibearound](../repos/jazzenchen/vibearound.md) [coverage: partial]
+- [jcast90/relay](../repos/jcast90/relay.md) [coverage: partial]
 
 ## refresh-failed (75)
 

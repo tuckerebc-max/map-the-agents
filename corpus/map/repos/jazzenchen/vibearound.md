@@ -1,9 +1,9 @@
 # jazzenchen/vibearound
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: multiplexer
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 1654259bbb0e @ 7297fd70b15bc22e
+Latest snapshot: commit 1654259bbb0e @ 704f17f057c308e8
 
 ## Summary (orientation draft, not independently verified)
 

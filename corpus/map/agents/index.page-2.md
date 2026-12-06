@@ -131,9 +131,9 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [jacopone/antigravity-nix](../repos/jacopone/antigravity-nix.md) -- status=distilled, freshness=stale
 - [jalalx/httpclientcodegenerator](../repos/jalalx/httpclientcodegenerator.md) -- status=distilled, freshness=current
 - [jawerty/autostartup](../repos/jawerty/autostartup.md) -- status=distilled, freshness=current
-- [jaycrl/mobilevc](../repos/jaycrl/mobilevc.md) -- status=distilled, freshness=current
-- [jazzenchen/vibearound](../repos/jazzenchen/vibearound.md) -- status=distilled, freshness=current
-- [jcast90/relay](../repos/jcast90/relay.md) -- status=distilled, freshness=current
+- [jaycrl/mobilevc](../repos/jaycrl/mobilevc.md) -- status=distilled, freshness=stale
+- [jazzenchen/vibearound](../repos/jazzenchen/vibearound.md) -- status=distilled, freshness=stale
+- [jcast90/relay](../repos/jcast90/relay.md) -- status=distilled, freshness=stale
 - [jcodesmore/ai-website-cloner-template](../repos/jcodesmore/ai-website-cloner-template.md) -- status=distilled, freshness=current
 - [jcz2020/par](../repos/jcz2020/par.md) -- status=distilled, freshness=current
 - [jduckles/git-collaboration](../repos/jduckles/git-collaboration.md) -- status=distilled, freshness=current

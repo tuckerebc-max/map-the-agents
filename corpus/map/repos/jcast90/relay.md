@@ -1,9 +1,9 @@
 # jcast90/relay
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: multiplexer
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 7bd5a2f6a13c @ eb9f73091bfb91b5
+Latest snapshot: commit 7bd5a2f6a13c @ ec52ad659a2caa9a
 
 ## Summary (orientation draft, not independently verified)
 

@@ -1,9 +1,9 @@
 # jaycrl/mobilevc
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: multiplexer
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 8f9eb5a13f41 @ 3de314f7245aeedf
+Latest snapshot: commit df17a4c2009c @ 7ba1e73d6d0629e9
 
 ## Summary (orientation draft, not independently verified)
 

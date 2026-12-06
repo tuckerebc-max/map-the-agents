@@ -2,9 +2,6 @@
 
 Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3.md)
 
-- [patched-codes/patchwork](../repos/patched-codes/patchwork.md) [coverage: partial]
-- [patilshreyas/debroid](../repos/patilshreyas/debroid.md) [coverage: complete]
-- [patriceckhart/zot](../repos/patriceckhart/zot.md) [coverage: partial]
 - [patrickdappollonio/dux](../repos/patrickdappollonio/dux.md) [coverage: complete]
 - [pawanosman/opencursor](../repos/pawanosman/opencursor.md) [coverage: complete]
 - [pchalasani/claude-code-tools](../repos/pchalasani/claude-code-tools.md) [coverage: partial]
@@ -352,7 +349,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [wuke123222/omnicode-agent](../repos/wuke123222/omnicode-agent.md)
 - [xerv-org/swades-agent](../repos/xerv-org/swades-agent.md)
 
-## stale (234)
+## stale (237)
 
 - [agentsmesh/agentsmesh](../repos/agentsmesh/agentsmesh.md) [coverage: partial]
 - [agnusdei1207/opencode-orchestrator](../repos/agnusdei1207/opencode-orchestrator.md) [coverage: partial]
@@ -458,3 +455,6 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [coderluii/holyclaude](../repos/coderluii/holyclaude.md) [coverage: partial]
 - [coleam00/archon](../repos/coleam00/archon.md) [coverage: partial]
 - [commandcodeai/command-code](../repos/commandcodeai/command-code.md) [coverage: complete]
+- [construct-worlds/construct](../repos/construct-worlds/construct.md) [coverage: partial]
+- [continuedev/continue](../repos/continuedev/continue.md) [coverage: partial]
+- [cortexkit/aft](../repos/cortexkit/aft.md) [coverage: partial]

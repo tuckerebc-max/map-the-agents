@@ -165,7 +165,6 @@
 - [cuga-agent](../entries/cuga-agent-b8ff91417e.md)
 - [cursor](../entries/cursor-46a4eebd20.md)
 - [cursor-agent](../entries/cursor-agent-4bae6fa054.md)
-- [cursor-memories-automations-cma](../entries/cursor-memories-automations-cma-3337385c28.md)
 - [cybedefend](../entries/cybedefend-1013dce338.md)
 - [cycode](../entries/cycode-5d776c6bd1.md)
 - [damocles](../entries/damocles-bb4ef13a39.md)

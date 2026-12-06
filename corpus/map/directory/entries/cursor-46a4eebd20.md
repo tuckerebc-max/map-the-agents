@@ -2,7 +2,7 @@
 
 [Back to directory index](../index.md)
 
-Directory membership: published+backing.
+Directory membership: published+backing+pages.
 
 - Category: agent
 - Provider/maker: cursor
@@ -22,6 +22,8 @@ Repository map entry: [cursor/cursor](../../repos/cursor/cursor.md) (source: bac
 
 ## Description
 
-(published index `description`, not a verified repo-code finding)
-Cursor began as a VS Code fork with AI-assisted editing and has grown into a full agentic development platform used by individual developers and large engineering organizations. Its agents operate in
-Sources: [published index (sha256:dbc3ded38a45)](https://alltheagents.org/agents.json); [backing feed @ 59c63290fc63](https://github.com/prime-radiant-inc/alltheagents.org/blob/59c63290fc6391f18c769634a4982f7f5e63fe99/_data/agents.json)
+Highlight (site page `what_makes_it_special`): AI-powered IDE with multi-agent collaboration, fleets of parallel agents working for hours or days, built-in marketplace with plugins, Plan Mission Control, and support for multiple model providers including bring-your-own-model. Closed source; GitHub repo contains only issue templates.
+
+(captured site page body (agents/cursor.md), not a verified repo-code finding)
+Cursor began as a VS Code fork with AI-assisted editing and has grown into a full agentic development platform used by individual developers and large engineering organizations. Its agents operate in several modes — inline edits, an interactive agent chat, and background cloud agents — and can run in parallel for hours or days, with Plan Mission Control giving oversight of long-running fleets. The platform supports multiple model providers configured per user, an in-IDE plugin marketplace, MCP integrations, and event-triggered Automations that execute in cloud sandboxes. The IDE itself is proprietary and distributed from cursor.com, with the public GitHub repository serving only as an issue tracker; revenue comes from subscription tiers for individuals and enterprises.
+Sources: [published index (sha256:dbc3ded38a45)](https://alltheagents.org/agents.json); [backing feed @ 59c63290fc63](https://github.com/prime-radiant-inc/alltheagents.org/blob/59c63290fc6391f18c769634a4982f7f5e63fe99/_data/agents.json); [site page @ 59c63290fc63](https://github.com/prime-radiant-inc/alltheagents.org/blob/59c63290fc6391f18c769634a4982f7f5e63fe99/agents/cursor.md)
