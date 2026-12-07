@@ -1,9 +1,9 @@
 # jetbrains/youtrack-workflows
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: none recorded
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 0826bbf16fde @ aad11f420b626807
+Latest snapshot: commit 76191189e5b2 @ fa4494aaa621b445
 
 ## Summary (orientation draft, not independently verified)
 

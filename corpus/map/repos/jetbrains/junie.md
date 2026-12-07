@@ -1,9 +1,9 @@
 # jetbrains/junie
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: agent
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 02f117f99d3a @ 67e12109739a8d65
+Latest snapshot: commit 7de5ea1ca0a5 @ ac8056a32e668ad9
 
 ## Summary (orientation draft, not independently verified)
 

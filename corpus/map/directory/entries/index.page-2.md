@@ -125,31 +125,31 @@ Page 2 of 5. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [cursor-bridge (`cursor-bridge`)](cursor-bridge-797ce8126a.md) -- backing+pages
 - [cursor-in-browser (`cursor-in-browser`)](cursor-in-browser-7ab42a72b9.md) -- backing+pages
 - [Cursor Memories / Automations (CMA) (`cursor-memories-automations-cma`)](cursor-memories-automations-cma-3337385c28.md) -- backing+pages
-- [CybeDefend (`cybedefend`)](cybedefend-1013dce338.md) -- published+backing
-- [Cyclops (`cyclops`)](cyclops-9ad08878dc.md) -- published+backing
-- [CyCode (`cycode`)](cycode-5d776c6bd1.md) -- published+backing
-- [Cykel (`cykel`)](cykel-75ff5eb0a4.md) -- backing-only
-- [Dagger (`dagger`)](dagger-6415fae65a.md) -- backing-only
-- [damocles (`damocles`)](damocles-bb4ef13a39.md) -- published+backing
-- [Dance-Ai-Research-Project (`dance-ai-research-project`)](dance-ai-research-project-3c395dc869.md) -- backing-only
-- [Darce (`darce`)](darce-c30bddcbda.md) -- published+backing
-- [Databutton (`databutton`)](databutton-e785523bad.md) -- published+backing
-- [Datasette Agent (`datasette-agent`)](datasette-agent-8fe9ea43bb.md) -- published-only
-- [dbt Copilot (`dbt-copilot`)](dbt-copilot-e32017cadd.md) -- published+backing
-- [DD Code GUI (`dd-code-gui`)](dd-code-gui-7ed3b3ccc4.md) -- published+backing
-- [debroid (`debroid`)](debroid-d508741387.md) -- backing-only
-- [Debugai (`debugai`)](debugai-1e5dbd0734.md) -- backing-only
-- [Deep Agents Code (`deep-agents-code`)](deep-agents-code-c38b541e8a.md) -- published+backing
-- [deep-swe (`deep-swe`)](deep-swe-05e5f66593.md) -- backing-only
-- [deepagent-code (`deepagent-code`)](deepagent-code-b3b10578e7.md) -- published+backing
-- [deepclaude (`deepclaude`)](deepclaude-956eb3c4a4.md) -- backing-only
-- [DeepCode (`deepcode`)](deepcode-392bc5840b.md) -- published+backing
-- [DeepCode (Snyk) (`deepcode-snyk`)](deepcode-snyk-cfa1b3c841.md) -- backing-only
-- [DeepCopilot (`deepcopilot`)](deepcopilot-4c4213b1ed.md) -- published+backing
-- [DeepGame (`deepgame`)](deepgame-240494207d.md) -- backing-only
-- [deepsec (`deepsec`)](deepsec-2530a97db1.md) -- backing-only
-- [deepseek-cli (`deepseek-cli`)](deepseek-cli-0720c33a76.md) -- published+backing
-- [DeepSeek Coder (`deepseek-coder`)](deepseek-coder-b8f4b7a28d.md) -- backing-only
+- [CybeDefend (`cybedefend`)](cybedefend-1013dce338.md) -- published+backing+pages
+- [Cyclops (`cyclops`)](cyclops-9ad08878dc.md) -- published+backing+pages
+- [CyCode (`cycode`)](cycode-5d776c6bd1.md) -- published+backing+pages
+- [Cykel (`cykel`)](cykel-75ff5eb0a4.md) -- backing+pages
+- [Dagger (`dagger`)](dagger-6415fae65a.md) -- backing+pages
+- [damocles (`damocles`)](damocles-bb4ef13a39.md) -- published+backing+pages
+- [Dance-Ai-Research-Project (`dance-ai-research-project`)](dance-ai-research-project-3c395dc869.md) -- backing+pages
+- [Darce (`darce`)](darce-c30bddcbda.md) -- published+backing+pages
+- [Databutton (`databutton`)](databutton-e785523bad.md) -- published+backing+pages
+- [Datasette Agent (`datasette-agent`)](datasette-agent-8fe9ea43bb.md) -- published+pages
+- [dbt Copilot (`dbt-copilot`)](dbt-copilot-e32017cadd.md) -- published+backing+pages
+- [DD Code GUI (`dd-code-gui`)](dd-code-gui-7ed3b3ccc4.md) -- published+backing+pages
+- [debroid (`debroid`)](debroid-d508741387.md) -- backing+pages
+- [Debugai (`debugai`)](debugai-1e5dbd0734.md) -- backing+pages
+- [Deep Agents Code (`deep-agents-code`)](deep-agents-code-c38b541e8a.md) -- published+backing+pages
+- [deep-swe (`deep-swe`)](deep-swe-05e5f66593.md) -- backing+pages
+- [deepagent-code (`deepagent-code`)](deepagent-code-b3b10578e7.md) -- published+backing+pages
+- [deepclaude (`deepclaude`)](deepclaude-956eb3c4a4.md) -- backing+pages
+- [DeepCode (`deepcode`)](deepcode-392bc5840b.md) -- published+backing+pages
+- [DeepCode (Snyk) (`deepcode-snyk`)](deepcode-snyk-cfa1b3c841.md) -- backing+pages
+- [DeepCopilot (`deepcopilot`)](deepcopilot-4c4213b1ed.md) -- published+backing+pages
+- [DeepGame (`deepgame`)](deepgame-240494207d.md) -- backing+pages
+- [deepsec (`deepsec`)](deepsec-2530a97db1.md) -- backing+pages
+- [deepseek-cli (`deepseek-cli`)](deepseek-cli-0720c33a76.md) -- published+backing+pages
+- [DeepSeek Coder (`deepseek-coder`)](deepseek-coder-b8f4b7a28d.md) -- backing+pages
 - [deepseek-engineer (`deepseek-engineer`)](deepseek-engineer-918f89117d.md) -- published+backing
 - [DeepSeek Harness WebUI (`deepseek-harness-webui`)](deepseek-harness-webui-78ea433268.md) -- published+backing
 - [DeepSeek Reasonix (`deepseek-reasonix`)](deepseek-reasonix-58bea66dfd.md) -- published+backing

@@ -1,9 +1,9 @@
 # jcodesmore/ai-website-cloner-template
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: none recorded
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 92872bc40ced @ 62fbb0920530124a
+Latest snapshot: commit 14085f8ba2a1 @ 5c28578b66d7b106
 
 ## Summary (orientation draft, not independently verified)
 

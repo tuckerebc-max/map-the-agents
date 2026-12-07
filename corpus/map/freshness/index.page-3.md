@@ -2,10 +2,6 @@
 
 Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 
-- [cosai-oasis/project-codeguard](../repos/cosai-oasis/project-codeguard.md) [coverage: partial]
-- [cpoile/claudemacs](../repos/cpoile/claudemacs.md) [coverage: complete]
-- [crewaiinc/crewai](../repos/crewaiinc/crewai.md) [coverage: partial]
-- [crewplaneai/crewplane](../repos/crewplaneai/crewplane.md) [coverage: partial]
 - [cuga-project/cuga-agent](../repos/cuga-project/cuga-agent.md) [coverage: partial]
 - [d-kimuson/claude-code-viewer](../repos/d-kimuson/claude-code-viewer.md) [coverage: partial]
 - [d-kuro/gwq](../repos/d-kuro/gwq.md) [coverage: partial]
@@ -132,6 +128,10 @@ Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 - [jaycrl/mobilevc](../repos/jaycrl/mobilevc.md) [coverage: partial]
 - [jazzenchen/vibearound](../repos/jazzenchen/vibearound.md) [coverage: partial]
 - [jcast90/relay](../repos/jcast90/relay.md) [coverage: partial]
+- [jcodesmore/ai-website-cloner-template](../repos/jcodesmore/ai-website-cloner-template.md) [coverage: partial]
+- [jcz2020/par](../repos/jcz2020/par.md) [coverage: partial]
+- [jetbrains/junie](../repos/jetbrains/junie.md) [coverage: complete]
+- [jetbrains/youtrack-workflows](../repos/jetbrains/youtrack-workflows.md) [coverage: complete]
 
 ## refresh-failed (75)
 

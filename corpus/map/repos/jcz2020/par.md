@@ -1,9 +1,9 @@
 # jcz2020/par
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: agent-sdk
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 4b593db4465d @ 8335b6fb3b4903ae
+Latest snapshot: commit d1da378dc419 @ 7fe1db8665b524e9
 
 ## Summary (orientation draft, not independently verified)
 

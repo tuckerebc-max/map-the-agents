@@ -8,7 +8,7 @@ Page 1 of 3. [First page](index.md) | [Next](index.page-2.md)
 
 Current means the dossier matches the latest locally collected snapshot. A lookup does not check upstream HEAD. Freshness does not measure evidence depth; see `coverage` for that.
 
-## current (741)
+## current (737)
 
 - [101dotxyz/gpteam](../repos/101dotxyz/gpteam.md) [coverage: complete]
 - [1jehuang/jcode](../repos/1jehuang/jcode.md) [coverage: partial]
@@ -203,11 +203,7 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [iwangjian/coding-tutor](../repos/iwangjian/coding-tutor.md) [coverage: complete]
 - [jalalx/httpclientcodegenerator](../repos/jalalx/httpclientcodegenerator.md) [coverage: complete]
 - [jawerty/autostartup](../repos/jawerty/autostartup.md) [coverage: complete]
-- [jcodesmore/ai-website-cloner-template](../repos/jcodesmore/ai-website-cloner-template.md) [coverage: partial]
-- [jcz2020/par](../repos/jcz2020/par.md) [coverage: partial]
 - [jduckles/git-collaboration](../repos/jduckles/git-collaboration.md) [coverage: complete]
-- [jetbrains/junie](../repos/jetbrains/junie.md) [coverage: complete]
-- [jetbrains/youtrack-workflows](../repos/jetbrains/youtrack-workflows.md) [coverage: complete]
 - [jhutchings1/create-actionsprs](../repos/jhutchings1/create-actionsprs.md) [coverage: complete]
 - [jigjoy-ai/baro](../repos/jigjoy-ai/baro.md) [coverage: partial]
 - [jina-ai/dev-gpt](../repos/jina-ai/dev-gpt.md) [coverage: complete]
@@ -437,3 +433,7 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [patched-codes/patchwork](../repos/patched-codes/patchwork.md) [coverage: partial]
 - [patilshreyas/debroid](../repos/patilshreyas/debroid.md) [coverage: complete]
 - [patriceckhart/zot](../repos/patriceckhart/zot.md) [coverage: partial]
+- [patrickdappollonio/dux](../repos/patrickdappollonio/dux.md) [coverage: complete]
+- [pawanosman/opencursor](../repos/pawanosman/opencursor.md) [coverage: complete]
+- [pchalasani/claude-code-tools](../repos/pchalasani/claude-code-tools.md) [coverage: partial]
+- [penso/arbor](../repos/penso/arbor.md) [coverage: partial]

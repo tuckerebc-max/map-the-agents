@@ -17,6 +17,7 @@
 - [claude-agent-sdk-typescript](../entries/claude-agent-sdk-typescript-b52c0c1f60.md)
 - [codefuse-muagent](../entries/codefuse-muagent-5e8aeb5da3.md)
 - [crewai](../entries/crewai-57090017a8.md)
+- [deep-agents-code](../entries/deep-agents-code-c38b541e8a.md)
 - [dippin-lang](../entries/dippin-lang-f651643883.md)
 - [gear](../entries/gear-70ad3de50a.md)
 - [harness2](../entries/harness2-96f2a5c457.md)

@@ -134,11 +134,11 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [jaycrl/mobilevc](../repos/jaycrl/mobilevc.md) -- status=distilled, freshness=stale
 - [jazzenchen/vibearound](../repos/jazzenchen/vibearound.md) -- status=distilled, freshness=stale
 - [jcast90/relay](../repos/jcast90/relay.md) -- status=distilled, freshness=stale
-- [jcodesmore/ai-website-cloner-template](../repos/jcodesmore/ai-website-cloner-template.md) -- status=distilled, freshness=current
-- [jcz2020/par](../repos/jcz2020/par.md) -- status=distilled, freshness=current
+- [jcodesmore/ai-website-cloner-template](../repos/jcodesmore/ai-website-cloner-template.md) -- status=distilled, freshness=stale
+- [jcz2020/par](../repos/jcz2020/par.md) -- status=distilled, freshness=stale
 - [jduckles/git-collaboration](../repos/jduckles/git-collaboration.md) -- status=distilled, freshness=current
-- [jetbrains/junie](../repos/jetbrains/junie.md) -- status=distilled, freshness=current
-- [jetbrains/youtrack-workflows](../repos/jetbrains/youtrack-workflows.md) -- status=distilled, freshness=current
+- [jetbrains/junie](../repos/jetbrains/junie.md) -- status=distilled, freshness=stale
+- [jetbrains/youtrack-workflows](../repos/jetbrains/youtrack-workflows.md) -- status=distilled, freshness=stale
 - [jhutchings1/create-actionsprs](../repos/jhutchings1/create-actionsprs.md) -- status=distilled, freshness=current
 - [jigjoy-ai/baro](../repos/jigjoy-ai/baro.md) -- status=distilled, freshness=current
 - [jina-ai/dev-gpt](../repos/jina-ai/dev-gpt.md) -- status=distilled, freshness=current
