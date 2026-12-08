@@ -2,6 +2,7 @@
 
 Page 4 of 4. [First page](index.md) | [Previous](index.page-3.md)
 
+- [yc-software/qm](../repos/yc-software/qm.md) -- status=distilled, freshness=current
 - [yeachan-heo/oh-my-claudecode](../repos/yeachan-heo/oh-my-claudecode.md) -- status=distilled, freshness=current
 - [yeagerai/yeagerai-agent](../repos/yeagerai/yeagerai-agent.md) -- status=blocked, freshness=refresh-failed
 - [yeoman/yeoman](../repos/yeoman/yeoman.md) -- status=distilled, freshness=current

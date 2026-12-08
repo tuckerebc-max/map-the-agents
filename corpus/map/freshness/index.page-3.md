@@ -2,9 +2,6 @@
 
 Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 
-- [cuga-project/cuga-agent](../repos/cuga-project/cuga-agent.md) [coverage: partial]
-- [d-kimuson/claude-code-viewer](../repos/d-kimuson/claude-code-viewer.md) [coverage: partial]
-- [d-kuro/gwq](../repos/d-kuro/gwq.md) [coverage: partial]
 - [dagger/dagger](../repos/dagger/dagger.md) [coverage: partial]
 - [dallay/agentsync](../repos/dallay/agentsync.md) [coverage: partial]
 - [danilofalcao/jarvis](../repos/danilofalcao/jarvis.md) [coverage: partial]
@@ -132,6 +129,9 @@ Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 - [jcz2020/par](../repos/jcz2020/par.md) [coverage: partial]
 - [jetbrains/junie](../repos/jetbrains/junie.md) [coverage: complete]
 - [jetbrains/youtrack-workflows](../repos/jetbrains/youtrack-workflows.md) [coverage: complete]
+- [jigjoy-ai/baro](../repos/jigjoy-ai/baro.md) [coverage: partial]
+- [jmfederico/pi-web](../repos/jmfederico/pi-web.md) [coverage: partial]
+- [jnmetacode/agency-agents-zh](../repos/jnmetacode/agency-agents-zh.md) [coverage: partial]
 
 ## refresh-failed (75)
 

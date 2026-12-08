@@ -140,10 +140,10 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [jetbrains/junie](../repos/jetbrains/junie.md) -- status=distilled, freshness=stale
 - [jetbrains/youtrack-workflows](../repos/jetbrains/youtrack-workflows.md) -- status=distilled, freshness=stale
 - [jhutchings1/create-actionsprs](../repos/jhutchings1/create-actionsprs.md) -- status=distilled, freshness=current
-- [jigjoy-ai/baro](../repos/jigjoy-ai/baro.md) -- status=distilled, freshness=current
+- [jigjoy-ai/baro](../repos/jigjoy-ai/baro.md) -- status=distilled, freshness=stale
 - [jina-ai/dev-gpt](../repos/jina-ai/dev-gpt.md) -- status=distilled, freshness=current
-- [jmfederico/pi-web](../repos/jmfederico/pi-web.md) -- status=distilled, freshness=current
-- [jnmetacode/agency-agents-zh](../repos/jnmetacode/agency-agents-zh.md) -- status=distilled, freshness=current
+- [jmfederico/pi-web](../repos/jmfederico/pi-web.md) -- status=distilled, freshness=stale
+- [jnmetacode/agency-agents-zh](../repos/jnmetacode/agency-agents-zh.md) -- status=distilled, freshness=stale
 - [jo-inc/pi-mem](../repos/jo-inc/pi-mem.md) -- status=distilled, freshness=current
 - [jo-inc/pi-reflect](../repos/jo-inc/pi-reflect.md) -- status=distilled, freshness=current
 - [joaomdmoura/crewai](../repos/joaomdmoura/crewai.md) -- status=blocked, freshness=refresh-failed

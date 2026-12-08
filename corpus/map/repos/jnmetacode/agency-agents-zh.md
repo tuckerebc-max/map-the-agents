@@ -1,9 +1,9 @@
 # jnmetacode/agency-agents-zh
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: none recorded
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit e00aed9f77ad @ ecf1c56b663d74e6
+Latest snapshot: commit 2994192a4a95 @ 9a3c60f2d2864930
 
 ## Summary (orientation draft, not independently verified)
 

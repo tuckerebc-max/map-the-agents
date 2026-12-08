@@ -150,31 +150,31 @@ Page 2 of 5. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [deepsec (`deepsec`)](deepsec-2530a97db1.md) -- backing+pages
 - [deepseek-cli (`deepseek-cli`)](deepseek-cli-0720c33a76.md) -- published+backing+pages
 - [DeepSeek Coder (`deepseek-coder`)](deepseek-coder-b8f4b7a28d.md) -- backing+pages
-- [deepseek-engineer (`deepseek-engineer`)](deepseek-engineer-918f89117d.md) -- published+backing
-- [DeepSeek Harness WebUI (`deepseek-harness-webui`)](deepseek-harness-webui-78ea433268.md) -- published+backing
-- [DeepSeek Reasonix (`deepseek-reasonix`)](deepseek-reasonix-58bea66dfd.md) -- published+backing
-- [DeepSeek-TUI (`deepseek-tui`)](deepseek-tui-711e3a5b05.md) -- published+backing
-- [DeepSeekGUI (`deepseekgui`)](deepseekgui-f4e987cea1.md) -- published-only
-- [DeepSite (`deepsite`)](deepsite-bac257eaad.md) -- published+backing
-- [deeptide (`deeptide`)](deeptide-2f37cef598.md) -- published+backing
-- [Deepunit (`deepunit`)](deepunit-5e03893bd0.md) -- published+backing
-- [DeerFlow (`deerflow`)](deerflow-ea44dcc436.md) -- published+backing
-- [Delphi-AI-Developer (`delphi-ai-developer`)](delphi-ai-developer-b3b031d9c2.md) -- published+backing
-- [demo (`demo`)](demo-2a97516c35.md) -- backing-only
-- [demo2apk (`demo2apk`)](demo2apk-e607f56eef.md) -- backing-only
-- [DenchClaw (`denchclaw`)](denchclaw-a6aa798f6d.md) -- backing-only
-- [dev-3.0 (`dev-30`)](dev-30-4e32359ec9.md) -- published+backing
-- [Dev Agent (小D同学) (`dev-agent`)](dev-agent-7e542874da.md) -- published+backing
-- [devctx (`devctx`)](devctx-20890aed4f.md) -- backing-only
-- [DevEco CodeGenie (`deveco-codegenie`)](deveco-codegenie-9cba86d62c.md) -- published+backing
-- [DevGPT (`devgpt`)](devgpt-4ca782343a.md) -- published+backing
-- [Devika (`devika`)](devika-d9c08cf3e5.md) -- published+backing
-- [Devin AI (`devin-ai`)](devin-ai-41d363cee0.md) -- published+backing
-- [Devin Sessions (`devin-sessions`)](devin-sessions-6b04390765.md) -- published+backing
-- [Devle (`devle`)](devle-475e7d57a8.md) -- backing-only
-- [Devlo (`devlo`)](devlo-6d8326e48c.md) -- published+backing
-- [Devon (`devon`)](devon-742639f0f3.md) -- published+backing
-- [DevOpsGPT (`devopsgpt`)](devopsgpt-a2b2b15b1e.md) -- published+backing
+- [deepseek-engineer (`deepseek-engineer`)](deepseek-engineer-918f89117d.md) -- published+backing+pages
+- [DeepSeek Harness WebUI (`deepseek-harness-webui`)](deepseek-harness-webui-78ea433268.md) -- published+backing+pages
+- [DeepSeek Reasonix (`deepseek-reasonix`)](deepseek-reasonix-58bea66dfd.md) -- published+backing+pages
+- [DeepSeek-TUI (`deepseek-tui`)](deepseek-tui-711e3a5b05.md) -- published+backing+pages
+- [DeepSeekGUI (`deepseekgui`)](deepseekgui-f4e987cea1.md) -- published+pages
+- [DeepSite (`deepsite`)](deepsite-bac257eaad.md) -- published+backing+pages
+- [deeptide (`deeptide`)](deeptide-2f37cef598.md) -- published+backing+pages
+- [Deepunit (`deepunit`)](deepunit-5e03893bd0.md) -- published+backing+pages
+- [DeerFlow (`deerflow`)](deerflow-ea44dcc436.md) -- published+backing+pages
+- [Delphi-AI-Developer (`delphi-ai-developer`)](delphi-ai-developer-b3b031d9c2.md) -- published+backing+pages
+- [demo (`demo`)](demo-2a97516c35.md) -- backing+pages
+- [demo2apk (`demo2apk`)](demo2apk-e607f56eef.md) -- backing+pages
+- [DenchClaw (`denchclaw`)](denchclaw-a6aa798f6d.md) -- backing+pages
+- [dev-3.0 (`dev-30`)](dev-30-4e32359ec9.md) -- published+backing+pages
+- [Dev Agent (小D同学) (`dev-agent`)](dev-agent-7e542874da.md) -- published+backing+pages
+- [devctx (`devctx`)](devctx-20890aed4f.md) -- backing+pages
+- [DevEco CodeGenie (`deveco-codegenie`)](deveco-codegenie-9cba86d62c.md) -- published+backing+pages
+- [DevGPT (`devgpt`)](devgpt-4ca782343a.md) -- published+backing+pages
+- [Devika (`devika`)](devika-d9c08cf3e5.md) -- published+backing+pages
+- [Devin AI (`devin-ai`)](devin-ai-41d363cee0.md) -- published+backing+pages
+- [Devin Sessions (`devin-sessions`)](devin-sessions-6b04390765.md) -- published+backing+pages
+- [Devle (`devle`)](devle-475e7d57a8.md) -- backing+pages
+- [Devlo (`devlo`)](devlo-6d8326e48c.md) -- published+backing+pages
+- [Devon (`devon`)](devon-742639f0f3.md) -- published+backing+pages
+- [DevOpsGPT (`devopsgpt`)](devopsgpt-a2b2b15b1e.md) -- published+backing+pages
 - [DevoxxGenie (`devoxxgenie`)](devoxxgenie-c8c24881d3.md) -- published+backing
 - [Devra (`devra`)](devra-ea545e103a.md) -- published+backing
 - [devstral2 (`devstral2`)](devstral2-d5306077b9.md) -- published+backing

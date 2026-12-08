@@ -184,8 +184,6 @@
 - [deepunit](../entries/deepunit-5e03893bd0.md)
 - [deerflow](../entries/deerflow-ea44dcc436.md)
 - [delphi-ai-developer](../entries/delphi-ai-developer-b3b031d9c2.md)
-- [demo2apk](../entries/demo2apk-e607f56eef.md)
-- [denchclaw](../entries/denchclaw-a6aa798f6d.md)
 - [dev-agent](../entries/dev-agent-7e542874da.md)
 - [deveco-codegenie](../entries/deveco-codegenie-9cba86d62c.md)
 - [devgpt](../entries/devgpt-4ca782343a.md)

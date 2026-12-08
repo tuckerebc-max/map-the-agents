@@ -142,6 +142,7 @@ Page 3 of 4. [First page](index.md) | [Previous](index.page-2.md) | [Next](index
 - [seandavi/agentic-coding-intro](../repos/seandavi/agentic-coding-intro.md) -- status=distilled, freshness=current
 - [sebasbo/autonoma](../repos/sebasbo/autonoma.md) -- status=distilled, freshness=current
 - [securitylab-ucd/ai-agent-security](../repos/securitylab-ucd/ai-agent-security.md) -- status=distilled, freshness=current
+- [see-sol-lab/deepseekgui](../repos/see-sol-lab/deepseekgui.md) -- status=discovered, freshness=pending
 - [seemseam/claude_codex_bridge](../repos/seemseam/claude_codex_bridge.md) -- status=distilled, freshness=current
 - [semanser/codel](../repos/semanser/codel.md) -- status=distilled, freshness=current
 - [sfarpak/alifullstack](../repos/sfarpak/alifullstack.md) -- status=distilled, freshness=current
@@ -351,4 +352,3 @@ Page 3 of 4. [First page](index.md) | [Previous](index.page-2.md) | [Next](index
 - [yasasbanukaofficial/claude-code](../repos/yasasbanukaofficial/claude-code.md) -- status=distilled, freshness=current
 - [yashdev9274/supercli](../repos/yashdev9274/supercli.md) -- status=distilled, freshness=current
 - [yasinonline/agenticai](../repos/yasinonline/agenticai.md) -- status=blocked, freshness=refresh-failed
-- [yc-software/qm](../repos/yc-software/qm.md) -- status=distilled, freshness=current

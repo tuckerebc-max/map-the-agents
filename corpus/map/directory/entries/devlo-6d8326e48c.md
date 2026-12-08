@@ -2,7 +2,7 @@
 
 [Back to directory index](../index.md)
 
-Directory membership: published+backing.
+Directory membership: published+backing+pages.
 
 - Category: agent
 - Provider/maker: Devlo
@@ -22,6 +22,8 @@ No repository record: repository source unavailable in this directory capture, n
 
 ## Description
 
-(published index `description`, not a verified repo-code finding)
-devlo targets teams that want agent work to start from artifacts they already have — an issue ticket, an existing repo, a Slack thread — rather than a blank prompt. The agent picks up GitHub issues, i
-Sources: [published index (sha256:dbc3ded38a45)](https://alltheagents.org/agents.json); [backing feed @ 59c63290fc63](https://github.com/prime-radiant-inc/alltheagents.org/blob/59c63290fc6391f18c769634a4982f7f5e63fe99/_data/agents.json)
+Highlight (site page `what_makes_it_special`): GitHub-native AI developer agent for issues and PRs
+
+(captured site page body (agents/devlo.md), not a verified repo-code finding)
+devlo targets teams that want agent work to start from artifacts they already have — an issue ticket, an existing repo, a Slack thread — rather than a blank prompt. The agent picks up GitHub issues, implements changes, and delivers PRs, and can also scaffold and deploy new full-stack applications from the web app. Because it iterates on live codebases, it positions itself for both greenfield builds and maintenance work on legacy codebases. Public documentation is thin (the marketing site renders client-side), so model providers and plan limits are not independently verifiable from the site alone.
+Sources: [published index (sha256:dbc3ded38a45)](https://alltheagents.org/agents.json); [backing feed @ 59c63290fc63](https://github.com/prime-radiant-inc/alltheagents.org/blob/59c63290fc6391f18c769634a4982f7f5e63fe99/_data/agents.json); [site page @ 59c63290fc63](https://github.com/prime-radiant-inc/alltheagents.org/blob/59c63290fc6391f18c769634a4982f7f5e63fe99/agents/devlo.md)

@@ -1,9 +1,9 @@
 # jigjoy-ai/baro
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: agent
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit f9a610774532 @ a7f091ec4bf6f132
+Latest snapshot: commit 695c0f544f0b @ a87d72bc84e211b8
 
 ## Summary (orientation draft, not independently verified)
 

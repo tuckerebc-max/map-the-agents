@@ -2,7 +2,7 @@
 
 [Back to directory index](../index.md)
 
-Directory membership: published+backing.
+Directory membership: published+backing+pages.
 
 - Category: agent
 - Provider/maker: kuafuai
@@ -22,6 +22,8 @@ Repository map entry: [kuafuai/devopsgpt](../../repos/kuafuai/devopsgpt.md) (sou
 
 ## Description
 
-(published index `description`, not a verified repo-code finding)
-DevOpsGPT addresses the gap between a written requirement and a deployed service by automating the whole chain: it interviews the user to pin down requirements, produces interface documentation, draft
-Sources: [published index (sha256:dbc3ded38a45)](https://alltheagents.org/agents.json); [backing feed @ 59c63290fc63](https://github.com/prime-radiant-inc/alltheagents.org/blob/59c63290fc6391f18c769634a4982f7f5e63fe99/_data/agents.json)
+Highlight (site page `what_makes_it_special`): Combines LLM with DevOps tools to automate the full software development lifecycle — clarifies natural-language requirements, generates interface docs, writes pseudocode, refines code, runs continuous integration, and releases software versions. Supports any development language and can extend existing code. Open-source self-hosted plus a cloud service (kuafuai.net) and Enterprise Edition.
+
+(captured site page body (agents/devopsgpt.md), not a verified repo-code finding)
+DevOpsGPT addresses the gap between a written requirement and a deployed service by automating the whole chain: it interviews the user to pin down requirements, produces interface documentation, drafts pseudocode, refines it into working code in the project's language, and hands the result to CI/CD. An enterprise edition adds analysis of existing codebases, stronger domain models, and more DevOps platform integrations, aimed at enterprise teams whose bottleneck is requirement hand-off rather than typing speed. The open-source edition demonstrated the full pipeline against Java SpringBoot projects. Upstream development stopped in 2024, leaving the enterprise product as the maintained line.
+Sources: [published index (sha256:dbc3ded38a45)](https://alltheagents.org/agents.json); [backing feed @ 59c63290fc63](https://github.com/prime-radiant-inc/alltheagents.org/blob/59c63290fc6391f18c769634a4982f7f5e63fe99/_data/agents.json); [site page @ 59c63290fc63](https://github.com/prime-radiant-inc/alltheagents.org/blob/59c63290fc6391f18c769634a4982f7f5e63fe99/agents/devopsgpt.md)

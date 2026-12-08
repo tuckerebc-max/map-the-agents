@@ -2,9 +2,6 @@
 
 Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3.md)
 
-- [perrypixel/10x-tool-calls](../repos/perrypixel/10x-tool-calls.md) [coverage: complete]
-- [peterfei/ifai](../repos/peterfei/ifai.md) [coverage: partial]
-- [phnx-labs/agi-cli](../repos/phnx-labs/agi-cli.md) [coverage: partial]
 - [phodal/auto-dev](../repos/phodal/auto-dev.md) [coverage: partial]
 - [phodal/routa](../repos/phodal/routa.md) [coverage: partial]
 - [pingdotgg/t3code](../repos/pingdotgg/t3code.md) [coverage: partial]
@@ -313,7 +310,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [zoo-code-org/zoo-code](../repos/zoo-code-org/zoo-code.md) [coverage: partial]
 - [zykjshadow/async](../repos/zykjshadow/async.md) [coverage: partial]
 
-## pending (29)
+## pending (30)
 
 - [aarondfrancis/counselors](../repos/aarondfrancis/counselors.md)
 - [aidreamy/co-sh](../repos/aidreamy/co-sh.md)
@@ -337,6 +334,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [saranyan/agent-relay](../repos/saranyan/agent-relay.md)
 - [scgopi/graphcode](../repos/scgopi/graphcode.md)
 - [scronkfinkle/byob](../repos/scronkfinkle/byob.md)
+- [see-sol-lab/deepseekgui](../repos/see-sol-lab/deepseekgui.md)
 - [shisa-ai/jouzu](../repos/shisa-ai/jouzu.md)
 - [staks-sor/ai-free](../repos/staks-sor/ai-free.md)
 - [tals/corgi](../repos/tals/corgi.md)
@@ -345,7 +343,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [wuke123222/omnicode-agent](../repos/wuke123222/omnicode-agent.md)
 - [xerv-org/swades-agent](../repos/xerv-org/swades-agent.md)
 
-## stale (241)
+## stale (244)
 
 - [agentsmesh/agentsmesh](../repos/agentsmesh/agentsmesh.md) [coverage: partial]
 - [agnusdei1207/opencode-orchestrator](../repos/agnusdei1207/opencode-orchestrator.md) [coverage: partial]
@@ -458,3 +456,6 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [cpoile/claudemacs](../repos/cpoile/claudemacs.md) [coverage: complete]
 - [crewaiinc/crewai](../repos/crewaiinc/crewai.md) [coverage: partial]
 - [crewplaneai/crewplane](../repos/crewplaneai/crewplane.md) [coverage: partial]
+- [cuga-project/cuga-agent](../repos/cuga-project/cuga-agent.md) [coverage: partial]
+- [d-kimuson/claude-code-viewer](../repos/d-kimuson/claude-code-viewer.md) [coverage: partial]
+- [d-kuro/gwq](../repos/d-kuro/gwq.md) [coverage: partial]

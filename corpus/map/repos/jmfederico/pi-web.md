@@ -1,9 +1,9 @@
 # jmfederico/pi-web
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: multiplexer
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 46579c049a30 @ 3287e18d140e16b7
+Latest snapshot: commit 4f2ca1bad44d @ b6ce7d8ce609197f
 
 ## Summary (orientation draft, not independently verified)
 

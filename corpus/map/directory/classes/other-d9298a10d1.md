@@ -200,6 +200,8 @@
 - [deepsec](../entries/deepsec-2530a97db1.md)
 - [deepseek-coder](../entries/deepseek-coder-b8f4b7a28d.md)
 - [demo](../entries/demo-2a97516c35.md)
+- [demo2apk](../entries/demo2apk-e607f56eef.md)
+- [denchclaw](../entries/denchclaw-a6aa798f6d.md)
 - [devctx](../entries/devctx-20890aed4f.md)
 - [devle](../entries/devle-475e7d57a8.md)
 - [dia](../entries/dia-0addcc1de2.md)

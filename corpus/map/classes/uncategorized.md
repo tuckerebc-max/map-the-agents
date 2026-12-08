@@ -344,6 +344,7 @@
 - [scronkfinkle/byob](../repos/scronkfinkle/byob.md)
 - [seandavi/agentic-coding-intro](../repos/seandavi/agentic-coding-intro.md)
 - [securitylab-ucd/ai-agent-security](../repos/securitylab-ucd/ai-agent-security.md)
+- [see-sol-lab/deepseekgui](../repos/see-sol-lab/deepseekgui.md)
 - [sfelkner/ai-agent-test](../repos/sfelkner/ai-agent-test.md)
 - [shangyankeji/super-dev](../repos/shangyankeji/super-dev.md)
 - [shawhint/ai-builders-bootcamp-1](../repos/shawhint/ai-builders-bootcamp-1.md)
