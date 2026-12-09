@@ -2,6 +2,8 @@
 
 Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3.md)
 
+- [flexpilot-ai/vscode-extension](../repos/flexpilot-ai/vscode-extension.md) -- status=distilled, freshness=current
+- [foundationagents/metagpt](../repos/foundationagents/metagpt.md) -- status=distilled, freshness=stale
 - [foundationagents/recode](../repos/foundationagents/recode.md) -- status=distilled, freshness=current
 - [fredericvan/pku_mdagent](../repos/fredericvan/pku_mdagent.md) -- status=distilled, freshness=stale
 - [friuns2/codex-mobile](../repos/friuns2/codex-mobile.md) -- status=distilled, freshness=refresh-failed
@@ -144,11 +146,11 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [jina-ai/dev-gpt](../repos/jina-ai/dev-gpt.md) -- status=distilled, freshness=current
 - [jmfederico/pi-web](../repos/jmfederico/pi-web.md) -- status=distilled, freshness=stale
 - [jnmetacode/agency-agents-zh](../repos/jnmetacode/agency-agents-zh.md) -- status=distilled, freshness=stale
-- [jo-inc/pi-mem](../repos/jo-inc/pi-mem.md) -- status=distilled, freshness=current
-- [jo-inc/pi-reflect](../repos/jo-inc/pi-reflect.md) -- status=distilled, freshness=current
+- [jo-inc/pi-mem](../repos/jo-inc/pi-mem.md) -- status=distilled, freshness=stale
+- [jo-inc/pi-reflect](../repos/jo-inc/pi-reflect.md) -- status=distilled, freshness=stale
 - [joaomdmoura/crewai](../repos/joaomdmoura/crewai.md) -- status=blocked, freshness=refresh-failed
 - [jogendrasingh1879/agentic-ai-](../repos/jogendrasingh1879/agentic-ai-.md) -- status=distilled, freshness=current
-- [johannesjo/parallel-code](../repos/johannesjo/parallel-code.md) -- status=distilled, freshness=current
+- [johannesjo/parallel-code](../repos/johannesjo/parallel-code.md) -- status=distilled, freshness=stale
 - [joinwell52-ai/joinwell52](../repos/joinwell52-ai/joinwell52.md) -- status=distilled, freshness=current
 - [jolexxa/bestie](../repos/jolexxa/bestie.md) -- status=discovered, freshness=pending
 - [jondot/picocode](../repos/jondot/picocode.md) -- status=distilled, freshness=current
@@ -350,5 +352,3 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [omarabid/cli-llm-coding](../repos/omarabid/cli-llm-coding.md) -- status=distilled, freshness=current
 - [omnara-ai/omnara](../repos/omnara-ai/omnara.md) -- status=distilled, freshness=current
 - [omnigent-ai/omnigent](../repos/omnigent-ai/omnigent.md) -- status=distilled, freshness=current
-- [ondateta/teta](../repos/ondateta/teta.md) -- status=distilled, freshness=current
-- [onecli/onecli](../repos/onecli/onecli.md) -- status=distilled, freshness=current

@@ -4,7 +4,7 @@ Page 1 of 4. [First page](index.md) | [Next](index.page-2.md)
 
 # Agents -- full index
 
-1083 repositories.
+1085 repositories.
 
 [Back to map index](../index.md)
 
@@ -283,6 +283,7 @@ Page 1 of 4. [First page](index.md) | [Next](index.page-2.md)
 - [deep-copilot/deepcopilot](../repos/deep-copilot/deepcopilot.md) -- status=distilled, freshness=current
 - [deepagent-ltd/deepagent-code](../repos/deepagent-ltd/deepagent-code.md) -- status=distilled, freshness=stale
 - [deepseek-ai/deepseek-coder](../repos/deepseek-ai/deepseek-coder.md) -- status=distilled, freshness=current
+- [deepseek-ai/dsh-superagent-prototype](../repos/deepseek-ai/dsh-superagent-prototype.md) -- status=discovered, freshness=pending
 - [deepseek-tui/deepseek-tui](../repos/deepseek-tui/deepseek-tui.md) -- status=blocked, freshness=refresh-failed
 - [denchhq/denchclaw](../repos/denchhq/denchclaw.md) -- status=distilled, freshness=current
 - [devcorexofficial/core-termux](../repos/devcorexofficial/core-termux.md) -- status=distilled, freshness=current
@@ -305,6 +306,7 @@ Page 1 of 4. [First page](index.md) | [Next](index.page-2.md)
 - [dnouri/pi-coding-agent](../repos/dnouri/pi-coding-agent.md) -- status=blocked, freshness=refresh-failed
 - [dnouri/pilish](../repos/dnouri/pilish.md) -- status=distilled, freshness=stale
 - [doable-me/doable](../repos/doable-me/doable.md) -- status=distilled, freshness=stale
+- [docker/docker-agent](../repos/docker/docker-agent.md) -- status=discovered, freshness=pending
 - [dog-qiuqiu/invincat](../repos/dog-qiuqiu/invincat.md) -- status=distilled, freshness=current
 - [dongdongunique/llm_rag](../repos/dongdongunique/llm_rag.md) -- status=distilled, freshness=current
 - [doriandarko/claude-engineer](../repos/doriandarko/claude-engineer.md) -- status=distilled, freshness=current
@@ -353,5 +355,3 @@ Page 1 of 4. [First page](index.md) | [Next](index.page-2.md)
 - [fission-ai/openspec](../repos/fission-ai/openspec.md) -- status=distilled, freshness=stale
 - [fivetaku/kkirikkiri](../repos/fivetaku/kkirikkiri.md) -- status=distilled, freshness=stale
 - [flexigpt/agent-repoguardian](../repos/flexigpt/agent-repoguardian.md) -- status=blocked, freshness=refresh-failed
-- [flexpilot-ai/vscode-extension](../repos/flexpilot-ai/vscode-extension.md) -- status=distilled, freshness=current
-- [foundationagents/metagpt](../repos/foundationagents/metagpt.md) -- status=distilled, freshness=stale

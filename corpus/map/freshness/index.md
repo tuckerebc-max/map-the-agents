@@ -8,7 +8,7 @@ Page 1 of 3. [First page](index.md) | [Next](index.page-2.md)
 
 Current means the dossier matches the latest locally collected snapshot. A lookup does not check upstream HEAD. Freshness does not measure evidence depth; see `coverage` for that.
 
-## current (734)
+## current (731)
 
 - [101dotxyz/gpteam](../repos/101dotxyz/gpteam.md) [coverage: complete]
 - [1jehuang/jcode](../repos/1jehuang/jcode.md) [coverage: partial]
@@ -206,10 +206,7 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [jduckles/git-collaboration](../repos/jduckles/git-collaboration.md) [coverage: complete]
 - [jhutchings1/create-actionsprs](../repos/jhutchings1/create-actionsprs.md) [coverage: complete]
 - [jina-ai/dev-gpt](../repos/jina-ai/dev-gpt.md) [coverage: complete]
-- [jo-inc/pi-mem](../repos/jo-inc/pi-mem.md) [coverage: complete]
-- [jo-inc/pi-reflect](../repos/jo-inc/pi-reflect.md) [coverage: complete]
 - [jogendrasingh1879/agentic-ai-](../repos/jogendrasingh1879/agentic-ai-.md) [coverage: complete]
-- [johannesjo/parallel-code](../repos/johannesjo/parallel-code.md) [coverage: partial]
 - [joinwell52-ai/joinwell52](../repos/joinwell52-ai/joinwell52.md) [coverage: partial]
 - [jondot/picocode](../repos/jondot/picocode.md) [coverage: complete]
 - [jonkrohn/nlp-with-llms](../repos/jonkrohn/nlp-with-llms.md) [coverage: complete]
@@ -437,3 +434,6 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [perrypixel/10x-tool-calls](../repos/perrypixel/10x-tool-calls.md) [coverage: complete]
 - [peterfei/ifai](../repos/peterfei/ifai.md) [coverage: partial]
 - [phnx-labs/agi-cli](../repos/phnx-labs/agi-cli.md) [coverage: partial]
+- [phodal/auto-dev](../repos/phodal/auto-dev.md) [coverage: partial]
+- [phodal/routa](../repos/phodal/routa.md) [coverage: partial]
+- [pingdotgg/t3code](../repos/pingdotgg/t3code.md) [coverage: partial]

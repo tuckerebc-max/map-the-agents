@@ -1,9 +1,9 @@
 # johannesjo/parallel-code
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: multiplexer
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit dcc4df2592cc @ 77106abc8209e886
+Latest snapshot: commit 37cbf4c2a5a3 @ d8a2c82d20fa0a32
 
 ## Summary (orientation draft, not independently verified)
 

@@ -2,6 +2,8 @@
 
 Page 4 of 4. [First page](index.md) | [Previous](index.page-3.md)
 
+- [yashdev9274/supercli](../repos/yashdev9274/supercli.md) -- status=distilled, freshness=current
+- [yasinonline/agenticai](../repos/yasinonline/agenticai.md) -- status=blocked, freshness=refresh-failed
 - [yc-software/qm](../repos/yc-software/qm.md) -- status=distilled, freshness=current
 - [yeachan-heo/oh-my-claudecode](../repos/yeachan-heo/oh-my-claudecode.md) -- status=distilled, freshness=current
 - [yeagerai/yeagerai-agent](../repos/yeagerai/yeagerai-agent.md) -- status=blocked, freshness=refresh-failed

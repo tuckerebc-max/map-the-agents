@@ -2,8 +2,6 @@
 
 Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 
-- [dagger/dagger](../repos/dagger/dagger.md) [coverage: partial]
-- [dallay/agentsync](../repos/dallay/agentsync.md) [coverage: partial]
 - [danilofalcao/jarvis](../repos/danilofalcao/jarvis.md) [coverage: partial]
 - [danshapiro/freshell](../repos/danshapiro/freshell.md) [coverage: partial]
 - [databricks-solutions/ai-dev-kit](../repos/databricks-solutions/ai-dev-kit.md) [coverage: partial]
@@ -132,6 +130,9 @@ Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 - [jigjoy-ai/baro](../repos/jigjoy-ai/baro.md) [coverage: partial]
 - [jmfederico/pi-web](../repos/jmfederico/pi-web.md) [coverage: partial]
 - [jnmetacode/agency-agents-zh](../repos/jnmetacode/agency-agents-zh.md) [coverage: partial]
+- [jo-inc/pi-mem](../repos/jo-inc/pi-mem.md) [coverage: complete]
+- [jo-inc/pi-reflect](../repos/jo-inc/pi-reflect.md) [coverage: complete]
+- [johannesjo/parallel-code](../repos/johannesjo/parallel-code.md) [coverage: partial]
 
 ## refresh-failed (75)
 

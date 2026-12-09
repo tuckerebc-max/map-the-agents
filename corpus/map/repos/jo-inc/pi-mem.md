@@ -1,9 +1,9 @@
 # jo-inc/pi-mem
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: none recorded
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit ffb706b8805d @ 58a9a9ca9ca30992
+Latest snapshot: commit 4dd3d369854d @ 907916629281d483
 
 ## Summary (orientation draft, not independently verified)
 

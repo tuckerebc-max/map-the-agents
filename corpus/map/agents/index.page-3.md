@@ -2,6 +2,8 @@
 
 Page 3 of 4. [First page](index.md) | [Previous](index.page-2.md) | [Next](index.page-4.md)
 
+- [ondateta/teta](../repos/ondateta/teta.md) -- status=distilled, freshness=current
+- [onecli/onecli](../repos/onecli/onecli.md) -- status=distilled, freshness=current
 - [onllm-dev/onui](../repos/onllm-dev/onui.md) -- status=distilled, freshness=current
 - [oooscoos/benzi](../repos/oooscoos/benzi.md) -- status=distilled, freshness=current
 - [open-ide/debugai](../repos/open-ide/debugai.md) -- status=blocked, freshness=refresh-failed
@@ -350,5 +352,3 @@ Page 3 of 4. [First page](index.md) | [Previous](index.page-2.md) | [Next](index
 - [yanhua1010/build-your-own-coding-agent](../repos/yanhua1010/build-your-own-coding-agent.md) -- status=distilled, freshness=current
 - [yaoapp/yao](../repos/yaoapp/yao.md) -- status=distilled, freshness=current
 - [yasasbanukaofficial/claude-code](../repos/yasasbanukaofficial/claude-code.md) -- status=distilled, freshness=current
-- [yashdev9274/supercli](../repos/yashdev9274/supercli.md) -- status=distilled, freshness=current
-- [yasinonline/agenticai](../repos/yasinonline/agenticai.md) -- status=blocked, freshness=refresh-failed

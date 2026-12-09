@@ -1,9 +1,9 @@
 # jo-inc/pi-reflect
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: agent
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 33a72886c8d5 @ 48284f3d7486af39
+Latest snapshot: commit d2466f5477a4 @ 7db80b670c146ba8
 
 ## Summary (orientation draft, not independently verified)
 

@@ -2,7 +2,7 @@
 
 [Back to directory index](../index.md)
 
-Directory membership: published+backing.
+Directory membership: published+backing+pages.
 
 - Category: multiplexer
 - Provider/maker: standardagents
@@ -22,6 +22,8 @@ Repository map entry: [standardagents/dmux](../../repos/standardagents/dmux.md) 
 
 ## Description
 
-(published index `description`, not a verified repo-code finding)
-dmux treats a coding task as a tmux pane with an isolated worktree: press n, type the prompt, pick one or more agents, and it creates the branch, worktree, and agent launch, then merges or opens a Git
-Sources: [published index (sha256:dbc3ded38a45)](https://alltheagents.org/agents.json); [backing feed @ 59c63290fc63](https://github.com/prime-radiant-inc/alltheagents.org/blob/59c63290fc6391f18c769634a4982f7f5e63fe99/_data/agents.json)
+Highlight (site page `what_makes_it_special`): tmux-based multiplexer for parallel AI coding agents in isolated git worktrees. Each agent gets its own tmux pane + worktree + branch, preventing file conflicts. Agent-agnostic with 12+ supported CLIs (Claude Code, Codex, OpenCode, Gemini CLI, etc.). Durable/resumeable terminals, smart merging with GitHub PR creation, AI-generated branch/commit names, multi-project sessions, and a built-in file browser.
+
+(captured site page body (agents/dmux.md), not a verified repo-code finding)
+dmux treats a coding task as a tmux pane with an isolated worktree: press n, type the prompt, pick one or more agents, and it creates the branch, worktree, and agent launch, then merges or opens a GitHub PR when the work finishes. It stays agent-agnostic — Claude Code, Codex, OpenCode, Cline, Gemini, Qwen, Amp, Cursor CLI, Copilot CLI, Crush and more — and never intercepts the agent's protocol, so MCP servers and permission flows keep working. Durable terminals resume the tracked agent conversation when a pane is recreated, and lifecycle hooks run scripts around worktree creation and merges. Solo developers running several tasks at once are the target user.
+Sources: [published index (sha256:dbc3ded38a45)](https://alltheagents.org/agents.json); [backing feed @ 59c63290fc63](https://github.com/prime-radiant-inc/alltheagents.org/blob/59c63290fc6391f18c769634a4982f7f5e63fe99/_data/agents.json); [site page @ 59c63290fc63](https://github.com/prime-radiant-inc/alltheagents.org/blob/59c63290fc6391f18c769634a4982f7f5e63fe99/agents/dmux.md)

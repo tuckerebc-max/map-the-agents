@@ -2,9 +2,6 @@
 
 Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3.md)
 
-- [phodal/auto-dev](../repos/phodal/auto-dev.md) [coverage: partial]
-- [phodal/routa](../repos/phodal/routa.md) [coverage: partial]
-- [pingdotgg/t3code](../repos/pingdotgg/t3code.md) [coverage: partial]
 - [pinskyrobin/llm---detect-ai-generated-text](../repos/pinskyrobin/llm---detect-ai-generated-text.md) [coverage: complete]
 - [piotr1215/pairup.nvim](../repos/piotr1215/pairup.nvim.md) [coverage: complete]
 - [piqoni/vogte](../repos/piqoni/vogte.md) [coverage: complete]
@@ -310,7 +307,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [zoo-code-org/zoo-code](../repos/zoo-code-org/zoo-code.md) [coverage: partial]
 - [zykjshadow/async](../repos/zykjshadow/async.md) [coverage: partial]
 
-## pending (30)
+## pending (32)
 
 - [aarondfrancis/counselors](../repos/aarondfrancis/counselors.md)
 - [aidreamy/co-sh](../repos/aidreamy/co-sh.md)
@@ -318,6 +315,8 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [clawdotnet/sharpclawcode](../repos/clawdotnet/sharpclawcode.md)
 - [coderbaba-si/coderbaba](../repos/coderbaba-si/coderbaba.md)
 - [datasette/datasette-agent](../repos/datasette/datasette-agent.md)
+- [deepseek-ai/dsh-superagent-prototype](../repos/deepseek-ai/dsh-superagent-prototype.md)
+- [docker/docker-agent](../repos/docker/docker-agent.md)
 - [duggasco/yoyo-evolve-clean](../repos/duggasco/yoyo-evolve-clean.md)
 - [gi-dellav/multistack](../repos/gi-dellav/multistack.md)
 - [google/ax](../repos/google/ax.md)
@@ -343,7 +342,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [wuke123222/omnicode-agent](../repos/wuke123222/omnicode-agent.md)
 - [xerv-org/swades-agent](../repos/xerv-org/swades-agent.md)
 
-## stale (244)
+## stale (247)
 
 - [agentsmesh/agentsmesh](../repos/agentsmesh/agentsmesh.md) [coverage: partial]
 - [agnusdei1207/opencode-orchestrator](../repos/agnusdei1207/opencode-orchestrator.md) [coverage: partial]
@@ -459,3 +458,5 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [cuga-project/cuga-agent](../repos/cuga-project/cuga-agent.md) [coverage: partial]
 - [d-kimuson/claude-code-viewer](../repos/d-kimuson/claude-code-viewer.md) [coverage: partial]
 - [d-kuro/gwq](../repos/d-kuro/gwq.md) [coverage: partial]
+- [dagger/dagger](../repos/dagger/dagger.md) [coverage: partial]
+- [dallay/agentsync](../repos/dallay/agentsync.md) [coverage: partial]
