@@ -133,6 +133,7 @@ Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 - [jo-inc/pi-mem](../repos/jo-inc/pi-mem.md) [coverage: complete]
 - [jo-inc/pi-reflect](../repos/jo-inc/pi-reflect.md) [coverage: complete]
 - [johannesjo/parallel-code](../repos/johannesjo/parallel-code.md) [coverage: partial]
+- [joinwell52-ai/joinwell52](../repos/joinwell52-ai/joinwell52.md) [coverage: partial]
 
 ## refresh-failed (75)
 

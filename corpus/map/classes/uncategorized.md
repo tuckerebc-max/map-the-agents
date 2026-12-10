@@ -266,6 +266,7 @@
 - [lnxpy/hey](../repos/lnxpy/hey.md)
 - [loganthorneloe/ai-for-software-engineers](../repos/loganthorneloe/ai-for-software-engineers.md)
 - [longngn204/local-coding-agent](../repos/longngn204/local-coding-agent.md)
+- [longsurf-ai/endo](../repos/longsurf-ai/endo.md)
 - [luangjokaj/wordpressify](../repos/luangjokaj/wordpressify.md)
 - [lucianodiisouza/semaphore](../repos/lucianodiisouza/semaphore.md)
 - [luoyuctl/agenttrace](../repos/luoyuctl/agenttrace.md)

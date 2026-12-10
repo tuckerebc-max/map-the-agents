@@ -2,7 +2,6 @@
 
 Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3.md)
 
-- [pinskyrobin/llm---detect-ai-generated-text](../repos/pinskyrobin/llm---detect-ai-generated-text.md) [coverage: complete]
 - [piotr1215/pairup.nvim](../repos/piotr1215/pairup.nvim.md) [coverage: complete]
 - [piqoni/vogte](../repos/piqoni/vogte.md) [coverage: complete]
 - [pirua-game/ai_game_base_analysis_cli_mcp_tool](../repos/pirua-game/ai_game_base_analysis_cli_mcp_tool.md) [coverage: partial]
@@ -307,7 +306,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [zoo-code-org/zoo-code](../repos/zoo-code-org/zoo-code.md) [coverage: partial]
 - [zykjshadow/async](../repos/zykjshadow/async.md) [coverage: partial]
 
-## pending (32)
+## pending (33)
 
 - [aarondfrancis/counselors](../repos/aarondfrancis/counselors.md)
 - [aidreamy/co-sh](../repos/aidreamy/co-sh.md)
@@ -323,6 +322,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [gvergnaud/bise](../repos/gvergnaud/bise.md)
 - [jolexxa/bestie](../repos/jolexxa/bestie.md)
 - [lambda-symbolics/autolith](../repos/lambda-symbolics/autolith.md)
+- [longsurf-ai/endo](../repos/longsurf-ai/endo.md)
 - [matsumo0922/agent-gui-plugin](../repos/matsumo0922/agent-gui-plugin.md)
 - [mezmo/aura](../repos/mezmo/aura.md)
 - [microsoft/agensh](../repos/microsoft/agensh.md)
@@ -342,7 +342,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [wuke123222/omnicode-agent](../repos/wuke123222/omnicode-agent.md)
 - [xerv-org/swades-agent](../repos/xerv-org/swades-agent.md)
 
-## stale (247)
+## stale (248)
 
 - [agentsmesh/agentsmesh](../repos/agentsmesh/agentsmesh.md) [coverage: partial]
 - [agnusdei1207/opencode-orchestrator](../repos/agnusdei1207/opencode-orchestrator.md) [coverage: partial]

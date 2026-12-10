@@ -2,6 +2,7 @@
 
 Page 3 of 4. [First page](index.md) | [Previous](index.page-2.md) | [Next](index.page-4.md)
 
+- [omnigent-ai/omnigent](../repos/omnigent-ai/omnigent.md) -- status=distilled, freshness=current
 - [ondateta/teta](../repos/ondateta/teta.md) -- status=distilled, freshness=current
 - [onecli/onecli](../repos/onecli/onecli.md) -- status=distilled, freshness=current
 - [onllm-dev/onui](../repos/onllm-dev/onui.md) -- status=distilled, freshness=current
@@ -351,4 +352,3 @@ Page 3 of 4. [First page](index.md) | [Previous](index.page-2.md) | [Next](index
 - [xmudeeplit/legalgraphrag](../repos/xmudeeplit/legalgraphrag.md) -- status=distilled, freshness=current
 - [yanhua1010/build-your-own-coding-agent](../repos/yanhua1010/build-your-own-coding-agent.md) -- status=distilled, freshness=current
 - [yaoapp/yao](../repos/yaoapp/yao.md) -- status=distilled, freshness=current
-- [yasasbanukaofficial/claude-code](../repos/yasasbanukaofficial/claude-code.md) -- status=distilled, freshness=current

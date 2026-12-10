@@ -151,8 +151,8 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [joaomdmoura/crewai](../repos/joaomdmoura/crewai.md) -- status=blocked, freshness=refresh-failed
 - [jogendrasingh1879/agentic-ai-](../repos/jogendrasingh1879/agentic-ai-.md) -- status=distilled, freshness=current
 - [johannesjo/parallel-code](../repos/johannesjo/parallel-code.md) -- status=distilled, freshness=stale
-- [joinwell52-ai/joinwell52](../repos/joinwell52-ai/joinwell52.md) -- status=distilled, freshness=current
-- [jolexxa/bestie](../repos/jolexxa/bestie.md) -- status=discovered, freshness=pending
+- [joinwell52-ai/joinwell52](../repos/joinwell52-ai/joinwell52.md) -- status=distilled, freshness=stale
+- [jolexxa/bestie](../repos/jolexxa/bestie.md) -- status=snapshotted, freshness=pending
 - [jondot/picocode](../repos/jondot/picocode.md) -- status=distilled, freshness=current
 - [jonkrohn/nlp-with-llms](../repos/jonkrohn/nlp-with-llms.md) -- status=distilled, freshness=current
 - [jonrad/lsp-mcp](../repos/jonrad/lsp-mcp.md) -- status=distilled, freshness=current
@@ -233,6 +233,7 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [locoremind/locotrainer](../repos/locoremind/locotrainer.md) -- status=distilled, freshness=current
 - [loganthorneloe/ai-for-software-engineers](../repos/loganthorneloe/ai-for-software-engineers.md) -- status=distilled, freshness=current
 - [longngn204/local-coding-agent](../repos/longngn204/local-coding-agent.md) -- status=distilled, freshness=current
+- [longsurf-ai/endo](../repos/longsurf-ai/endo.md) -- status=discovered, freshness=pending
 - [looptroop-ai/looptroop](../repos/looptroop-ai/looptroop.md) -- status=distilled, freshness=current
 - [lore-hex/quillcode](../repos/lore-hex/quillcode.md) -- status=distilled, freshness=current
 - [lostintangent/conduit-release](../repos/lostintangent/conduit-release.md) -- status=distilled, freshness=current
@@ -351,4 +352,3 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [oleksandrchekhovskyi/hax](../repos/oleksandrchekhovskyi/hax.md) -- status=distilled, freshness=current
 - [omarabid/cli-llm-coding](../repos/omarabid/cli-llm-coding.md) -- status=distilled, freshness=current
 - [omnara-ai/omnara](../repos/omnara-ai/omnara.md) -- status=distilled, freshness=current
-- [omnigent-ai/omnigent](../repos/omnigent-ai/omnigent.md) -- status=distilled, freshness=current

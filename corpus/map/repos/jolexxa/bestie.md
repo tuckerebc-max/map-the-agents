@@ -1,12 +1,13 @@
 # jolexxa/bestie
 
-Status: discovered - Freshness: pending
+Status: snapshotted - Freshness: pending
 Catalog classes: none recorded
 Origins: directory-resolve - Projects: directory-intake
+Latest snapshot: commit bedfc4a5da10 @ 3b41bb31426ced09
 
 ## Evidence
 
-This is an intake lead only. No source snapshot or code has been analyzed.
+Status is `snapshotted`; a snapshot exists but no dossier has been distilled and applied yet.
 
 ## Facets
 

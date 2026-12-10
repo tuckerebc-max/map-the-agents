@@ -1,9 +1,9 @@
 # joinwell52-ai/joinwell52
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: none recorded
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 6961492e9a46 @ 2a0fd4110d4ba967
+Latest snapshot: commit 6fa9d0ae6e07 @ 66f1e8eae3d4ec2f
 
 ## Summary (orientation draft, not independently verified)
 
