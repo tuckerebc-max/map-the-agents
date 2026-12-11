@@ -1,9 +1,10 @@
 # juliusbrussee/caveman-code
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: refresh-failed
 Catalog classes: agent
 Origins: alltheagents.org-backing - Projects: none
 Latest snapshot: commit 3a21be115c32 @ 5d4b7561aa9d2419
+Last collection error: FetchFailed: redirect-refused http-301: https://api.github.com/repos/juliusbrussee/caveman-code
 
 ## Summary (orientation draft, not independently verified)
 

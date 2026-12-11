@@ -1,9 +1,9 @@
 # josephsenior/grinta-coding-agent
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: agent
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 918df240e0a5 @ 3ff10eff6d798156
+Latest snapshot: commit 399288d77c58 @ e068a2d07178f3e0
 
 ## Summary (orientation draft, not independently verified)
 

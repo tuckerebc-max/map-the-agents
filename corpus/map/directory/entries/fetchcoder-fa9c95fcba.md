@@ -2,7 +2,7 @@
 
 [Back to directory index](../index.md)
 
-Directory membership: published+backing.
+Directory membership: published+backing+pages.
 
 - Category: agent
 - Provider/maker: fetchai
@@ -22,6 +22,8 @@ Repository map entry: [fetchai/fetchcoder-releases](../../repos/fetchai/fetchcod
 
 ## Description
 
-(published index `description`, not a verified repo-code finding)
-Fetch.ai, the artificial intelligence company behind the ASI1 model family and the Agentverse platform, shipped FetchCoder as its terminal coding agent, presumably to give its ASI1 model a coding-nati
-Sources: [published index (sha256:dbc3ded38a45)](https://alltheagents.org/agents.json); [backing feed @ 59c63290fc63](https://github.com/prime-radiant-inc/alltheagents.org/blob/59c63290fc6391f18c769634a4982f7f5e63fe99/_data/agents.json)
+Highlight (site page `what_makes_it_special`): AI Coding Agent for the Terminal by Fetch.ai. Binary releases repo only — no source code, just install script. Only 1 commit, minimal information available.
+
+(captured site page body (agents/fetchcoder.md), not a verified repo-code finding)
+Fetch.ai, the artificial intelligence company behind the ASI1 model family and the Agentverse platform, shipped FetchCoder as its terminal coding agent, presumably to give its ASI1 model a coding-native distribution channel. The public GitHub presence is a releases-only repository with a single commit holding prebuilt binaries and an install script; the npm package points at a source repository that is not publicly accessible, so the tool's internals cannot be inspected. npm metadata dates the package from October 2025, with the most recent publish in January 2026 and little activity since. Its intended users are developers in the Fetch.ai/ASI:1 ecosystem who want a terminal agent on that model stack.
+Sources: [published index (sha256:dbc3ded38a45)](https://alltheagents.org/agents.json); [backing feed @ 59c63290fc63](https://github.com/prime-radiant-inc/alltheagents.org/blob/59c63290fc6391f18c769634a4982f7f5e63fe99/_data/agents.json); [site page @ 59c63290fc63](https://github.com/prime-radiant-inc/alltheagents.org/blob/59c63290fc6391f18c769634a4982f7f5e63fe99/agents/fetchcoder.md)

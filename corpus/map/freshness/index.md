@@ -8,7 +8,7 @@ Page 1 of 3. [First page](index.md) | [Next](index.page-2.md)
 
 Current means the dossier matches the latest locally collected snapshot. A lookup does not check upstream HEAD. Freshness does not measure evidence depth; see `coverage` for that.
 
-## current (730)
+## current (727)
 
 - [101dotxyz/gpteam](../repos/101dotxyz/gpteam.md) [coverage: complete]
 - [1jehuang/jcode](../repos/1jehuang/jcode.md) [coverage: partial]
@@ -210,11 +210,8 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [jondot/picocode](../repos/jondot/picocode.md) [coverage: complete]
 - [jonkrohn/nlp-with-llms](../repos/jonkrohn/nlp-with-llms.md) [coverage: complete]
 - [jonrad/lsp-mcp](../repos/jonrad/lsp-mcp.md) [coverage: complete]
-- [josephsenior/grinta-coding-agent](../repos/josephsenior/grinta-coding-agent.md) [coverage: partial]
 - [joshpxyne/gpt-migrate](../repos/joshpxyne/gpt-migrate.md) [coverage: complete]
-- [juggler-ai/juggler](../repos/juggler-ai/juggler.md) [coverage: partial]
 - [julien-c/synthtraces](../repos/julien-c/synthtraces.md) [coverage: complete]
-- [juliusbrussee/caveman-code](../repos/juliusbrussee/caveman-code.md) [coverage: partial]
 - [juliusbrussee/cavemem](../repos/juliusbrussee/cavemem.md) [coverage: partial]
 - [junkyard22/orca](../repos/junkyard22/orca.md) [coverage: partial]
 - [junliu1066/vibe-coding-kit](../repos/junliu1066/vibe-coding-kit.md) [coverage: partial]
@@ -437,3 +434,6 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [phodal/routa](../repos/phodal/routa.md) [coverage: partial]
 - [pingdotgg/t3code](../repos/pingdotgg/t3code.md) [coverage: partial]
 - [pinskyrobin/llm---detect-ai-generated-text](../repos/pinskyrobin/llm---detect-ai-generated-text.md) [coverage: complete]
+- [piotr1215/pairup.nvim](../repos/piotr1215/pairup.nvim.md) [coverage: complete]
+- [piqoni/vogte](../repos/piqoni/vogte.md) [coverage: complete]
+- [pirua-game/ai_game_base_analysis_cli_mcp_tool](../repos/pirua-game/ai_game_base_analysis_cli_mcp_tool.md) [coverage: partial]

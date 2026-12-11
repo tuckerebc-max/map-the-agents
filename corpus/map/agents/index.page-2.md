@@ -156,11 +156,11 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [jondot/picocode](../repos/jondot/picocode.md) -- status=distilled, freshness=current
 - [jonkrohn/nlp-with-llms](../repos/jonkrohn/nlp-with-llms.md) -- status=distilled, freshness=current
 - [jonrad/lsp-mcp](../repos/jonrad/lsp-mcp.md) -- status=distilled, freshness=current
-- [josephsenior/grinta-coding-agent](../repos/josephsenior/grinta-coding-agent.md) -- status=distilled, freshness=current
+- [josephsenior/grinta-coding-agent](../repos/josephsenior/grinta-coding-agent.md) -- status=distilled, freshness=stale
 - [joshpxyne/gpt-migrate](../repos/joshpxyne/gpt-migrate.md) -- status=distilled, freshness=current
-- [juggler-ai/juggler](../repos/juggler-ai/juggler.md) -- status=distilled, freshness=current
+- [juggler-ai/juggler](../repos/juggler-ai/juggler.md) -- status=distilled, freshness=stale
 - [julien-c/synthtraces](../repos/julien-c/synthtraces.md) -- status=distilled, freshness=current
-- [juliusbrussee/caveman-code](../repos/juliusbrussee/caveman-code.md) -- status=distilled, freshness=current
+- [juliusbrussee/caveman-code](../repos/juliusbrussee/caveman-code.md) -- status=distilled, freshness=refresh-failed
 - [juliusbrussee/cavemem](../repos/juliusbrussee/cavemem.md) -- status=distilled, freshness=current
 - [junkyard22/orca](../repos/junkyard22/orca.md) -- status=distilled, freshness=current
 - [junliu1066/vibe-coding-kit](../repos/junliu1066/vibe-coding-kit.md) -- status=distilled, freshness=current

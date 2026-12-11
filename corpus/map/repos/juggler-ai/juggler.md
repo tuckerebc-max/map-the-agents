@@ -1,9 +1,9 @@
 # juggler-ai/juggler
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: agent
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 9446fd2936f0 @ c554519a9ceb4f47
+Latest snapshot: commit 48917abea841 @ 31e8bf4f762ef003
 
 ## Summary (orientation draft, not independently verified)
 

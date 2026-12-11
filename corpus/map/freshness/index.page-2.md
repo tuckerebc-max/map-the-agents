@@ -2,9 +2,6 @@
 
 Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3.md)
 
-- [piotr1215/pairup.nvim](../repos/piotr1215/pairup.nvim.md) [coverage: complete]
-- [piqoni/vogte](../repos/piqoni/vogte.md) [coverage: complete]
-- [pirua-game/ai_game_base_analysis_cli_mcp_tool](../repos/pirua-game/ai_game_base_analysis_cli_mcp_tool.md) [coverage: partial]
 - [plandex-ai/plandex](../repos/plandex-ai/plandex.md) [coverage: partial]
 - [plasma-ai/fractal](../repos/plasma-ai/fractal.md) [coverage: partial]
 - [podiom/podiom](../repos/podiom/podiom.md) [coverage: partial]
@@ -342,7 +339,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [wuke123222/omnicode-agent](../repos/wuke123222/omnicode-agent.md)
 - [xerv-org/swades-agent](../repos/xerv-org/swades-agent.md)
 
-## stale (248)
+## stale (250)
 
 - [agentsmesh/agentsmesh](../repos/agentsmesh/agentsmesh.md) [coverage: partial]
 - [agnusdei1207/opencode-orchestrator](../repos/agnusdei1207/opencode-orchestrator.md) [coverage: partial]
@@ -460,3 +457,6 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [d-kuro/gwq](../repos/d-kuro/gwq.md) [coverage: partial]
 - [dagger/dagger](../repos/dagger/dagger.md) [coverage: partial]
 - [dallay/agentsync](../repos/dallay/agentsync.md) [coverage: partial]
+- [danilofalcao/jarvis](../repos/danilofalcao/jarvis.md) [coverage: partial]
+- [danshapiro/freshell](../repos/danshapiro/freshell.md) [coverage: partial]
+- [databricks-solutions/ai-dev-kit](../repos/databricks-solutions/ai-dev-kit.md) [coverage: partial]

@@ -19,6 +19,8 @@
 - [crewai](../entries/crewai-57090017a8.md)
 - [deep-agents-code](../entries/deep-agents-code-c38b541e8a.md)
 - [dippin-lang](../entries/dippin-lang-f651643883.md)
+- [fantasy](../entries/fantasy-5292f27501.md)
+- [fastagency](../entries/fastagency-78d668612d.md)
 - [gear](../entries/gear-70ad3de50a.md)
 - [harness2](../entries/harness2-96f2a5c457.md)
 - [langgraph](../entries/langgraph-ad3fc2c957.md)

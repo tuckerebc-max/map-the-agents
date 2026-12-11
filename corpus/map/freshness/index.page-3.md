@@ -2,9 +2,6 @@
 
 Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 
-- [danilofalcao/jarvis](../repos/danilofalcao/jarvis.md) [coverage: partial]
-- [danshapiro/freshell](../repos/danshapiro/freshell.md) [coverage: partial]
-- [databricks-solutions/ai-dev-kit](../repos/databricks-solutions/ai-dev-kit.md) [coverage: partial]
 - [datasciencemonkey/coding-agents-databricks-apps](../repos/datasciencemonkey/coding-agents-databricks-apps.md) [coverage: partial]
 - [dazuiba/handoff](../repos/dazuiba/handoff.md) [coverage: partial]
 - [deadwavewave/demo2apk](../repos/deadwavewave/demo2apk.md) [coverage: partial]
@@ -134,8 +131,10 @@ Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 - [jo-inc/pi-reflect](../repos/jo-inc/pi-reflect.md) [coverage: complete]
 - [johannesjo/parallel-code](../repos/johannesjo/parallel-code.md) [coverage: partial]
 - [joinwell52-ai/joinwell52](../repos/joinwell52-ai/joinwell52.md) [coverage: partial]
+- [josephsenior/grinta-coding-agent](../repos/josephsenior/grinta-coding-agent.md) [coverage: partial]
+- [juggler-ai/juggler](../repos/juggler-ai/juggler.md) [coverage: partial]
 
-## refresh-failed (75)
+## refresh-failed (76)
 
 - [0xpayne/gpt-migrate](../repos/0xpayne/gpt-migrate.md) -- FetchFailed
 - [airtai/fastagency](../repos/airtai/fastagency.md) -- FetchFailed
@@ -177,6 +176,7 @@ Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 - [incredibledevhq/incredible.dev](../repos/incredibledevhq/incredible.dev.md) -- FetchFailed [coverage: complete]
 - [ivanwng97/pixtuoid](../repos/ivanwng97/pixtuoid.md) -- FetchFailed [coverage: partial]
 - [joaomdmoura/crewai](../repos/joaomdmoura/crewai.md) -- FetchFailed
+- [juliusbrussee/caveman-code](../repos/juliusbrussee/caveman-code.md) -- FetchFailed [coverage: partial]
 - [laris-co/multi-agent-workflow-kit](../repos/laris-co/multi-agent-workflow-kit.md) -- FetchFailed
 - [launsion-boop/echocoding](../repos/launsion-boop/echocoding.md) -- FetchFailed
 - [lekssays/codebadger](../repos/lekssays/codebadger.md) -- FetchFailed
