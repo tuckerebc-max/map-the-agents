@@ -146,6 +146,7 @@
 - [erikbjare/are-copilots-local-yet](../repos/erikbjare/are-copilots-local-yet.md)
 - [eventstubsol/ai-dev-agent-test](../repos/eventstubsol/ai-dev-agent-test.md)
 - [exafunction/codeium-react-code-editor](../repos/exafunction/codeium-react-code-editor.md)
+- [fabledruns/forcefield](../repos/fabledruns/forcefield.md)
 - [facebookresearch/codellama](../repos/facebookresearch/codellama.md)
 - [failproofai/failproofai](../repos/failproofai/failproofai.md)
 - [fareedkhan-dev/multi-agent-ai-system](../repos/fareedkhan-dev/multi-agent-ai-system.md)

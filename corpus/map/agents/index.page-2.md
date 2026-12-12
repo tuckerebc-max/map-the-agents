@@ -2,6 +2,7 @@
 
 Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3.md)
 
+- [flexigpt/agent-repoguardian](../repos/flexigpt/agent-repoguardian.md) -- status=blocked, freshness=refresh-failed
 - [flexpilot-ai/vscode-extension](../repos/flexpilot-ai/vscode-extension.md) -- status=distilled, freshness=current
 - [foundationagents/metagpt](../repos/foundationagents/metagpt.md) -- status=distilled, freshness=stale
 - [foundationagents/recode](../repos/foundationagents/recode.md) -- status=distilled, freshness=current
@@ -161,11 +162,11 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [juggler-ai/juggler](../repos/juggler-ai/juggler.md) -- status=distilled, freshness=stale
 - [julien-c/synthtraces](../repos/julien-c/synthtraces.md) -- status=distilled, freshness=current
 - [juliusbrussee/caveman-code](../repos/juliusbrussee/caveman-code.md) -- status=distilled, freshness=refresh-failed
-- [juliusbrussee/cavemem](../repos/juliusbrussee/cavemem.md) -- status=distilled, freshness=current
-- [junkyard22/orca](../repos/junkyard22/orca.md) -- status=distilled, freshness=current
-- [junliu1066/vibe-coding-kit](../repos/junliu1066/vibe-coding-kit.md) -- status=distilled, freshness=current
+- [juliusbrussee/cavemem](../repos/juliusbrussee/cavemem.md) -- status=distilled, freshness=stale
+- [junkyard22/orca](../repos/junkyard22/orca.md) -- status=distilled, freshness=stale
+- [junliu1066/vibe-coding-kit](../repos/junliu1066/vibe-coding-kit.md) -- status=distilled, freshness=stale
 - [juyongjiang/codellmsurvey](../repos/juyongjiang/codellmsurvey.md) -- status=distilled, freshness=current
-- [juyterman1000/entroly](../repos/juyterman1000/entroly.md) -- status=distilled, freshness=current
+- [juyterman1000/entroly](../repos/juyterman1000/entroly.md) -- status=distilled, freshness=stale
 - [jzho987/dance-ai-research-project](../repos/jzho987/dance-ai-research-project.md) -- status=distilled, freshness=current
 - [kadeai/kade](../repos/kadeai/kade.md) -- status=distilled, freshness=current
 - [kaifcoder/stan](../repos/kaifcoder/stan.md) -- status=distilled, freshness=current
@@ -351,4 +352,3 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [oldjs/web-code-agent](../repos/oldjs/web-code-agent.md) -- status=distilled, freshness=current
 - [oleksandrchekhovskyi/hax](../repos/oleksandrchekhovskyi/hax.md) -- status=distilled, freshness=current
 - [omarabid/cli-llm-coding](../repos/omarabid/cli-llm-coding.md) -- status=distilled, freshness=current
-- [omnara-ai/omnara](../repos/omnara-ai/omnara.md) -- status=distilled, freshness=current

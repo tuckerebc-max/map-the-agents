@@ -2,6 +2,7 @@
 
 Page 4 of 4. [First page](index.md) | [Previous](index.page-3.md)
 
+- [yaoapp/yao](../repos/yaoapp/yao.md) -- status=distilled, freshness=current
 - [yasasbanukaofficial/claude-code](../repos/yasasbanukaofficial/claude-code.md) -- status=distilled, freshness=current
 - [yashdev9274/supercli](../repos/yashdev9274/supercli.md) -- status=distilled, freshness=current
 - [yasinonline/agenticai](../repos/yasinonline/agenticai.md) -- status=blocked, freshness=refresh-failed

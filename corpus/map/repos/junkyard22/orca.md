@@ -1,9 +1,9 @@
 # junkyard22/orca
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: agent
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 115d36b6cf51 @ 91cfee230c8891fa
+Latest snapshot: commit 8cb95f02efcb @ f354b0dd9a74326f
 
 ## Summary (orientation draft, not independently verified)
 

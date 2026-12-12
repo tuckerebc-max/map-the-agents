@@ -1,7 +1,7 @@
 {
   "aliases_digest": "45e794f274843c5f03caf97be1960e30b6020bae012b4f1e02ea7024db0d96f2",
-  "catalog_digest": "4e161175f033a2f165b5c105a47116b7c55a65cecb8590edac151de57a164856",
-  "directory_digest": "03f44581d1c383e6079517545b4c2bf7ec3de25bd0384105f2371751d7ff6efb",
+  "catalog_digest": "6eb024936107fe91567b0b053a1c61cb15ab7fe9a461408929c0e608fa531b47",
+  "directory_digest": "4a8c8228de18fffa7c8de896f699869940c66901622362443e48a63d4e158e04",
   "file_repos": {
     "map/repos/0xpayne/gpt-migrate.detail.md": "0xpayne/gpt-migrate",
     "map/repos/0xpayne/gpt-migrate.md": "0xpayne/gpt-migrate",
@@ -669,6 +669,8 @@
     "map/repos/exafunction/codeium-react-code-editor.md": "exafunction/codeium-react-code-editor",
     "map/repos/exqqstar/exagent.detail.md": "exqqstar/exagent",
     "map/repos/exqqstar/exagent.md": "exqqstar/exagent",
+    "map/repos/fabledruns/forcefield.detail.md": "fabledruns/forcefield",
+    "map/repos/fabledruns/forcefield.md": "fabledruns/forcefield",
     "map/repos/facebookresearch/codellama.detail.md": "facebookresearch/codellama",
     "map/repos/facebookresearch/codellama.md": "facebookresearch/codellama",
     "map/repos/factory-ai/factory.detail.md": "factory-ai/factory",
@@ -5961,6 +5963,8 @@
     "map/repos/exafunction/codeium-react-code-editor.md",
     "map/repos/exqqstar/exagent.detail.md",
     "map/repos/exqqstar/exagent.md",
+    "map/repos/fabledruns/forcefield.detail.md",
+    "map/repos/fabledruns/forcefield.md",
     "map/repos/facebookresearch/codellama.detail.md",
     "map/repos/facebookresearch/codellama.md",
     "map/repos/factory-ai/factory.detail.md",
@@ -25416,6 +25420,23 @@
       "status": "distilled",
       "url": "https://github.com/exqqstar/exagent"
     },
+    "fabledruns/forcefield": {
+      "classes": [],
+      "freshness": "pending",
+      "indexed_commit": null,
+      "latest_commit": null,
+      "origins": [
+        "directory-resolve"
+      ],
+      "owner": "fabledruns",
+      "projects": [
+        "directory-intake"
+      ],
+      "repo": "forcefield",
+      "sources": [],
+      "status": "discovered",
+      "url": "https://github.com/fabledruns/forcefield"
+    },
     "facebookresearch/codellama": {
       "classes": [],
       "freshness": "refresh-failed",
@@ -35015,19 +35036,19 @@
       "claims": 13,
       "classes": [],
       "dossier": "wiki/dossiers/juliusbrussee/cavemem/166078dd7c463b8e3006da28b2401fb063303f88/f87f7425c04f96c8.json",
-      "freshness": "current",
+      "freshness": "stale",
       "indexed_commit": "166078dd7c463b8e3006da28b2401fb063303f88",
       "indexed_operation_id": "op_600549f9d99043a29fff3532a2af3d54",
       "indexed_snapshot_id": "f87f7425c04f96c8",
-      "latest_commit": "166078dd7c463b8e3006da28b2401fb063303f88",
+      "latest_commit": "cd470f2386b10bbc8d6fafd7a94832593d5e036e",
       "latest_snapshot": {
-        "commit": "166078dd7c463b8e3006da28b2401fb063303f88",
-        "dir": "sources/github/juliusbrussee/cavemem/166078dd7c463b8e3006da28b2401fb063303f88/f87f7425c04f96c8",
-        "package": "sources/github/juliusbrussee/cavemem/166078dd7c463b8e3006da28b2401fb063303f88/f87f7425c04f96c8/manifest.json",
-        "snapshot": "sources/github/juliusbrussee/cavemem/166078dd7c463b8e3006da28b2401fb063303f88/f87f7425c04f96c8/snapshot.json",
-        "snapshot_id": "f87f7425c04f96c8"
+        "commit": "cd470f2386b10bbc8d6fafd7a94832593d5e036e",
+        "dir": "sources/github/juliusbrussee/cavemem/cd470f2386b10bbc8d6fafd7a94832593d5e036e/89923fe4dca32172",
+        "package": "sources/github/juliusbrussee/cavemem/cd470f2386b10bbc8d6fafd7a94832593d5e036e/89923fe4dca32172/manifest.json",
+        "snapshot": "sources/github/juliusbrussee/cavemem/cd470f2386b10bbc8d6fafd7a94832593d5e036e/89923fe4dca32172/snapshot.json",
+        "snapshot_id": "89923fe4dca32172"
       },
-      "latest_snapshot_id": "f87f7425c04f96c8",
+      "latest_snapshot_id": "89923fe4dca32172",
       "origins": [
         "alltheagents.org-backing"
       ],
@@ -35055,6 +35076,14 @@
           "package": "sources/github/juliusbrussee/cavemem/166078dd7c463b8e3006da28b2401fb063303f88/f87f7425c04f96c8/manifest.json",
           "snapshot": "sources/github/juliusbrussee/cavemem/166078dd7c463b8e3006da28b2401fb063303f88/f87f7425c04f96c8/snapshot.json",
           "snapshot_id": "f87f7425c04f96c8"
+        },
+        {
+          "commit": "cd470f2386b10bbc8d6fafd7a94832593d5e036e",
+          "dir": "sources/github/juliusbrussee/cavemem/cd470f2386b10bbc8d6fafd7a94832593d5e036e/89923fe4dca32172",
+          "kind": "snapshot",
+          "package": "sources/github/juliusbrussee/cavemem/cd470f2386b10bbc8d6fafd7a94832593d5e036e/89923fe4dca32172/manifest.json",
+          "snapshot": "sources/github/juliusbrussee/cavemem/cd470f2386b10bbc8d6fafd7a94832593d5e036e/89923fe4dca32172/snapshot.json",
+          "snapshot_id": "89923fe4dca32172"
         }
       ],
       "status": "distilled",
@@ -35066,19 +35095,19 @@
         "agent"
       ],
       "dossier": "wiki/dossiers/junkyard22/orca/115d36b6cf5108b834cb24377ee5aea2a8a2c835/91cfee230c8891fa.json",
-      "freshness": "current",
+      "freshness": "stale",
       "indexed_commit": "115d36b6cf5108b834cb24377ee5aea2a8a2c835",
       "indexed_operation_id": "op_ab8c8fab8a7a484a862ae28f8aa179fa",
       "indexed_snapshot_id": "91cfee230c8891fa",
-      "latest_commit": "115d36b6cf5108b834cb24377ee5aea2a8a2c835",
+      "latest_commit": "8cb95f02efcb7322a2ae1110b6569472a1525b9d",
       "latest_snapshot": {
-        "commit": "115d36b6cf5108b834cb24377ee5aea2a8a2c835",
-        "dir": "sources/github/junkyard22/orca/115d36b6cf5108b834cb24377ee5aea2a8a2c835/91cfee230c8891fa",
-        "package": "sources/github/junkyard22/orca/115d36b6cf5108b834cb24377ee5aea2a8a2c835/91cfee230c8891fa/manifest.json",
-        "snapshot": "sources/github/junkyard22/orca/115d36b6cf5108b834cb24377ee5aea2a8a2c835/91cfee230c8891fa/snapshot.json",
-        "snapshot_id": "91cfee230c8891fa"
+        "commit": "8cb95f02efcb7322a2ae1110b6569472a1525b9d",
+        "dir": "sources/github/junkyard22/orca/8cb95f02efcb7322a2ae1110b6569472a1525b9d/f354b0dd9a74326f",
+        "package": "sources/github/junkyard22/orca/8cb95f02efcb7322a2ae1110b6569472a1525b9d/f354b0dd9a74326f/manifest.json",
+        "snapshot": "sources/github/junkyard22/orca/8cb95f02efcb7322a2ae1110b6569472a1525b9d/f354b0dd9a74326f/snapshot.json",
+        "snapshot_id": "f354b0dd9a74326f"
       },
-      "latest_snapshot_id": "91cfee230c8891fa",
+      "latest_snapshot_id": "f354b0dd9a74326f",
       "origins": [
         "alltheagents.org-backing"
       ],
@@ -35114,6 +35143,14 @@
           "package": "sources/github/junkyard22/orca/115d36b6cf5108b834cb24377ee5aea2a8a2c835/91cfee230c8891fa/manifest.json",
           "snapshot": "sources/github/junkyard22/orca/115d36b6cf5108b834cb24377ee5aea2a8a2c835/91cfee230c8891fa/snapshot.json",
           "snapshot_id": "91cfee230c8891fa"
+        },
+        {
+          "commit": "8cb95f02efcb7322a2ae1110b6569472a1525b9d",
+          "dir": "sources/github/junkyard22/orca/8cb95f02efcb7322a2ae1110b6569472a1525b9d/f354b0dd9a74326f",
+          "kind": "snapshot",
+          "package": "sources/github/junkyard22/orca/8cb95f02efcb7322a2ae1110b6569472a1525b9d/f354b0dd9a74326f/manifest.json",
+          "snapshot": "sources/github/junkyard22/orca/8cb95f02efcb7322a2ae1110b6569472a1525b9d/f354b0dd9a74326f/snapshot.json",
+          "snapshot_id": "f354b0dd9a74326f"
         }
       ],
       "status": "distilled",
@@ -35123,19 +35160,19 @@
       "claims": 11,
       "classes": [],
       "dossier": "wiki/dossiers/junliu1066/vibe-coding-kit/cb387af342e6a001b33ee514456ce2a54a92f72c/7819d75fd9da7233.json",
-      "freshness": "current",
+      "freshness": "stale",
       "indexed_commit": "cb387af342e6a001b33ee514456ce2a54a92f72c",
       "indexed_operation_id": "op_003d3aee2b83410eb3568f14a53f932f",
       "indexed_snapshot_id": "7819d75fd9da7233",
       "latest_commit": "cb387af342e6a001b33ee514456ce2a54a92f72c",
       "latest_snapshot": {
         "commit": "cb387af342e6a001b33ee514456ce2a54a92f72c",
-        "dir": "sources/github/junliu1066/vibe-coding-kit/cb387af342e6a001b33ee514456ce2a54a92f72c/7819d75fd9da7233",
-        "package": "sources/github/junliu1066/vibe-coding-kit/cb387af342e6a001b33ee514456ce2a54a92f72c/7819d75fd9da7233/manifest.json",
-        "snapshot": "sources/github/junliu1066/vibe-coding-kit/cb387af342e6a001b33ee514456ce2a54a92f72c/7819d75fd9da7233/snapshot.json",
-        "snapshot_id": "7819d75fd9da7233"
+        "dir": "sources/github/junliu1066/vibe-coding-kit/cb387af342e6a001b33ee514456ce2a54a92f72c/5b6e8f4788e544e1",
+        "package": "sources/github/junliu1066/vibe-coding-kit/cb387af342e6a001b33ee514456ce2a54a92f72c/5b6e8f4788e544e1/manifest.json",
+        "snapshot": "sources/github/junliu1066/vibe-coding-kit/cb387af342e6a001b33ee514456ce2a54a92f72c/5b6e8f4788e544e1/snapshot.json",
+        "snapshot_id": "5b6e8f4788e544e1"
       },
-      "latest_snapshot_id": "7819d75fd9da7233",
+      "latest_snapshot_id": "5b6e8f4788e544e1",
       "origins": [
         "alltheagents.org-backing"
       ],
@@ -35163,6 +35200,14 @@
           "package": "sources/github/junliu1066/vibe-coding-kit/cb387af342e6a001b33ee514456ce2a54a92f72c/7819d75fd9da7233/manifest.json",
           "snapshot": "sources/github/junliu1066/vibe-coding-kit/cb387af342e6a001b33ee514456ce2a54a92f72c/7819d75fd9da7233/snapshot.json",
           "snapshot_id": "7819d75fd9da7233"
+        },
+        {
+          "commit": "cb387af342e6a001b33ee514456ce2a54a92f72c",
+          "dir": "sources/github/junliu1066/vibe-coding-kit/cb387af342e6a001b33ee514456ce2a54a92f72c/5b6e8f4788e544e1",
+          "kind": "snapshot",
+          "package": "sources/github/junliu1066/vibe-coding-kit/cb387af342e6a001b33ee514456ce2a54a92f72c/5b6e8f4788e544e1/manifest.json",
+          "snapshot": "sources/github/junliu1066/vibe-coding-kit/cb387af342e6a001b33ee514456ce2a54a92f72c/5b6e8f4788e544e1/snapshot.json",
+          "snapshot_id": "5b6e8f4788e544e1"
         }
       ],
       "status": "distilled",
@@ -35221,19 +35266,19 @@
       "claims": 18,
       "classes": [],
       "dossier": "wiki/dossiers/juyterman1000/entroly/9bab5850955cff6f1e374fada7227d45c9f2f570/123494e15847ef5e.json",
-      "freshness": "current",
+      "freshness": "stale",
       "indexed_commit": "9bab5850955cff6f1e374fada7227d45c9f2f570",
       "indexed_operation_id": "op_da330bd541454890be1bdf822b64fe91",
       "indexed_snapshot_id": "123494e15847ef5e",
-      "latest_commit": "9bab5850955cff6f1e374fada7227d45c9f2f570",
+      "latest_commit": "9a9c77236148b2c39010df3943358032c297cae9",
       "latest_snapshot": {
-        "commit": "9bab5850955cff6f1e374fada7227d45c9f2f570",
-        "dir": "sources/github/juyterman1000/entroly/9bab5850955cff6f1e374fada7227d45c9f2f570/123494e15847ef5e",
-        "package": "sources/github/juyterman1000/entroly/9bab5850955cff6f1e374fada7227d45c9f2f570/123494e15847ef5e/manifest.json",
-        "snapshot": "sources/github/juyterman1000/entroly/9bab5850955cff6f1e374fada7227d45c9f2f570/123494e15847ef5e/snapshot.json",
-        "snapshot_id": "123494e15847ef5e"
+        "commit": "9a9c77236148b2c39010df3943358032c297cae9",
+        "dir": "sources/github/juyterman1000/entroly/9a9c77236148b2c39010df3943358032c297cae9/b45b2267b5469ef1",
+        "package": "sources/github/juyterman1000/entroly/9a9c77236148b2c39010df3943358032c297cae9/b45b2267b5469ef1/manifest.json",
+        "snapshot": "sources/github/juyterman1000/entroly/9a9c77236148b2c39010df3943358032c297cae9/b45b2267b5469ef1/snapshot.json",
+        "snapshot_id": "b45b2267b5469ef1"
       },
-      "latest_snapshot_id": "123494e15847ef5e",
+      "latest_snapshot_id": "b45b2267b5469ef1",
       "origins": [
         "alltheagents.org-backing"
       ],
@@ -35261,6 +35306,14 @@
           "package": "sources/github/juyterman1000/entroly/9bab5850955cff6f1e374fada7227d45c9f2f570/123494e15847ef5e/manifest.json",
           "snapshot": "sources/github/juyterman1000/entroly/9bab5850955cff6f1e374fada7227d45c9f2f570/123494e15847ef5e/snapshot.json",
           "snapshot_id": "123494e15847ef5e"
+        },
+        {
+          "commit": "9a9c77236148b2c39010df3943358032c297cae9",
+          "dir": "sources/github/juyterman1000/entroly/9a9c77236148b2c39010df3943358032c297cae9/b45b2267b5469ef1",
+          "kind": "snapshot",
+          "package": "sources/github/juyterman1000/entroly/9a9c77236148b2c39010df3943358032c297cae9/b45b2267b5469ef1/manifest.json",
+          "snapshot": "sources/github/juyterman1000/entroly/9a9c77236148b2c39010df3943358032c297cae9/b45b2267b5469ef1/snapshot.json",
+          "snapshot_id": "b45b2267b5469ef1"
         }
       ],
       "status": "distilled",

@@ -21,6 +21,7 @@
 - [dippin-lang](../entries/dippin-lang-f651643883.md)
 - [fantasy](../entries/fantasy-5292f27501.md)
 - [fastagency](../entries/fastagency-78d668612d.md)
+- [flue](../entries/flue-6cbb89436a.md)
 - [gear](../entries/gear-70ad3de50a.md)
 - [harness2](../entries/harness2-96f2a5c457.md)
 - [langgraph](../entries/langgraph-ad3fc2c957.md)

@@ -2,10 +2,6 @@
 
 Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3.md)
 
-- [plandex-ai/plandex](../repos/plandex-ai/plandex.md) [coverage: partial]
-- [plasma-ai/fractal](../repos/plasma-ai/fractal.md) [coverage: partial]
-- [podiom/podiom](../repos/podiom/podiom.md) [coverage: partial]
-- [polymathwizard/bhil-ai-first-development-toolkit](../repos/polymathwizard/bhil-ai-first-development-toolkit.md) [coverage: partial]
 - [potproject/code-agent](../repos/potproject/code-agent.md) [coverage: complete]
 - [ppipada/agent-repoguardian](../repos/ppipada/agent-repoguardian.md) [coverage: complete]
 - [prasenjeet-symon/ogcode](../repos/prasenjeet-symon/ogcode.md) [coverage: partial]
@@ -303,7 +299,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [zoo-code-org/zoo-code](../repos/zoo-code-org/zoo-code.md) [coverage: partial]
 - [zykjshadow/async](../repos/zykjshadow/async.md) [coverage: partial]
 
-## pending (33)
+## pending (34)
 
 - [aarondfrancis/counselors](../repos/aarondfrancis/counselors.md)
 - [aidreamy/co-sh](../repos/aidreamy/co-sh.md)
@@ -314,6 +310,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [deepseek-ai/dsh-superagent-prototype](../repos/deepseek-ai/dsh-superagent-prototype.md)
 - [docker/docker-agent](../repos/docker/docker-agent.md)
 - [duggasco/yoyo-evolve-clean](../repos/duggasco/yoyo-evolve-clean.md)
+- [fabledruns/forcefield](../repos/fabledruns/forcefield.md)
 - [gi-dellav/multistack](../repos/gi-dellav/multistack.md)
 - [google/ax](../repos/google/ax.md)
 - [gvergnaud/bise](../repos/gvergnaud/bise.md)
@@ -339,7 +336,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [wuke123222/omnicode-agent](../repos/wuke123222/omnicode-agent.md)
 - [xerv-org/swades-agent](../repos/xerv-org/swades-agent.md)
 
-## stale (250)
+## stale (254)
 
 - [agentsmesh/agentsmesh](../repos/agentsmesh/agentsmesh.md) [coverage: partial]
 - [agnusdei1207/opencode-orchestrator](../repos/agnusdei1207/opencode-orchestrator.md) [coverage: partial]
@@ -460,3 +457,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [danilofalcao/jarvis](../repos/danilofalcao/jarvis.md) [coverage: partial]
 - [danshapiro/freshell](../repos/danshapiro/freshell.md) [coverage: partial]
 - [databricks-solutions/ai-dev-kit](../repos/databricks-solutions/ai-dev-kit.md) [coverage: partial]
+- [datasciencemonkey/coding-agents-databricks-apps](../repos/datasciencemonkey/coding-agents-databricks-apps.md) [coverage: partial]
+- [dazuiba/handoff](../repos/dazuiba/handoff.md) [coverage: partial]
+- [deadwavewave/demo2apk](../repos/deadwavewave/demo2apk.md) [coverage: partial]
+- [decolua/9remote](../repos/decolua/9remote.md) [coverage: complete]

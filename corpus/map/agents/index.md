@@ -4,7 +4,7 @@ Page 1 of 4. [First page](index.md) | [Next](index.page-2.md)
 
 # Agents -- full index
 
-1086 repositories.
+1087 repositories.
 
 [Back to map index](../index.md)
 
@@ -341,6 +341,7 @@ Page 1 of 4. [First page](index.md) | [Next](index.page-2.md)
 - [eventstubsol/ai-dev-agent-test](../repos/eventstubsol/ai-dev-agent-test.md) -- status=distilled, freshness=current
 - [exafunction/codeium-react-code-editor](../repos/exafunction/codeium-react-code-editor.md) -- status=distilled, freshness=current
 - [exqqstar/exagent](../repos/exqqstar/exagent.md) -- status=distilled, freshness=stale
+- [fabledruns/forcefield](../repos/fabledruns/forcefield.md) -- status=discovered, freshness=pending
 - [facebookresearch/codellama](../repos/facebookresearch/codellama.md) -- status=blocked, freshness=refresh-failed
 - [factory-ai/factory](../repos/factory-ai/factory.md) -- status=distilled, freshness=stale
 - [failproofai/failproofai](../repos/failproofai/failproofai.md) -- status=distilled, freshness=stale
@@ -354,4 +355,3 @@ Page 1 of 4. [First page](index.md) | [Next](index.page-2.md)
 - [firetix/vibe-coding-penetration-tester](../repos/firetix/vibe-coding-penetration-tester.md) -- status=distilled, freshness=stale
 - [fission-ai/openspec](../repos/fission-ai/openspec.md) -- status=distilled, freshness=stale
 - [fivetaku/kkirikkiri](../repos/fivetaku/kkirikkiri.md) -- status=distilled, freshness=stale
-- [flexigpt/agent-repoguardian](../repos/flexigpt/agent-repoguardian.md) -- status=blocked, freshness=refresh-failed

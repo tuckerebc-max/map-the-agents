@@ -1,9 +1,9 @@
 # juyterman1000/entroly
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: none recorded
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 9bab5850955c @ 123494e15847ef5e
+Latest snapshot: commit 9a9c77236148 @ b45b2267b5469ef1
 
 ## Summary (orientation draft, not independently verified)
 

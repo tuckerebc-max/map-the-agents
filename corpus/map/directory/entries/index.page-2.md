@@ -250,31 +250,31 @@ Page 2 of 5. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [fireproof (`fireproof`)](fireproof-366b6ac67e.md) -- backing+pages
 - [Fitten Code (`fitten-code`)](fitten-code-f377659cff.md) -- published+backing+pages
 - [Flare (`flare`)](flare-7797993a4b.md) -- backing+pages
-- [Fleet Control (`fleet-control`)](fleet-control-301a60aa68.md) -- published-only
-- [FLEX (`flex`)](flex-222f930b87.md) -- backing-only
-- [Floot (`floot`)](floot-764aab4b7f.md) -- published+backing
-- [flounder (`flounder`)](flounder-8802c7af09.md) -- backing-only
-- [Flue (`flue`)](flue-6cbb89436a.md) -- published+backing
-- [Forcefield (`forcefield`)](forcefield-c42516d665.md) -- published-only
-- [Forge (`forge`)](forge-71b41d6dd4.md) -- backing-only
-- [Forge-Agentic-Coding-CLI (`forge-agentic-coding-cli`)](forge-agentic-coding-cli-264d9ac99a.md) -- published+backing
-- [Forge (Norvia Labs) (`forge-norvia-labs`)](forge-norvia-labs-0dffe5038b.md) -- published+backing
-- [forge-orchestrator (`forge-orchestrator`)](forge-orchestrator-0ca3272b89.md) -- published+backing
-- [ForgeCode (`forgecode`)](forgecode-4fc3b33313.md) -- published+backing
-- [forgeo (`forgeo`)](forgeo-62e8b50f2d.md) -- published+backing
-- [formax (`formax`)](formax-b15ef67b02.md) -- published+backing
-- [fractal (`fractal`)](fractal-60f4bf5ace.md) -- published+backing
-- [frankenterm (`frankenterm`)](frankenterm-fac404cfda.md) -- published+backing
-- [free-ai-coding (`free-ai-coding`)](free-ai-coding-06baf194df.md) -- backing-only
-- [Free Repo Agent (`free-repo-agent`)](free-repo-agent-14671883bd.md) -- published+backing
-- [freshell (`freshell`)](freshell-9d4f5269c0.md) -- published+backing
-- [Fullstack-Nextjs-App-Generator (`fullstack-nextjs-app-generator`)](fullstack-nextjs-app-generator-df4205ee3f.md) -- published+backing
-- [Fume (`fume`)](fume-ab9eb089b7.md) -- backing-only
-- [fusil (`fusil`)](fusil-595c64e5ec.md) -- backing-only
-- [Fuxi (`fuxi`)](fuxi-27f9aff7c3.md) -- published+backing
-- [fx (`fx`)](fx-6956e1dffd.md) -- published+backing
-- [Gadfly (`gadfly`)](gadfly-3ef17c290e.md) -- backing-only
-- [Gaia-Meme-Coin-Generator (`gaia-meme-coin-generator`)](gaia-meme-coin-generator-fbf33256b4.md) -- backing-only
+- [Fleet Control (`fleet-control`)](fleet-control-301a60aa68.md) -- published+pages
+- [FLEX (`flex`)](flex-222f930b87.md) -- backing+pages
+- [Floot (`floot`)](floot-764aab4b7f.md) -- published+backing+pages
+- [flounder (`flounder`)](flounder-8802c7af09.md) -- backing+pages
+- [Flue (`flue`)](flue-6cbb89436a.md) -- published+backing+pages
+- [Forcefield (`forcefield`)](forcefield-c42516d665.md) -- published+pages
+- [Forge (`forge`)](forge-71b41d6dd4.md) -- backing+pages
+- [Forge-Agentic-Coding-CLI (`forge-agentic-coding-cli`)](forge-agentic-coding-cli-264d9ac99a.md) -- published+backing+pages
+- [Forge (Norvia Labs) (`forge-norvia-labs`)](forge-norvia-labs-0dffe5038b.md) -- published+backing+pages
+- [forge-orchestrator (`forge-orchestrator`)](forge-orchestrator-0ca3272b89.md) -- published+backing+pages
+- [ForgeCode (`forgecode`)](forgecode-4fc3b33313.md) -- published+backing+pages
+- [forgeo (`forgeo`)](forgeo-62e8b50f2d.md) -- published+backing+pages
+- [formax (`formax`)](formax-b15ef67b02.md) -- published+backing+pages
+- [fractal (`fractal`)](fractal-60f4bf5ace.md) -- published+backing+pages
+- [frankenterm (`frankenterm`)](frankenterm-fac404cfda.md) -- published+backing+pages
+- [free-ai-coding (`free-ai-coding`)](free-ai-coding-06baf194df.md) -- backing+pages
+- [Free Repo Agent (`free-repo-agent`)](free-repo-agent-14671883bd.md) -- published+backing+pages
+- [freshell (`freshell`)](freshell-9d4f5269c0.md) -- published+backing+pages
+- [Fullstack-Nextjs-App-Generator (`fullstack-nextjs-app-generator`)](fullstack-nextjs-app-generator-df4205ee3f.md) -- published+backing+pages
+- [Fume (`fume`)](fume-ab9eb089b7.md) -- backing+pages
+- [fusil (`fusil`)](fusil-595c64e5ec.md) -- backing+pages
+- [Fuxi (`fuxi`)](fuxi-27f9aff7c3.md) -- published+backing+pages
+- [fx (`fx`)](fx-6956e1dffd.md) -- published+backing+pages
+- [Gadfly (`gadfly`)](gadfly-3ef17c290e.md) -- backing+pages
+- [Gaia-Meme-Coin-Generator (`gaia-meme-coin-generator`)](gaia-meme-coin-generator-fbf33256b4.md) -- backing+pages
 - [Galley (`galley`)](galley-dd3458ae5f.md) -- published+backing
 - [Gambit (`gambit`)](gambit-5e05cb515b.md) -- backing-only
 - [Garcon (`garcon`)](garcon-627182d77d.md) -- published+backing

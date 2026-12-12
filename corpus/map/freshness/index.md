@@ -8,7 +8,7 @@ Page 1 of 3. [First page](index.md) | [Next](index.page-2.md)
 
 Current means the dossier matches the latest locally collected snapshot. A lookup does not check upstream HEAD. Freshness does not measure evidence depth; see `coverage` for that.
 
-## current (727)
+## current (723)
 
 - [101dotxyz/gpteam](../repos/101dotxyz/gpteam.md) [coverage: complete]
 - [1jehuang/jcode](../repos/1jehuang/jcode.md) [coverage: partial]
@@ -212,11 +212,7 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [jonrad/lsp-mcp](../repos/jonrad/lsp-mcp.md) [coverage: complete]
 - [joshpxyne/gpt-migrate](../repos/joshpxyne/gpt-migrate.md) [coverage: complete]
 - [julien-c/synthtraces](../repos/julien-c/synthtraces.md) [coverage: complete]
-- [juliusbrussee/cavemem](../repos/juliusbrussee/cavemem.md) [coverage: partial]
-- [junkyard22/orca](../repos/junkyard22/orca.md) [coverage: partial]
-- [junliu1066/vibe-coding-kit](../repos/junliu1066/vibe-coding-kit.md) [coverage: partial]
 - [juyongjiang/codellmsurvey](../repos/juyongjiang/codellmsurvey.md) [coverage: complete]
-- [juyterman1000/entroly](../repos/juyterman1000/entroly.md) [coverage: partial]
 - [jzho987/dance-ai-research-project](../repos/jzho987/dance-ai-research-project.md) [coverage: complete]
 - [kadeai/kade](../repos/kadeai/kade.md) [coverage: complete]
 - [kaifcoder/stan](../repos/kaifcoder/stan.md) [coverage: complete]
@@ -437,3 +433,7 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [piotr1215/pairup.nvim](../repos/piotr1215/pairup.nvim.md) [coverage: complete]
 - [piqoni/vogte](../repos/piqoni/vogte.md) [coverage: complete]
 - [pirua-game/ai_game_base_analysis_cli_mcp_tool](../repos/pirua-game/ai_game_base_analysis_cli_mcp_tool.md) [coverage: partial]
+- [plandex-ai/plandex](../repos/plandex-ai/plandex.md) [coverage: partial]
+- [plasma-ai/fractal](../repos/plasma-ai/fractal.md) [coverage: partial]
+- [podiom/podiom](../repos/podiom/podiom.md) [coverage: partial]
+- [polymathwizard/bhil-ai-first-development-toolkit](../repos/polymathwizard/bhil-ai-first-development-toolkit.md) [coverage: partial]

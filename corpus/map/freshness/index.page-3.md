@@ -2,10 +2,6 @@
 
 Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 
-- [datasciencemonkey/coding-agents-databricks-apps](../repos/datasciencemonkey/coding-agents-databricks-apps.md) [coverage: partial]
-- [dazuiba/handoff](../repos/dazuiba/handoff.md) [coverage: partial]
-- [deadwavewave/demo2apk](../repos/deadwavewave/demo2apk.md) [coverage: partial]
-- [decolua/9remote](../repos/decolua/9remote.md) [coverage: complete]
 - [deepagent-ltd/deepagent-code](../repos/deepagent-ltd/deepagent-code.md) [coverage: partial]
 - [devdanzin/fusil](../repos/devdanzin/fusil.md) [coverage: partial]
 - [dicklesworthstone/coding_agent_account_manager](../repos/dicklesworthstone/coding_agent_account_manager.md) [coverage: partial]
@@ -133,6 +129,10 @@ Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 - [joinwell52-ai/joinwell52](../repos/joinwell52-ai/joinwell52.md) [coverage: partial]
 - [josephsenior/grinta-coding-agent](../repos/josephsenior/grinta-coding-agent.md) [coverage: partial]
 - [juggler-ai/juggler](../repos/juggler-ai/juggler.md) [coverage: partial]
+- [juliusbrussee/cavemem](../repos/juliusbrussee/cavemem.md) [coverage: partial]
+- [junkyard22/orca](../repos/junkyard22/orca.md) [coverage: partial]
+- [junliu1066/vibe-coding-kit](../repos/junliu1066/vibe-coding-kit.md) [coverage: partial]
+- [juyterman1000/entroly](../repos/juyterman1000/entroly.md) [coverage: partial]
 
 ## refresh-failed (76)
 

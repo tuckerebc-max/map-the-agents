@@ -1,9 +1,9 @@
 # juliusbrussee/cavemem
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: none recorded
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 166078dd7c46 @ f87f7425c04f96c8
+Latest snapshot: commit cd470f2386b1 @ 89923fe4dca32172
 
 ## Summary (orientation draft, not independently verified)
 

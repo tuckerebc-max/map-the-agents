@@ -1,9 +1,9 @@
 # junliu1066/vibe-coding-kit
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: none recorded
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit cb387af342e6 @ 7819d75fd9da7233
+Latest snapshot: commit cb387af342e6 @ 5b6e8f4788e544e1
 
 ## Summary (orientation draft, not independently verified)
 
