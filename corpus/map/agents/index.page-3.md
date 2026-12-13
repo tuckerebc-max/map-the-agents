@@ -117,6 +117,7 @@ Page 3 of 4. [First page](index.md) | [Previous](index.page-2.md) | [Next](index
 - [roocodeinc/roo-code-docs](../repos/roocodeinc/roo-code-docs.md) -- status=distilled, freshness=current
 - [rookedsysc/kanvibe](../repos/rookedsysc/kanvibe.md) -- status=distilled, freshness=current
 - [rowboatlabs/rowboat](../repos/rowboatlabs/rowboat.md) -- status=distilled, freshness=current
+- [rsi-gear/gear](../repos/rsi-gear/gear.md) -- status=discovered, freshness=pending
 - [rsrohan99/tig](../repos/rsrohan99/tig.md) -- status=distilled, freshness=current
 - [runvendo/vendo](../repos/runvendo/vendo.md) -- status=distilled, freshness=current
 - [rushi-code1/ai-powered-chatbot-generator](../repos/rushi-code1/ai-powered-chatbot-generator.md) -- status=distilled, freshness=current
@@ -351,4 +352,3 @@ Page 3 of 4. [First page](index.md) | [Previous](index.page-2.md) | [Next](index
 - [xichan96/dinotty](../repos/xichan96/dinotty.md) -- status=distilled, freshness=current
 - [xingyaoww/code-act](../repos/xingyaoww/code-act.md) -- status=distilled, freshness=current
 - [xmudeeplit/legalgraphrag](../repos/xmudeeplit/legalgraphrag.md) -- status=distilled, freshness=current
-- [yanhua1010/build-your-own-coding-agent](../repos/yanhua1010/build-your-own-coding-agent.md) -- status=distilled, freshness=current

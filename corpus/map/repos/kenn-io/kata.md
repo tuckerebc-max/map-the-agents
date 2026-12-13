@@ -1,9 +1,9 @@
 # kenn-io/kata
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: none recorded
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit f41a33383aba @ f7283538f30a32a1
+Latest snapshot: commit 3c5b5cb0a7c5 @ 8dac92dc766d619d
 
 ## Summary (orientation draft, not independently verified)
 

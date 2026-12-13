@@ -2,8 +2,6 @@
 
 Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3.md)
 
-- [potproject/code-agent](../repos/potproject/code-agent.md) [coverage: complete]
-- [ppipada/agent-repoguardian](../repos/ppipada/agent-repoguardian.md) [coverage: complete]
 - [prasenjeet-symon/ogcode](../repos/prasenjeet-symon/ogcode.md) [coverage: partial]
 - [praveen-palanisamy/macad-gym](../repos/praveen-palanisamy/macad-gym.md) [coverage: complete]
 - [presstab/jrdev](../repos/presstab/jrdev.md) [coverage: partial]
@@ -299,7 +297,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [zoo-code-org/zoo-code](../repos/zoo-code-org/zoo-code.md) [coverage: partial]
 - [zykjshadow/async](../repos/zykjshadow/async.md) [coverage: partial]
 
-## pending (34)
+## pending (35)
 
 - [aarondfrancis/counselors](../repos/aarondfrancis/counselors.md)
 - [aidreamy/co-sh](../repos/aidreamy/co-sh.md)
@@ -324,6 +322,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [nvidia/nemo-agent-toolkit](../repos/nvidia/nemo-agent-toolkit.md)
 - [prapaa-ai/agav](../repos/prapaa-ai/agav.md)
 - [prime-radiant-inc/sprout](../repos/prime-radiant-inc/sprout.md)
+- [rsi-gear/gear](../repos/rsi-gear/gear.md)
 - [saranyan/agent-relay](../repos/saranyan/agent-relay.md)
 - [scgopi/graphcode](../repos/scgopi/graphcode.md)
 - [scronkfinkle/byob](../repos/scronkfinkle/byob.md)
@@ -336,7 +335,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [wuke123222/omnicode-agent](../repos/wuke123222/omnicode-agent.md)
 - [xerv-org/swades-agent](../repos/xerv-org/swades-agent.md)
 
-## stale (254)
+## stale (256)
 
 - [agentsmesh/agentsmesh](../repos/agentsmesh/agentsmesh.md) [coverage: partial]
 - [agnusdei1207/opencode-orchestrator](../repos/agnusdei1207/opencode-orchestrator.md) [coverage: partial]
@@ -461,3 +460,4 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [dazuiba/handoff](../repos/dazuiba/handoff.md) [coverage: partial]
 - [deadwavewave/demo2apk](../repos/deadwavewave/demo2apk.md) [coverage: partial]
 - [decolua/9remote](../repos/decolua/9remote.md) [coverage: complete]
+- [deepagent-ltd/deepagent-code](../repos/deepagent-ltd/deepagent-code.md) [coverage: partial]

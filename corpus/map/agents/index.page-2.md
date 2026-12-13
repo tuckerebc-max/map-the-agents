@@ -170,8 +170,8 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [jzho987/dance-ai-research-project](../repos/jzho987/dance-ai-research-project.md) -- status=distilled, freshness=current
 - [kadeai/kade](../repos/kadeai/kade.md) -- status=distilled, freshness=current
 - [kaifcoder/stan](../repos/kaifcoder/stan.md) -- status=distilled, freshness=current
-- [kenn-io/agentsview](../repos/kenn-io/agentsview.md) -- status=distilled, freshness=current
-- [kenn-io/kata](../repos/kenn-io/kata.md) -- status=distilled, freshness=current
+- [kenn-io/agentsview](../repos/kenn-io/agentsview.md) -- status=distilled, freshness=stale
+- [kenn-io/kata](../repos/kenn-io/kata.md) -- status=distilled, freshness=stale
 - [kennethleungty/azure-ai-engineer-associate-notes](../repos/kennethleungty/azure-ai-engineer-associate-notes.md) -- status=distilled, freshness=current
 - [khanzzirfan/testai-agent](../repos/khanzzirfan/testai-agent.md) -- status=distilled, freshness=current
 - [kilo-org/kilocode](../repos/kilo-org/kilocode.md) -- status=distilled, freshness=current

@@ -241,7 +241,6 @@
 - [genomas](../entries/genomas-3b7ff421ab.md)
 - [ggez](../entries/ggez-f3cfc66fb3.md)
 - [gigachat](../entries/gigachat-4a96600d6c.md)
-- [giselle](../entries/giselle-b6f2418fb5.md)
 - [git-collaboration](../entries/git-collaboration-963208b8f0.md)
 - [github](../entries/github-c0b0109d94.md)
 - [github-profile](../entries/github-profile-c8411c5716.md)

@@ -1,9 +1,9 @@
 # kenn-io/agentsview
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: none recorded
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit d61382967490 @ 854bb9d72f0e0765
+Latest snapshot: commit 277abedb282b @ 741dcf01b0efaba8
 
 ## Summary (orientation draft, not independently verified)
 

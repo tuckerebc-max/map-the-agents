@@ -2,7 +2,6 @@
 
 Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 
-- [deepagent-ltd/deepagent-code](../repos/deepagent-ltd/deepagent-code.md) [coverage: partial]
 - [devdanzin/fusil](../repos/devdanzin/fusil.md) [coverage: partial]
 - [dicklesworthstone/coding_agent_account_manager](../repos/dicklesworthstone/coding_agent_account_manager.md) [coverage: partial]
 - [dicklesworthstone/coding_agent_session_search](../repos/dicklesworthstone/coding_agent_session_search.md) [coverage: partial]
@@ -133,6 +132,8 @@ Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 - [junkyard22/orca](../repos/junkyard22/orca.md) [coverage: partial]
 - [junliu1066/vibe-coding-kit](../repos/junliu1066/vibe-coding-kit.md) [coverage: partial]
 - [juyterman1000/entroly](../repos/juyterman1000/entroly.md) [coverage: partial]
+- [kenn-io/agentsview](../repos/kenn-io/agentsview.md) [coverage: partial]
+- [kenn-io/kata](../repos/kenn-io/kata.md) [coverage: partial]
 
 ## refresh-failed (76)
 
