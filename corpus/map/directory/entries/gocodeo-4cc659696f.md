@@ -2,7 +2,7 @@
 
 [Back to directory index](../index.md)
 
-Directory membership: published+backing.
+Directory membership: published+backing+pages.
 
 - Category: agent
 - Provider/maker: GoCodeo
@@ -22,6 +22,8 @@ No repository record: repository source unavailable in this directory capture, n
 
 ## Description
 
-(published index `description`, not a verified repo-code finding)
-GoCodeo packs three workflows into a VS Code extension: BUILD generates and structures projects across 25+ frameworks with one-click Supabase integration and Vercel deployment; ASK handles chat, expla
-Sources: [published index (sha256:dbc3ded38a45)](https://alltheagents.org/agents.json); [backing feed @ 59c63290fc63](https://github.com/prime-radiant-inc/alltheagents.org/blob/59c63290fc6391f18c769634a4982f7f5e63fe99/_data/agents.json)
+Highlight (site page `what_makes_it_special`): AI coding agent for VS Code with BUILD (codegen, project setup, deployment), ASK (chat, code explanation, web search), and TEST (automated test generation/execution/debugging) capabilities; MCP-powered agents integrate 100+ tools across the SDLC; supports 25+ frameworks.
+
+(captured site page body (agents/gocodeo.md), not a verified repo-code finding)
+GoCodeo packs three workflows into a VS Code extension: BUILD generates and structures projects across 25+ frameworks with one-click Supabase integration and Vercel deployment; ASK handles chat, explanation, and web-backed questions; and TEST generates and runs test suites in the IDE with AI-driven failure diagnosis. Its agents connect to 100+ tools through MCP, covering repo initialization, commits, and pull requests without leaving the editor. Model choice spans Claude Sonnet, Gemini 2.5 Pro, DeepSeek-R1, GPT-4o, and o3-mini, with users including engineers at Amazon, Cisco, and Salesforce. Development is active, distribution is via the VS Code Marketplace, and the product sits in the crowded IDE-agent field by leading with automated testing rather than chat.
+Sources: [published index (sha256:dbc3ded38a45)](https://alltheagents.org/agents.json); [backing feed @ 59c63290fc63](https://github.com/prime-radiant-inc/alltheagents.org/blob/59c63290fc6391f18c769634a4982f7f5e63fe99/_data/agents.json); [site page @ 59c63290fc63](https://github.com/prime-radiant-inc/alltheagents.org/blob/59c63290fc6391f18c769634a4982f7f5e63fe99/agents/gocodeo.md)

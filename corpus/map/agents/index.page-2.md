@@ -173,8 +173,8 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [kenn-io/agentsview](../repos/kenn-io/agentsview.md) -- status=distilled, freshness=stale
 - [kenn-io/kata](../repos/kenn-io/kata.md) -- status=distilled, freshness=stale
 - [kennethleungty/azure-ai-engineer-associate-notes](../repos/kennethleungty/azure-ai-engineer-associate-notes.md) -- status=distilled, freshness=current
-- [khanzzirfan/testai-agent](../repos/khanzzirfan/testai-agent.md) -- status=distilled, freshness=current
-- [kilo-org/kilocode](../repos/kilo-org/kilocode.md) -- status=distilled, freshness=current
+- [khanzzirfan/testai-agent](../repos/khanzzirfan/testai-agent.md) -- status=distilled, freshness=stale
+- [kilo-org/kilocode](../repos/kilo-org/kilocode.md) -- status=distilled, freshness=stale
 - [kimi-k2-7/kimi-k2.7](../repos/kimi-k2-7/kimi-k2.7.md) -- status=distilled, freshness=current
 - [kingbootoshi/rgr](../repos/kingbootoshi/rgr.md) -- status=distilled, freshness=current
 - [kirill-markin/repo-to-text](../repos/kirill-markin/repo-to-text.md) -- status=distilled, freshness=current

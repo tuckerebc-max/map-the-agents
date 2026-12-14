@@ -1,9 +1,9 @@
 # kilo-org/kilocode
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: agent
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit c36e22634860 @ 9a09d74283c90a85
+Latest snapshot: commit a360e0ee2a86 @ 404f051ba318bbec
 
 ## Summary (orientation draft, not independently verified)
 

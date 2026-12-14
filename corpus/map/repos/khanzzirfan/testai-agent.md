@@ -1,9 +1,9 @@
 # khanzzirfan/testai-agent
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: agent
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit d8b85ba11dc1 @ ad1a469fce51d183
+Latest snapshot: commit d8b85ba11dc1 @ 60366acd6185c829
 
 ## Summary (orientation draft, not independently verified)
 

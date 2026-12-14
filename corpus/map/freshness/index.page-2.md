@@ -2,8 +2,6 @@
 
 Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3.md)
 
-- [prasenjeet-symon/ogcode](../repos/prasenjeet-symon/ogcode.md) [coverage: partial]
-- [praveen-palanisamy/macad-gym](../repos/praveen-palanisamy/macad-gym.md) [coverage: complete]
 - [presstab/jrdev](../repos/presstab/jrdev.md) [coverage: partial]
 - [prime-radiant-inc/evener](../repos/prime-radiant-inc/evener.md) [coverage: partial]
 - [primeintellect-ai/prime-agent](../repos/primeintellect-ai/prime-agent.md) [coverage: complete]
@@ -335,7 +333,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [wuke123222/omnicode-agent](../repos/wuke123222/omnicode-agent.md)
 - [xerv-org/swades-agent](../repos/xerv-org/swades-agent.md)
 
-## stale (256)
+## stale (258)
 
 - [agentsmesh/agentsmesh](../repos/agentsmesh/agentsmesh.md) [coverage: partial]
 - [agnusdei1207/opencode-orchestrator](../repos/agnusdei1207/opencode-orchestrator.md) [coverage: partial]
@@ -461,3 +459,5 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [deadwavewave/demo2apk](../repos/deadwavewave/demo2apk.md) [coverage: partial]
 - [decolua/9remote](../repos/decolua/9remote.md) [coverage: complete]
 - [deepagent-ltd/deepagent-code](../repos/deepagent-ltd/deepagent-code.md) [coverage: partial]
+- [devdanzin/fusil](../repos/devdanzin/fusil.md) [coverage: partial]
+- [dicklesworthstone/coding_agent_account_manager](../repos/dicklesworthstone/coding_agent_account_manager.md) [coverage: partial]

@@ -2,6 +2,7 @@
 
 Page 4 of 5. [First page](index.md) | [Previous](index.page-3.md) | [Next](index.page-5.md)
 
+- [OpenCode (`opencode`)](opencode-62f8e1ec09.md) -- published+backing
 - [opencode-android (`opencode-android`)](opencode-android-a9e449ec55.md) -- backing-only
 - [opencode-orchestrator (`opencode-orchestrator`)](opencode-orchestrator-3718d01eb0.md) -- backing-only
 - [opencode-plusplus (`opencode-plusplus`)](opencode-plusplus-b135259cb5.md) -- backing-only
@@ -334,4 +335,3 @@ Page 4 of 5. [First page](index.md) | [Previous](index.page-3.md) | [Next](index
 - [twitter (`twitter`)](twitter-7352f353c4.md) -- backing-only
 - [TypeChat (`typechat`)](typechat-3d2c0822d6.md) -- backing-only
 - [UltraGameStudio (`ultragamestudio`)](ultragamestudio-4b8b016e0e.md) -- published+backing
-- [umadev (`umadev`)](umadev-19c32adb29.md) -- published+backing

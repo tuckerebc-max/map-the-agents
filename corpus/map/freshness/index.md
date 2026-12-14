@@ -8,7 +8,7 @@ Page 1 of 3. [First page](index.md) | [Next](index.page-2.md)
 
 Current means the dossier matches the latest locally collected snapshot. A lookup does not check upstream HEAD. Freshness does not measure evidence depth; see `coverage` for that.
 
-## current (721)
+## current (719)
 
 - [101dotxyz/gpteam](../repos/101dotxyz/gpteam.md) [coverage: complete]
 - [1jehuang/jcode](../repos/1jehuang/jcode.md) [coverage: partial]
@@ -217,8 +217,6 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [kadeai/kade](../repos/kadeai/kade.md) [coverage: complete]
 - [kaifcoder/stan](../repos/kaifcoder/stan.md) [coverage: complete]
 - [kennethleungty/azure-ai-engineer-associate-notes](../repos/kennethleungty/azure-ai-engineer-associate-notes.md) [coverage: complete]
-- [khanzzirfan/testai-agent](../repos/khanzzirfan/testai-agent.md) [coverage: partial]
-- [kilo-org/kilocode](../repos/kilo-org/kilocode.md) [coverage: partial]
 - [kimi-k2-7/kimi-k2.7](../repos/kimi-k2-7/kimi-k2.7.md) [coverage: complete]
 - [kingbootoshi/rgr](../repos/kingbootoshi/rgr.md) [coverage: complete]
 - [kirill-markin/repo-to-text](../repos/kirill-markin/repo-to-text.md) [coverage: complete]
@@ -437,3 +435,5 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [polymathwizard/bhil-ai-first-development-toolkit](../repos/polymathwizard/bhil-ai-first-development-toolkit.md) [coverage: partial]
 - [potproject/code-agent](../repos/potproject/code-agent.md) [coverage: complete]
 - [ppipada/agent-repoguardian](../repos/ppipada/agent-repoguardian.md) [coverage: complete]
+- [prasenjeet-symon/ogcode](../repos/prasenjeet-symon/ogcode.md) [coverage: partial]
+- [praveen-palanisamy/macad-gym](../repos/praveen-palanisamy/macad-gym.md) [coverage: complete]

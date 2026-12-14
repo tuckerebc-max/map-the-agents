@@ -2,8 +2,6 @@
 
 Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 
-- [devdanzin/fusil](../repos/devdanzin/fusil.md) [coverage: partial]
-- [dicklesworthstone/coding_agent_account_manager](../repos/dicklesworthstone/coding_agent_account_manager.md) [coverage: partial]
 - [dicklesworthstone/coding_agent_session_search](../repos/dicklesworthstone/coding_agent_session_search.md) [coverage: partial]
 - [dicklesworthstone/frankenterm](../repos/dicklesworthstone/frankenterm.md) [coverage: partial]
 - [dicklesworthstone/ntm](../repos/dicklesworthstone/ntm.md) [coverage: partial]
@@ -134,6 +132,8 @@ Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 - [juyterman1000/entroly](../repos/juyterman1000/entroly.md) [coverage: partial]
 - [kenn-io/agentsview](../repos/kenn-io/agentsview.md) [coverage: partial]
 - [kenn-io/kata](../repos/kenn-io/kata.md) [coverage: partial]
+- [khanzzirfan/testai-agent](../repos/khanzzirfan/testai-agent.md) [coverage: partial]
+- [kilo-org/kilocode](../repos/kilo-org/kilocode.md) [coverage: partial]
 
 ## refresh-failed (76)
 
