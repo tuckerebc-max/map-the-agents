@@ -2,22 +2,22 @@
 
 Page 3 of 5. [First page](index.md) | [Previous](index.page-2.md) | [Next](index.page-4.md)
 
-- [hal-9000 (`hal-9000`)](hal-9000-be0b72f095.md) -- backing-only
-- [HALO (`halo`)](halo-a4e63bcacf.md) -- backing-only
-- [Halv (`halv`)](halv-f544d39eee.md) -- published-only
-- [handoff (`handoff`)](handoff-249215fed8.md) -- published+backing
-- [Handshake (`handshake`)](handshake-dfff30d188.md) -- published-only
-- [hapi (`hapi`)](hapi-0a98f7946d.md) -- published+backing
-- [harness-engineering-from-cc-to-ai-coding (`harness-engineering-from-cc-to-ai-coding`)](harness-engineering-from-cc-to-ai-coding-5982fd9cf5.md) -- backing-only
-- [Harness Starter Kit (`harness-starter-kit`)](harness-starter-kit-4c9cb1307d.md) -- backing-only
-- [harness-terminal (`harness-terminal`)](harness-terminal-5c5713b79c.md) -- published+backing
-- [Harness² (`harness2`)](harness2-96f2a5c457.md) -- published-only
-- [HarnessRouter (`harnessrouter`)](harnessrouter-f947b974b8.md) -- published+backing
-- [harnss (`harnss`)](harnss-0ca4aaf355.md) -- published+backing
-- [HashAgent (`hashagent`)](hashagent-ae64cb3251.md) -- backing-only
-- [HASS-AI-Orchestrator (`hass-ai-orchestrator`)](hass-ai-orchestrator-52afdfa78e.md) -- backing-only
-- [hax (`hax`)](hax-e6ffaf87ee.md) -- published+backing
-- [Hazzel (`hazzel`)](hazzel-f22b68f547.md) -- published-only
+- [hal-9000 (`hal-9000`)](hal-9000-be0b72f095.md) -- backing+pages
+- [HALO (`halo`)](halo-a4e63bcacf.md) -- backing+pages
+- [Halv (`halv`)](halv-f544d39eee.md) -- published+pages
+- [handoff (`handoff`)](handoff-249215fed8.md) -- published+backing+pages
+- [Handshake (`handshake`)](handshake-dfff30d188.md) -- published+pages
+- [hapi (`hapi`)](hapi-0a98f7946d.md) -- published+backing+pages
+- [harness-engineering-from-cc-to-ai-coding (`harness-engineering-from-cc-to-ai-coding`)](harness-engineering-from-cc-to-ai-coding-5982fd9cf5.md) -- backing+pages
+- [Harness Starter Kit (`harness-starter-kit`)](harness-starter-kit-4c9cb1307d.md) -- backing+pages
+- [harness-terminal (`harness-terminal`)](harness-terminal-5c5713b79c.md) -- published+backing+pages
+- [Harness² (`harness2`)](harness2-96f2a5c457.md) -- published+pages
+- [HarnessRouter (`harnessrouter`)](harnessrouter-f947b974b8.md) -- published+backing+pages
+- [harnss (`harnss`)](harnss-0ca4aaf355.md) -- published+backing+pages
+- [HashAgent (`hashagent`)](hashagent-ae64cb3251.md) -- backing+pages
+- [HASS-AI-Orchestrator (`hass-ai-orchestrator`)](hass-ai-orchestrator-52afdfa78e.md) -- backing+pages
+- [hax (`hax`)](hax-e6ffaf87ee.md) -- published+backing+pages
+- [Hazzel (`hazzel`)](hazzel-f22b68f547.md) -- published+pages
 - [hcf (`hcf`)](hcf-08d914300f.md) -- backing-only
 - [hcom (`hcom`)](hcom-7e11a79610.md) -- published+backing
 - [HCS (Hashgraph Consensus Service) (`hcs-hashgraph-consensus-service`)](hcs-hashgraph-consensus-service-5c49f37849.md) -- backing-only

@@ -2,9 +2,6 @@
 
 Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3.md)
 
-- [presstab/jrdev](../repos/presstab/jrdev.md) [coverage: partial]
-- [prime-radiant-inc/evener](../repos/prime-radiant-inc/evener.md) [coverage: partial]
-- [primeintellect-ai/prime-agent](../repos/primeintellect-ai/prime-agent.md) [coverage: complete]
 - [project-codeguard/rules](../repos/project-codeguard/rules.md) [coverage: complete]
 - [proliferate-ai/proliferate](../repos/proliferate-ai/proliferate.md) [coverage: partial]
 - [prorise-cool/claude-code-multi-agent](../repos/prorise-cool/claude-code-multi-agent.md) [coverage: complete]
@@ -295,7 +292,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [zoo-code-org/zoo-code](../repos/zoo-code-org/zoo-code.md) [coverage: partial]
 - [zykjshadow/async](../repos/zykjshadow/async.md) [coverage: partial]
 
-## pending (35)
+## pending (39)
 
 - [aarondfrancis/counselors](../repos/aarondfrancis/counselors.md)
 - [aidreamy/co-sh](../repos/aidreamy/co-sh.md)
@@ -308,8 +305,10 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [duggasco/yoyo-evolve-clean](../repos/duggasco/yoyo-evolve-clean.md)
 - [fabledruns/forcefield](../repos/fabledruns/forcefield.md)
 - [gi-dellav/multistack](../repos/gi-dellav/multistack.md)
+- [google-research/harness2](../repos/google-research/harness2.md)
 - [google/ax](../repos/google/ax.md)
 - [gvergnaud/bise](../repos/gvergnaud/bise.md)
+- [halv-ai/halv](../repos/halv-ai/halv.md)
 - [jolexxa/bestie](../repos/jolexxa/bestie.md)
 - [lambda-symbolics/autolith](../repos/lambda-symbolics/autolith.md)
 - [longsurf-ai/endo](../repos/longsurf-ai/endo.md)
@@ -317,6 +316,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [mezmo/aura](../repos/mezmo/aura.md)
 - [microsoft/agensh](../repos/microsoft/agensh.md)
 - [moonbitlang/moonbit-docs](../repos/moonbitlang/moonbit-docs.md)
+- [mukundzha/hazzel](../repos/mukundzha/hazzel.md)
 - [nvidia/nemo-agent-toolkit](../repos/nvidia/nemo-agent-toolkit.md)
 - [prapaa-ai/agav](../repos/prapaa-ai/agav.md)
 - [prime-radiant-inc/sprout](../repos/prime-radiant-inc/sprout.md)
@@ -327,13 +327,14 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [see-sol-lab/deepseekgui](../repos/see-sol-lab/deepseekgui.md)
 - [shisa-ai/jouzu](../repos/shisa-ai/jouzu.md)
 - [staks-sor/ai-free](../repos/staks-sor/ai-free.md)
+- [standing-desks/handshake](../repos/standing-desks/handshake.md)
 - [tals/corgi](../repos/tals/corgi.md)
 - [tejas-soni/omnipilot](../repos/tejas-soni/omnipilot.md)
 - [tontinton/maki](../repos/tontinton/maki.md)
 - [wuke123222/omnicode-agent](../repos/wuke123222/omnicode-agent.md)
 - [xerv-org/swades-agent](../repos/xerv-org/swades-agent.md)
 
-## stale (258)
+## stale (261)
 
 - [agentsmesh/agentsmesh](../repos/agentsmesh/agentsmesh.md) [coverage: partial]
 - [agnusdei1207/opencode-orchestrator](../repos/agnusdei1207/opencode-orchestrator.md) [coverage: partial]
@@ -461,3 +462,4 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [deepagent-ltd/deepagent-code](../repos/deepagent-ltd/deepagent-code.md) [coverage: partial]
 - [devdanzin/fusil](../repos/devdanzin/fusil.md) [coverage: partial]
 - [dicklesworthstone/coding_agent_account_manager](../repos/dicklesworthstone/coding_agent_account_manager.md) [coverage: partial]
+- [dicklesworthstone/coding_agent_session_search](../repos/dicklesworthstone/coding_agent_session_search.md) [coverage: partial]

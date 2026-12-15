@@ -1,9 +1,9 @@
 # kirill-markin/repo-to-text
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: none recorded
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 9a397eb6ee6d @ 4b12a9b7f413642a
+Latest snapshot: commit 6878ba77408d @ 134326eac2b2077f
 
 ## Summary (orientation draft, not independently verified)
 

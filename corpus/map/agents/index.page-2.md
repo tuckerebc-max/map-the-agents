@@ -52,6 +52,7 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [golutra/golutra](../repos/golutra/golutra.md) -- status=distilled, freshness=stale
 - [google-deepmind/code_contests](../repos/google-deepmind/code_contests.md) -- status=distilled, freshness=current
 - [google-gemini/gemini-cli](../repos/google-gemini/gemini-cli.md) -- status=distilled, freshness=stale
+- [google-research/harness2](../repos/google-research/harness2.md) -- status=discovered, freshness=pending
 - [google/ax](../repos/google/ax.md) -- status=discovered, freshness=pending
 - [googlecloudplatform/race-condition](../repos/googlecloudplatform/race-condition.md) -- status=distilled, freshness=stale
 - [googlecloudplatform/workflows-samples](../repos/googlecloudplatform/workflows-samples.md) -- status=distilled, freshness=current
@@ -72,6 +73,7 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [haervwe/open-webui-tools](../repos/haervwe/open-webui-tools.md) -- status=distilled, freshness=stale
 - [haleclipse/codex-jetbrains](../repos/haleclipse/codex-jetbrains.md) -- status=distilled, freshness=stale
 - [halfwhey/claudraband](../repos/halfwhey/claudraband.md) -- status=distilled, freshness=stale
+- [halv-ai/halv](../repos/halv-ai/halv.md) -- status=discovered, freshness=pending
 - [hams-ollo/project-s.o.c.r.a.t.e.s.](../repos/hams-ollo/project-s.o.c.r.a.t.e.s..md) -- status=blocked, freshness=refresh-failed
 - [hanshuaikang/nezha](../repos/hanshuaikang/nezha.md) -- status=distilled, freshness=stale
 - [haochenglu/contextvc](../repos/haochenglu/contextvc.md) -- status=distilled, freshness=current
@@ -177,9 +179,9 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [kilo-org/kilocode](../repos/kilo-org/kilocode.md) -- status=distilled, freshness=stale
 - [kimi-k2-7/kimi-k2.7](../repos/kimi-k2-7/kimi-k2.7.md) -- status=distilled, freshness=current
 - [kingbootoshi/rgr](../repos/kingbootoshi/rgr.md) -- status=distilled, freshness=current
-- [kirill-markin/repo-to-text](../repos/kirill-markin/repo-to-text.md) -- status=distilled, freshness=current
-- [kirodotdev/kiro](../repos/kirodotdev/kiro.md) -- status=distilled, freshness=current
-- [klaatai/klaatcode](../repos/klaatai/klaatcode.md) -- status=distilled, freshness=current
+- [kirill-markin/repo-to-text](../repos/kirill-markin/repo-to-text.md) -- status=distilled, freshness=stale
+- [kirodotdev/kiro](../repos/kirodotdev/kiro.md) -- status=distilled, freshness=stale
+- [klaatai/klaatcode](../repos/klaatai/klaatcode.md) -- status=distilled, freshness=stale
 - [kleneway/next-ai-starter](../repos/kleneway/next-ai-starter.md) -- status=distilled, freshness=current
 - [kodu-ai/claude-coder](../repos/kodu-ai/claude-coder.md) -- status=distilled, freshness=current
 - [kommander/oc-plugin-vault-tec](../repos/kommander/oc-plugin-vault-tec.md) -- status=distilled, freshness=current
@@ -306,6 +308,7 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [morganlinton/albatross](../repos/morganlinton/albatross.md) -- status=distilled, freshness=current
 - [mufeedvh/code2prompt](../repos/mufeedvh/code2prompt.md) -- status=distilled, freshness=current
 - [muhammadnasif/llm-research-backend-django](../repos/muhammadnasif/llm-research-backend-django.md) -- status=distilled, freshness=current
+- [mukundzha/hazzel](../repos/mukundzha/hazzel.md) -- status=discovered, freshness=pending
 - [mulkymalikuldhrs/opencode-android](../repos/mulkymalikuldhrs/opencode-android.md) -- status=distilled, freshness=current
 - [multiplayer-app/multiplayer](../repos/multiplayer-app/multiplayer.md) -- status=distilled, freshness=current
 - [mutyai/mutyai](../repos/mutyai/mutyai.md) -- status=blocked, freshness=refresh-failed
@@ -349,6 +352,3 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [oi-overide/oi](../repos/oi-overide/oi.md) -- status=distilled, freshness=current
 - [oinone/oinone-pamirs](../repos/oinone/oinone-pamirs.md) -- status=distilled, freshness=current
 - [olasunkanmi-se/codebuddy](../repos/olasunkanmi-se/codebuddy.md) -- status=distilled, freshness=current
-- [oldjs/web-code-agent](../repos/oldjs/web-code-agent.md) -- status=distilled, freshness=current
-- [oleksandrchekhovskyi/hax](../repos/oleksandrchekhovskyi/hax.md) -- status=distilled, freshness=current
-- [omarabid/cli-llm-coding](../repos/omarabid/cli-llm-coding.md) -- status=distilled, freshness=current

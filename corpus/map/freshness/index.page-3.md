@@ -2,7 +2,6 @@
 
 Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 
-- [dicklesworthstone/coding_agent_session_search](../repos/dicklesworthstone/coding_agent_session_search.md) [coverage: partial]
 - [dicklesworthstone/frankenterm](../repos/dicklesworthstone/frankenterm.md) [coverage: partial]
 - [dicklesworthstone/ntm](../repos/dicklesworthstone/ntm.md) [coverage: partial]
 - [dimitrigeelen/agentic-engineering-framework](../repos/dimitrigeelen/agentic-engineering-framework.md) [coverage: partial]
@@ -134,6 +133,9 @@ Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 - [kenn-io/kata](../repos/kenn-io/kata.md) [coverage: partial]
 - [khanzzirfan/testai-agent](../repos/khanzzirfan/testai-agent.md) [coverage: partial]
 - [kilo-org/kilocode](../repos/kilo-org/kilocode.md) [coverage: partial]
+- [kirill-markin/repo-to-text](../repos/kirill-markin/repo-to-text.md) [coverage: complete]
+- [kirodotdev/kiro](../repos/kirodotdev/kiro.md) [coverage: complete]
+- [klaatai/klaatcode](../repos/klaatai/klaatcode.md) [coverage: partial]
 
 ## refresh-failed (76)
 

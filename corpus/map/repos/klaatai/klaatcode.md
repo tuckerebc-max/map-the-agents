@@ -1,9 +1,9 @@
 # klaatai/klaatcode
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: agent
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 062c4ac89a5a @ ff92e7ef075c9d71
+Latest snapshot: commit b988be7cf6ff @ cabec489e872db4f
 
 ## Summary (orientation draft, not independently verified)
 

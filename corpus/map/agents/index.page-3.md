@@ -2,6 +2,9 @@
 
 Page 3 of 4. [First page](index.md) | [Previous](index.page-2.md) | [Next](index.page-4.md)
 
+- [oldjs/web-code-agent](../repos/oldjs/web-code-agent.md) -- status=distilled, freshness=current
+- [oleksandrchekhovskyi/hax](../repos/oleksandrchekhovskyi/hax.md) -- status=distilled, freshness=current
+- [omarabid/cli-llm-coding](../repos/omarabid/cli-llm-coding.md) -- status=distilled, freshness=current
 - [omnara-ai/omnara](../repos/omnara-ai/omnara.md) -- status=distilled, freshness=current
 - [omnigent-ai/omnigent](../repos/omnigent-ai/omnigent.md) -- status=distilled, freshness=current
 - [ondateta/teta](../repos/ondateta/teta.md) -- status=distilled, freshness=current
@@ -196,6 +199,7 @@ Page 3 of 4. [First page](index.md) | [Previous](index.page-2.md) | [Next](index
 - [stagewise-io/stagewise](../repos/stagewise-io/stagewise.md) -- status=distilled, freshness=current
 - [staks-sor/ai-free](../repos/staks-sor/ai-free.md) -- status=discovered, freshness=pending
 - [standardagents/dmux](../repos/standardagents/dmux.md) -- status=distilled, freshness=current
+- [standing-desks/handshake](../repos/standing-desks/handshake.md) -- status=discovered, freshness=pending
 - [startuphakk/openmonoagent.ai](../repos/startuphakk/openmonoagent.ai.md) -- status=distilled, freshness=current
 - [steamship-core/python-client](../repos/steamship-core/python-client.md) -- status=distilled, freshness=current
 - [stepfenshawn/kota](../repos/stepfenshawn/kota.md) -- status=distilled, freshness=current
@@ -348,7 +352,3 @@ Page 3 of 4. [First page](index.md) | [Previous](index.page-2.md) | [Next](index
 - [xcodinglab/xcoding](../repos/xcodinglab/xcoding.md) -- status=distilled, freshness=current
 - [xeol-io/bumpgen](../repos/xeol-io/bumpgen.md) -- status=distilled, freshness=current
 - [xerv-org/swades-agent](../repos/xerv-org/swades-agent.md) -- status=discovered, freshness=pending
-- [xiaomimimo/mimo-code](../repos/xiaomimimo/mimo-code.md) -- status=distilled, freshness=current
-- [xichan96/dinotty](../repos/xichan96/dinotty.md) -- status=distilled, freshness=current
-- [xingyaoww/code-act](../repos/xingyaoww/code-act.md) -- status=distilled, freshness=current
-- [xmudeeplit/legalgraphrag](../repos/xmudeeplit/legalgraphrag.md) -- status=distilled, freshness=current

@@ -1,9 +1,9 @@
 # kirodotdev/kiro
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: agent
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit bfe7ff30d9b2 @ 0f0f944d18d31554
+Latest snapshot: commit efac9e3a1e15 @ bcab8c5f0c7e5205
 
 ## Summary (orientation draft, not independently verified)
 

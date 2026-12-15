@@ -325,12 +325,12 @@ Page 2 of 5. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [Grinta (`grinta`)](grinta-8df5e1ab5d.md) -- published+backing+pages
 - [Grok Build (`grok-build`)](grok-build-145a4e5cb6.md) -- published+backing+pages
 - [Grok Build (xAI) (`grok-build-xai`)](grok-build-xai-f8b0d2e3af.md) -- backing+pages
-- [Grok CLI (`grok-cli`)](grok-cli-91890f641d.md) -- published+backing
-- [Grok Studio (`grok-studio`)](grok-studio-d3dcd09d16.md) -- backing-only
-- [Groq (`groq`)](groq-0b79cf2de0.md) -- backing-only
-- [Groq Code CLI (`groq-code-cli`)](groq-code-cli-c769723b54.md) -- published+backing
-- [groundhog (`groundhog`)](groundhog-3b6435145e.md) -- backing-only
-- [guidance-for-multi-agent-orchestration-on-aws (`guidance-for-multi-agent-orchestration-on-aws`)](guidance-for-multi-agent-orchestration-on-aws-43411dd9ec.md) -- backing-only
-- [Guidewire AI Agent (`guidewire-ai-agent`)](guidewire-ai-agent-ae95f318d0.md) -- published+backing
-- [gwq (`gwq`)](gwq-28b19240f9.md) -- backing-only
-- [h5i (`h5i`)](h5i-6d993d4705.md) -- backing-only
+- [Grok CLI (`grok-cli`)](grok-cli-91890f641d.md) -- published+backing+pages
+- [Grok Studio (`grok-studio`)](grok-studio-d3dcd09d16.md) -- backing+pages
+- [Groq (`groq`)](groq-0b79cf2de0.md) -- backing+pages
+- [Groq Code CLI (`groq-code-cli`)](groq-code-cli-c769723b54.md) -- published+backing+pages
+- [groundhog (`groundhog`)](groundhog-3b6435145e.md) -- backing+pages
+- [guidance-for-multi-agent-orchestration-on-aws (`guidance-for-multi-agent-orchestration-on-aws`)](guidance-for-multi-agent-orchestration-on-aws-43411dd9ec.md) -- backing+pages
+- [Guidewire AI Agent (`guidewire-ai-agent`)](guidewire-ai-agent-ae95f318d0.md) -- published+backing+pages
+- [gwq (`gwq`)](gwq-28b19240f9.md) -- backing+pages
+- [h5i (`h5i`)](h5i-6d993d4705.md) -- backing+pages
