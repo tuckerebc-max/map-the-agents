@@ -1,9 +1,9 @@
 # kuafuai/devopsgpt
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: agent
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 614a565f9caf @ 249091d59aab098a
+Latest snapshot: commit 91ca559e1310 @ 1fb3d9e0065ff23c
 
 ## Summary (orientation draft, not independently verified)
 

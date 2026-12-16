@@ -18,31 +18,31 @@ Page 3 of 5. [First page](index.md) | [Previous](index.page-2.md) | [Next](index
 - [HASS-AI-Orchestrator (`hass-ai-orchestrator`)](hass-ai-orchestrator-52afdfa78e.md) -- backing+pages
 - [hax (`hax`)](hax-e6ffaf87ee.md) -- published+backing+pages
 - [Hazzel (`hazzel`)](hazzel-f22b68f547.md) -- published+pages
-- [hcf (`hcf`)](hcf-08d914300f.md) -- backing-only
-- [hcom (`hcom`)](hcom-7e11a79610.md) -- published+backing
-- [HCS (Hashgraph Consensus Service) (`hcs-hashgraph-consensus-service`)](hcs-hashgraph-consensus-service-5c49f37849.md) -- backing-only
-- [helixent (`helixent`)](helixent-cbd02b8e8b.md) -- published+backing
-- [herdr (`herdr`)](herdr-78193ef266.md) -- published+backing
-- [herdrm (`herdrm`)](herdrm-767da0e0d5.md) -- published+backing
-- [herm (`herm`)](herm-26bbd553cc.md) -- published+backing
-- [Hermes Agent (`hermes-agent`)](hermes-agent-21e63e26ea.md) -- published-only
-- [Hex (`hex`)](hex-128df13c1e.md) -- published-only
-- [hey (`hey`)](hey-fa690b8206.md) -- backing-only
-- [Hindsight (`hindsight`)](hindsight-aa47562598.md) -- backing-only
-- [hitch (`hitch`)](hitch-82e910cddf.md) -- backing-only
-- [hive (`hive`)](hive-7640da4029.md) -- published+backing
-- [Hivelore (`hivelore`)](hivelore-5e12913afc.md) -- backing-only
-- [Hivemoot (`hivemoot`)](hivemoot-9bdccd0c20.md) -- published+backing
-- [HMRAG (`hmrag`)](hmrag-4dbc5bbc01.md) -- backing-only
-- [hof (`hof`)](hof-639097e715.md) -- backing-only
-- [HolyClaude (`holyclaude`)](holyclaude-945841ef57.md) -- backing-only
-- [honeycomb (`honeycomb`)](honeycomb-dd0cf4ed95.md) -- backing-only
-- [honeydew-ai-coding-agents-plugins (`honeydew-ai-coding-agents-plugins`)](honeydew-ai-coding-agents-plugins-46996306ad.md) -- backing-only
-- [Hoplite (`hoplite`)](hoplite-4f28d75377.md) -- published+backing
-- [Hostinger Horizons (`hostinger-horizons`)](hostinger-horizons-f0f492f222.md) -- published+backing
-- [HttpClientCodeGenerator (`httpclientcodegenerator`)](httpclientcodegenerator-702192f3e2.md) -- backing-only
-- [Huawei CodeArts (`huawei-codearts`)](huawei-codearts-6ae6838880.md) -- published+backing
-- [HUD (`hud-mode`)](hud-mode-c617c02cb3.md) -- published+backing
+- [hcf (`hcf`)](hcf-08d914300f.md) -- backing+pages
+- [hcom (`hcom`)](hcom-7e11a79610.md) -- published+backing+pages
+- [HCS (Hashgraph Consensus Service) (`hcs-hashgraph-consensus-service`)](hcs-hashgraph-consensus-service-5c49f37849.md) -- backing+pages
+- [helixent (`helixent`)](helixent-cbd02b8e8b.md) -- published+backing+pages
+- [herdr (`herdr`)](herdr-78193ef266.md) -- published+backing+pages
+- [herdrm (`herdrm`)](herdrm-767da0e0d5.md) -- published+backing+pages
+- [herm (`herm`)](herm-26bbd553cc.md) -- published+backing+pages
+- [Hermes Agent (`hermes-agent`)](hermes-agent-21e63e26ea.md) -- published+pages
+- [Hex (`hex`)](hex-128df13c1e.md) -- published+pages
+- [hey (`hey`)](hey-fa690b8206.md) -- backing+pages
+- [Hindsight (`hindsight`)](hindsight-aa47562598.md) -- backing+pages
+- [hitch (`hitch`)](hitch-82e910cddf.md) -- backing+pages
+- [hive (`hive`)](hive-7640da4029.md) -- published+backing+pages
+- [Hivelore (`hivelore`)](hivelore-5e12913afc.md) -- backing+pages
+- [Hivemoot (`hivemoot`)](hivemoot-9bdccd0c20.md) -- published+backing+pages
+- [HMRAG (`hmrag`)](hmrag-4dbc5bbc01.md) -- backing+pages
+- [hof (`hof`)](hof-639097e715.md) -- backing+pages
+- [HolyClaude (`holyclaude`)](holyclaude-945841ef57.md) -- backing+pages
+- [honeycomb (`honeycomb`)](honeycomb-dd0cf4ed95.md) -- backing+pages
+- [honeydew-ai-coding-agents-plugins (`honeydew-ai-coding-agents-plugins`)](honeydew-ai-coding-agents-plugins-46996306ad.md) -- backing+pages
+- [Hoplite (`hoplite`)](hoplite-4f28d75377.md) -- published+backing+pages
+- [Hostinger Horizons (`hostinger-horizons`)](hostinger-horizons-f0f492f222.md) -- published+backing+pages
+- [HttpClientCodeGenerator (`httpclientcodegenerator`)](httpclientcodegenerator-702192f3e2.md) -- backing+pages
+- [Huawei CodeArts (`huawei-codearts`)](huawei-codearts-6ae6838880.md) -- published+backing+pages
+- [HUD (`hud-mode`)](hud-mode-c617c02cb3.md) -- published+backing+pages
 - [HuiCai AI (`huicai-ai`)](huicai-ai-e240395c3a.md) -- published+backing
 - [humanlayer (`humanlayer`)](humanlayer-da58e43b1b.md) -- published+backing
 - [HuoHuaAI (`huohuaai`)](huohuaai-0f812d2deb.md) -- published+backing

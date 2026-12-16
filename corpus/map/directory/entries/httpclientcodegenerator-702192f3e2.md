@@ -2,7 +2,7 @@
 
 [Back to directory index](../index.md)
 
-Directory membership: backing-only.
+Directory membership: backing+pages.
 
 - Category: other
 - Provider/maker: Jalalx
@@ -22,6 +22,8 @@ Repository map entry: [jalalx/httpclientcodegenerator](../../repos/jalalx/httpcl
 
 ## Description
 
-(backing feed `description`, not a verified repo-code finding)
-HttpClientCodeGenerator is a C# Roslyn source generator that removes hand-written HttpClient plumbing from service clients. Developers declare partial classes with attributed methods such as \[HttpGet(
-Sources: [backing feed @ 59c63290fc63](https://github.com/prime-radiant-inc/alltheagents.org/blob/59c63290fc6391f18c769634a4982f7f5e63fe99/_data/agents.json)
+Highlight (site page `what_makes_it_special`): Uses Roslyn source generators to produce HttpClient code on the fly at compile time without writing files to disk. No runtime dependency on third-party libraries. Supports flexible HttpClient injection via fields, properties, or resolver methods. NOTE: This is a .NET code generator, NOT an AI coding agent harness.
+
+(captured site page body (agents/httpclientcodegenerator.md), not a verified repo-code finding)
+HttpClientCodeGenerator is a C# Roslyn source generator that removes hand-written HttpClient plumbing from service clients. Developers declare partial classes with attributed methods such as \[HttpGet("todos/{id}")\], and the generator emits the full implementation — URL construction, query strings, headers, serialization — at compile time in memory, leaving no generated files in the repository or any runtime dependency on external libraries. Generated code composes with IHttpClientFactory for the usual injection patterns, and the approach keeps repositories free of checked-in generated code. The project dates from the early Roslyn source-generator era, with known IDE tooling friction, and has seen no commits since late 2024.
+Sources: [backing feed @ 59c63290fc63](https://github.com/prime-radiant-inc/alltheagents.org/blob/59c63290fc6391f18c769634a4982f7f5e63fe99/_data/agents.json); [site page @ 59c63290fc63](https://github.com/prime-radiant-inc/alltheagents.org/blob/59c63290fc6391f18c769634a4982f7f5e63fe99/agents/httpclientcodegenerator.md)

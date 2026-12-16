@@ -8,7 +8,7 @@ Page 1 of 3. [First page](index.md) | [Next](index.page-2.md)
 
 Current means the dossier matches the latest locally collected snapshot. A lookup does not check upstream HEAD. Freshness does not measure evidence depth; see `coverage` for that.
 
-## current (716)
+## current (713)
 
 - [101dotxyz/gpteam](../repos/101dotxyz/gpteam.md) [coverage: complete]
 - [1jehuang/jcode](../repos/1jehuang/jcode.md) [coverage: partial]
@@ -222,10 +222,7 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [kleneway/next-ai-starter](../repos/kleneway/next-ai-starter.md) [coverage: complete]
 - [kodu-ai/claude-coder](../repos/kodu-ai/claude-coder.md) [coverage: complete]
 - [kommander/oc-plugin-vault-tec](../repos/kommander/oc-plugin-vault-tec.md) [coverage: complete]
-- [kreneskyp/ix](../repos/kreneskyp/ix.md) [coverage: partial]
 - [kristoferlund/duet-gpt](../repos/kristoferlund/duet-gpt.md) [coverage: complete]
-- [kuafuai/aipexbase](../repos/kuafuai/aipexbase.md) [coverage: partial]
-- [kuafuai/devopsgpt](../repos/kuafuai/devopsgpt.md) [coverage: partial]
 - [kuberwastaken/claurst](../repos/kuberwastaken/claurst.md) [coverage: partial]
 - [kunagent/kun](../repos/kunagent/kun.md) [coverage: partial]
 - [kunal12203/graperoot](../repos/kunal12203/graperoot.md) [coverage: partial]
@@ -437,3 +434,6 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [presstab/jrdev](../repos/presstab/jrdev.md) [coverage: partial]
 - [prime-radiant-inc/evener](../repos/prime-radiant-inc/evener.md) [coverage: partial]
 - [primeintellect-ai/prime-agent](../repos/primeintellect-ai/prime-agent.md) [coverage: complete]
+- [project-codeguard/rules](../repos/project-codeguard/rules.md) [coverage: complete]
+- [proliferate-ai/proliferate](../repos/proliferate-ai/proliferate.md) [coverage: partial]
+- [prorise-cool/claude-code-multi-agent](../repos/prorise-cool/claude-code-multi-agent.md) [coverage: complete]

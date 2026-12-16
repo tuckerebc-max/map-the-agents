@@ -300,6 +300,7 @@
 - [narenmanoharan/gpt-code-assistant](../repos/narenmanoharan/gpt-code-assistant.md)
 - [nasiko-labs/nasiko](../repos/nasiko-labs/nasiko.md)
 - [nickshengy/chamberlain_multimodal_multiagent_chatbot](../repos/nickshengy/chamberlain_multimodal_multiagent_chatbot.md)
+- [nousresearch/hermes-agent](../repos/nousresearch/hermes-agent.md)
 - [obra/coderabbit-review-helper](../repos/obra/coderabbit-review-helper.md)
 - [ocean-luna/hmrag](../repos/ocean-luna/hmrag.md)
 - [oinone/oinone-pamirs](../repos/oinone/oinone-pamirs.md)

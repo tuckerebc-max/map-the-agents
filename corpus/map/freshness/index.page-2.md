@@ -2,9 +2,6 @@
 
 Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3.md)
 
-- [project-codeguard/rules](../repos/project-codeguard/rules.md) [coverage: complete]
-- [proliferate-ai/proliferate](../repos/proliferate-ai/proliferate.md) [coverage: partial]
-- [prorise-cool/claude-code-multi-agent](../repos/prorise-cool/claude-code-multi-agent.md) [coverage: complete]
 - [proxysoul/empryo](../repos/proxysoul/empryo.md) [coverage: partial]
 - [pythagora-io/gpt-pilot](../repos/pythagora-io/gpt-pilot.md) [coverage: complete]
 - [qaml-ai/camelai](../repos/qaml-ai/camelai.md) [coverage: complete]
@@ -292,7 +289,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [zoo-code-org/zoo-code](../repos/zoo-code-org/zoo-code.md) [coverage: partial]
 - [zykjshadow/async](../repos/zykjshadow/async.md) [coverage: partial]
 
-## pending (39)
+## pending (40)
 
 - [aarondfrancis/counselors](../repos/aarondfrancis/counselors.md)
 - [aidreamy/co-sh](../repos/aidreamy/co-sh.md)
@@ -317,6 +314,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [microsoft/agensh](../repos/microsoft/agensh.md)
 - [moonbitlang/moonbit-docs](../repos/moonbitlang/moonbit-docs.md)
 - [mukundzha/hazzel](../repos/mukundzha/hazzel.md)
+- [nousresearch/hermes-agent](../repos/nousresearch/hermes-agent.md)
 - [nvidia/nemo-agent-toolkit](../repos/nvidia/nemo-agent-toolkit.md)
 - [prapaa-ai/agav](../repos/prapaa-ai/agav.md)
 - [prime-radiant-inc/sprout](../repos/prime-radiant-inc/sprout.md)
@@ -334,7 +332,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [wuke123222/omnicode-agent](../repos/wuke123222/omnicode-agent.md)
 - [xerv-org/swades-agent](../repos/xerv-org/swades-agent.md)
 
-## stale (261)
+## stale (264)
 
 - [agentsmesh/agentsmesh](../repos/agentsmesh/agentsmesh.md) [coverage: partial]
 - [agnusdei1207/opencode-orchestrator](../repos/agnusdei1207/opencode-orchestrator.md) [coverage: partial]
@@ -463,3 +461,6 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [devdanzin/fusil](../repos/devdanzin/fusil.md) [coverage: partial]
 - [dicklesworthstone/coding_agent_account_manager](../repos/dicklesworthstone/coding_agent_account_manager.md) [coverage: partial]
 - [dicklesworthstone/coding_agent_session_search](../repos/dicklesworthstone/coding_agent_session_search.md) [coverage: partial]
+- [dicklesworthstone/frankenterm](../repos/dicklesworthstone/frankenterm.md) [coverage: partial]
+- [dicklesworthstone/ntm](../repos/dicklesworthstone/ntm.md) [coverage: partial]
+- [dimitrigeelen/agentic-engineering-framework](../repos/dimitrigeelen/agentic-engineering-framework.md) [coverage: partial]

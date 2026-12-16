@@ -1,9 +1,9 @@
 # kuafuai/aipexbase
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: none recorded
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit bf523cfa479f @ ba47eda61ca376d7
+Latest snapshot: commit 690adb933e72 @ 7840978f163adc0f
 
 ## Summary (orientation draft, not independently verified)
 

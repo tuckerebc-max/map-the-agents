@@ -2,9 +2,6 @@
 
 Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 
-- [dicklesworthstone/frankenterm](../repos/dicklesworthstone/frankenterm.md) [coverage: partial]
-- [dicklesworthstone/ntm](../repos/dicklesworthstone/ntm.md) [coverage: partial]
-- [dimitrigeelen/agentic-engineering-framework](../repos/dimitrigeelen/agentic-engineering-framework.md) [coverage: partial]
 - [dinoanderson/qwen_cli_coder](../repos/dinoanderson/qwen_cli_coder.md) [coverage: partial]
 - [dmae97/omk](../repos/dmae97/omk.md) [coverage: partial]
 - [dnouri/pilish](../repos/dnouri/pilish.md) [coverage: complete]
@@ -136,6 +133,9 @@ Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 - [kirill-markin/repo-to-text](../repos/kirill-markin/repo-to-text.md) [coverage: complete]
 - [kirodotdev/kiro](../repos/kirodotdev/kiro.md) [coverage: complete]
 - [klaatai/klaatcode](../repos/klaatai/klaatcode.md) [coverage: partial]
+- [kreneskyp/ix](../repos/kreneskyp/ix.md) [coverage: partial]
+- [kuafuai/aipexbase](../repos/kuafuai/aipexbase.md) [coverage: partial]
+- [kuafuai/devopsgpt](../repos/kuafuai/devopsgpt.md) [coverage: partial]
 
 ## refresh-failed (76)
 

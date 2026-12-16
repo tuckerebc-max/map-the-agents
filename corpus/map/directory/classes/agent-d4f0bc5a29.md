@@ -263,7 +263,6 @@
 - [guidewire-ai-agent](../entries/guidewire-ai-agent-ae95f318d0.md)
 - [hax](../entries/hax-e6ffaf87ee.md)
 - [hazzel](../entries/hazzel-f22b68f547.md)
-- [hcf](../entries/hcf-08d914300f.md)
 - [helixent](../entries/helixent-cbd02b8e8b.md)
 - [herm](../entries/herm-26bbd553cc.md)
 - [hermes-agent](../entries/hermes-agent-21e63e26ea.md)

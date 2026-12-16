@@ -185,10 +185,10 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [kleneway/next-ai-starter](../repos/kleneway/next-ai-starter.md) -- status=distilled, freshness=current
 - [kodu-ai/claude-coder](../repos/kodu-ai/claude-coder.md) -- status=distilled, freshness=current
 - [kommander/oc-plugin-vault-tec](../repos/kommander/oc-plugin-vault-tec.md) -- status=distilled, freshness=current
-- [kreneskyp/ix](../repos/kreneskyp/ix.md) -- status=distilled, freshness=current
+- [kreneskyp/ix](../repos/kreneskyp/ix.md) -- status=distilled, freshness=stale
 - [kristoferlund/duet-gpt](../repos/kristoferlund/duet-gpt.md) -- status=distilled, freshness=current
-- [kuafuai/aipexbase](../repos/kuafuai/aipexbase.md) -- status=distilled, freshness=current
-- [kuafuai/devopsgpt](../repos/kuafuai/devopsgpt.md) -- status=distilled, freshness=current
+- [kuafuai/aipexbase](../repos/kuafuai/aipexbase.md) -- status=distilled, freshness=stale
+- [kuafuai/devopsgpt](../repos/kuafuai/devopsgpt.md) -- status=distilled, freshness=stale
 - [kuberwastaken/claurst](../repos/kuberwastaken/claurst.md) -- status=distilled, freshness=current
 - [kunagent/kun](../repos/kunagent/kun.md) -- status=distilled, freshness=current
 - [kunal12203/graperoot](../repos/kunal12203/graperoot.md) -- status=distilled, freshness=current
@@ -337,6 +337,7 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [no1msd/seance](../repos/no1msd/seance.md) -- status=distilled, freshness=current
 - [norvialabs/forge](../repos/norvialabs/forge.md) -- status=distilled, freshness=current
 - [notasithlord/peerd](../repos/notasithlord/peerd.md) -- status=distilled, freshness=current
+- [nousresearch/hermes-agent](../repos/nousresearch/hermes-agent.md) -- status=discovered, freshness=pending
 - [ntegrals/10x](../repos/ntegrals/10x.md) -- status=distilled, freshness=current
 - [nvidia-nemo/speech](../repos/nvidia-nemo/speech.md) -- status=distilled, freshness=current
 - [nvidia/nemo](../repos/nvidia/nemo.md) -- status=blocked, freshness=refresh-failed
@@ -351,4 +352,3 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [ohad6k/viberaven](../repos/ohad6k/viberaven.md) -- status=distilled, freshness=current
 - [oi-overide/oi](../repos/oi-overide/oi.md) -- status=distilled, freshness=current
 - [oinone/oinone-pamirs](../repos/oinone/oinone-pamirs.md) -- status=distilled, freshness=current
-- [olasunkanmi-se/codebuddy](../repos/olasunkanmi-se/codebuddy.md) -- status=distilled, freshness=current

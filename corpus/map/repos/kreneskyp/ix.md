@@ -1,9 +1,9 @@
 # kreneskyp/ix
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: none recorded
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit d5868fc1d56d @ c9dbd6f0b700a064
+Latest snapshot: commit d5868fc1d56d @ 482371ab313e6aa3
 
 ## Summary (orientation draft, not independently verified)
 

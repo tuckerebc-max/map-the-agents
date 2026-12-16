@@ -2,6 +2,7 @@
 
 Page 3 of 4. [First page](index.md) | [Previous](index.page-2.md) | [Next](index.page-4.md)
 
+- [olasunkanmi-se/codebuddy](../repos/olasunkanmi-se/codebuddy.md) -- status=distilled, freshness=current
 - [oldjs/web-code-agent](../repos/oldjs/web-code-agent.md) -- status=distilled, freshness=current
 - [oleksandrchekhovskyi/hax](../repos/oleksandrchekhovskyi/hax.md) -- status=distilled, freshness=current
 - [omarabid/cli-llm-coding](../repos/omarabid/cli-llm-coding.md) -- status=distilled, freshness=current
@@ -351,4 +352,3 @@ Page 3 of 4. [First page](index.md) | [Previous](index.page-2.md) | [Next](index
 - [xai-org/grok-build](../repos/xai-org/grok-build.md) -- status=distilled, freshness=current
 - [xcodinglab/xcoding](../repos/xcodinglab/xcoding.md) -- status=distilled, freshness=current
 - [xeol-io/bumpgen](../repos/xeol-io/bumpgen.md) -- status=distilled, freshness=current
-- [xerv-org/swades-agent](../repos/xerv-org/swades-agent.md) -- status=discovered, freshness=pending
