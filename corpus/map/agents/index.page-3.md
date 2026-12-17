@@ -2,6 +2,7 @@
 
 Page 3 of 4. [First page](index.md) | [Previous](index.page-2.md) | [Next](index.page-4.md)
 
+- [oinone/oinone-pamirs](../repos/oinone/oinone-pamirs.md) -- status=distilled, freshness=current
 - [olasunkanmi-se/codebuddy](../repos/olasunkanmi-se/codebuddy.md) -- status=distilled, freshness=current
 - [oldjs/web-code-agent](../repos/oldjs/web-code-agent.md) -- status=distilled, freshness=current
 - [oleksandrchekhovskyi/hax](../repos/oleksandrchekhovskyi/hax.md) -- status=distilled, freshness=current
@@ -351,4 +352,3 @@ Page 3 of 4. [First page](index.md) | [Previous](index.page-2.md) | [Next](index
 - [wuke123222/omnicode-agent](../repos/wuke123222/omnicode-agent.md) -- status=discovered, freshness=pending
 - [xai-org/grok-build](../repos/xai-org/grok-build.md) -- status=distilled, freshness=current
 - [xcodinglab/xcoding](../repos/xcodinglab/xcoding.md) -- status=distilled, freshness=current
-- [xeol-io/bumpgen](../repos/xeol-io/bumpgen.md) -- status=distilled, freshness=current

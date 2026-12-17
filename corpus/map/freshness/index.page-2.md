@@ -2,9 +2,6 @@
 
 Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3.md)
 
-- [proxysoul/empryo](../repos/proxysoul/empryo.md) [coverage: partial]
-- [pythagora-io/gpt-pilot](../repos/pythagora-io/gpt-pilot.md) [coverage: complete]
-- [qaml-ai/camelai](../repos/qaml-ai/camelai.md) [coverage: complete]
 - [qcri/codebadger](../repos/qcri/codebadger.md) [coverage: partial]
 - [qodo-ai/open-aware](../repos/qodo-ai/open-aware.md) [coverage: complete]
 - [quack-ai/companion](../repos/quack-ai/companion.md) [coverage: partial]
@@ -289,7 +286,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [zoo-code-org/zoo-code](../repos/zoo-code-org/zoo-code.md) [coverage: partial]
 - [zykjshadow/async](../repos/zykjshadow/async.md) [coverage: partial]
 
-## pending (40)
+## pending (41)
 
 - [aarondfrancis/counselors](../repos/aarondfrancis/counselors.md)
 - [aidreamy/co-sh](../repos/aidreamy/co-sh.md)
@@ -314,6 +311,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [microsoft/agensh](../repos/microsoft/agensh.md)
 - [moonbitlang/moonbit-docs](../repos/moonbitlang/moonbit-docs.md)
 - [mukundzha/hazzel](../repos/mukundzha/hazzel.md)
+- [nagisanzenin/init-agent](../repos/nagisanzenin/init-agent.md)
 - [nousresearch/hermes-agent](../repos/nousresearch/hermes-agent.md)
 - [nvidia/nemo-agent-toolkit](../repos/nvidia/nemo-agent-toolkit.md)
 - [prapaa-ai/agav](../repos/prapaa-ai/agav.md)
@@ -332,7 +330,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [wuke123222/omnicode-agent](../repos/wuke123222/omnicode-agent.md)
 - [xerv-org/swades-agent](../repos/xerv-org/swades-agent.md)
 
-## stale (264)
+## stale (267)
 
 - [agentsmesh/agentsmesh](../repos/agentsmesh/agentsmesh.md) [coverage: partial]
 - [agnusdei1207/opencode-orchestrator](../repos/agnusdei1207/opencode-orchestrator.md) [coverage: partial]
@@ -464,3 +462,5 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [dicklesworthstone/frankenterm](../repos/dicklesworthstone/frankenterm.md) [coverage: partial]
 - [dicklesworthstone/ntm](../repos/dicklesworthstone/ntm.md) [coverage: partial]
 - [dimitrigeelen/agentic-engineering-framework](../repos/dimitrigeelen/agentic-engineering-framework.md) [coverage: partial]
+- [dinoanderson/qwen_cli_coder](../repos/dinoanderson/qwen_cli_coder.md) [coverage: partial]
+- [dmae97/omk](../repos/dmae97/omk.md) [coverage: partial]

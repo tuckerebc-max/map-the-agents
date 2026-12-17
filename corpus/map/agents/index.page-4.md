@@ -2,6 +2,7 @@
 
 Page 4 of 4. [First page](index.md) | [Previous](index.page-3.md)
 
+- [xeol-io/bumpgen](../repos/xeol-io/bumpgen.md) -- status=distilled, freshness=current
 - [xerv-org/swades-agent](../repos/xerv-org/swades-agent.md) -- status=discovered, freshness=pending
 - [xiaomimimo/mimo-code](../repos/xiaomimimo/mimo-code.md) -- status=distilled, freshness=current
 - [xichan96/dinotty](../repos/xichan96/dinotty.md) -- status=distilled, freshness=current

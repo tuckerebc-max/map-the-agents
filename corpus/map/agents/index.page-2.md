@@ -189,9 +189,9 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [kristoferlund/duet-gpt](../repos/kristoferlund/duet-gpt.md) -- status=distilled, freshness=current
 - [kuafuai/aipexbase](../repos/kuafuai/aipexbase.md) -- status=distilled, freshness=stale
 - [kuafuai/devopsgpt](../repos/kuafuai/devopsgpt.md) -- status=distilled, freshness=stale
-- [kuberwastaken/claurst](../repos/kuberwastaken/claurst.md) -- status=distilled, freshness=current
-- [kunagent/kun](../repos/kunagent/kun.md) -- status=distilled, freshness=current
-- [kunal12203/graperoot](../repos/kunal12203/graperoot.md) -- status=distilled, freshness=current
+- [kuberwastaken/claurst](../repos/kuberwastaken/claurst.md) -- status=distilled, freshness=stale
+- [kunagent/kun](../repos/kunagent/kun.md) -- status=distilled, freshness=stale
+- [kunal12203/graperoot](../repos/kunal12203/graperoot.md) -- status=distilled, freshness=stale
 - [kusionstack/konfig](../repos/kusionstack/konfig.md) -- status=distilled, freshness=current
 - [kyaukyuai/gpt-all-star](../repos/kyaukyuai/gpt-all-star.md) -- status=distilled, freshness=current
 - [kyegomez/swarms](../repos/kyegomez/swarms.md) -- status=distilled, freshness=current
@@ -315,6 +315,7 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [mvanhorn/agentcookie](../repos/mvanhorn/agentcookie.md) -- status=distilled, freshness=current
 - [mybono/ai-orchestrator](../repos/mybono/ai-orchestrator.md) -- status=distilled, freshness=current
 - [nadinelipeiyu-jpg/ai-vibe-coding-notes-form-threads](../repos/nadinelipeiyu-jpg/ai-vibe-coding-notes-form-threads.md) -- status=distilled, freshness=current
+- [nagisanzenin/init-agent](../repos/nagisanzenin/init-agent.md) -- status=discovered, freshness=pending
 - [nahimnasser/pu](../repos/nahimnasser/pu.md) -- status=distilled, freshness=current
 - [nam271212/strategic-advisor-orchestrator](../repos/nam271212/strategic-advisor-orchestrator.md) -- status=distilled, freshness=current
 - [nano-collective/nanocoder](../repos/nano-collective/nanocoder.md) -- status=distilled, freshness=current
@@ -351,4 +352,3 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [ogulcancelik/pi-extensions](../repos/ogulcancelik/pi-extensions.md) -- status=distilled, freshness=current
 - [ohad6k/viberaven](../repos/ohad6k/viberaven.md) -- status=distilled, freshness=current
 - [oi-overide/oi](../repos/oi-overide/oi.md) -- status=distilled, freshness=current
-- [oinone/oinone-pamirs](../repos/oinone/oinone-pamirs.md) -- status=distilled, freshness=current

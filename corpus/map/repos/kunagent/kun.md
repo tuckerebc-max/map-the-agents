@@ -1,9 +1,9 @@
 # kunagent/kun
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: agent
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit e67f656bca57 @ 2169da6efe174106
+Latest snapshot: commit 21c128d30e14 @ b384b7b1b98cfc50
 
 ## Summary (orientation draft, not independently verified)
 

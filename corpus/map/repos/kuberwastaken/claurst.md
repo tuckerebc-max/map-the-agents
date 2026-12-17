@@ -1,9 +1,9 @@
 # kuberwastaken/claurst
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: agent
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit b0637c97ec34 @ c2842a05b173155c
+Latest snapshot: commit 79ab519c0835 @ efc59410e0f8e4ba
 
 ## Summary (orientation draft, not independently verified)
 

@@ -1,9 +1,9 @@
 # kunal12203/graperoot
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: none recorded
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit e21c5b9cd3e3 @ 657d207f0df5b456
+Latest snapshot: commit e21c5b9cd3e3 @ 135db177c9c8182e
 
 ## Summary (orientation draft, not independently verified)
 

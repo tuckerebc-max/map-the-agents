@@ -8,7 +8,7 @@ Page 1 of 3. [First page](index.md) | [Next](index.page-2.md)
 
 Current means the dossier matches the latest locally collected snapshot. A lookup does not check upstream HEAD. Freshness does not measure evidence depth; see `coverage` for that.
 
-## current (713)
+## current (710)
 
 - [101dotxyz/gpteam](../repos/101dotxyz/gpteam.md) [coverage: complete]
 - [1jehuang/jcode](../repos/1jehuang/jcode.md) [coverage: partial]
@@ -223,9 +223,6 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [kodu-ai/claude-coder](../repos/kodu-ai/claude-coder.md) [coverage: complete]
 - [kommander/oc-plugin-vault-tec](../repos/kommander/oc-plugin-vault-tec.md) [coverage: complete]
 - [kristoferlund/duet-gpt](../repos/kristoferlund/duet-gpt.md) [coverage: complete]
-- [kuberwastaken/claurst](../repos/kuberwastaken/claurst.md) [coverage: partial]
-- [kunagent/kun](../repos/kunagent/kun.md) [coverage: partial]
-- [kunal12203/graperoot](../repos/kunal12203/graperoot.md) [coverage: partial]
 - [kusionstack/konfig](../repos/kusionstack/konfig.md) [coverage: complete]
 - [kyaukyuai/gpt-all-star](../repos/kyaukyuai/gpt-all-star.md) [coverage: complete]
 - [kyegomez/swarms](../repos/kyegomez/swarms.md) [coverage: partial]
@@ -437,3 +434,6 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [project-codeguard/rules](../repos/project-codeguard/rules.md) [coverage: complete]
 - [proliferate-ai/proliferate](../repos/proliferate-ai/proliferate.md) [coverage: partial]
 - [prorise-cool/claude-code-multi-agent](../repos/prorise-cool/claude-code-multi-agent.md) [coverage: complete]
+- [proxysoul/empryo](../repos/proxysoul/empryo.md) [coverage: partial]
+- [pythagora-io/gpt-pilot](../repos/pythagora-io/gpt-pilot.md) [coverage: complete]
+- [qaml-ai/camelai](../repos/qaml-ai/camelai.md) [coverage: complete]

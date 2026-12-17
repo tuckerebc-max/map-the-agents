@@ -2,8 +2,6 @@
 
 Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 
-- [dinoanderson/qwen_cli_coder](../repos/dinoanderson/qwen_cli_coder.md) [coverage: partial]
-- [dmae97/omk](../repos/dmae97/omk.md) [coverage: partial]
 - [dnouri/pilish](../repos/dnouri/pilish.md) [coverage: complete]
 - [doable-me/doable](../repos/doable-me/doable.md) [coverage: partial]
 - [doucs91/hivelore](../repos/doucs91/hivelore.md) [coverage: partial]
@@ -136,6 +134,9 @@ Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 - [kreneskyp/ix](../repos/kreneskyp/ix.md) [coverage: partial]
 - [kuafuai/aipexbase](../repos/kuafuai/aipexbase.md) [coverage: partial]
 - [kuafuai/devopsgpt](../repos/kuafuai/devopsgpt.md) [coverage: partial]
+- [kuberwastaken/claurst](../repos/kuberwastaken/claurst.md) [coverage: partial]
+- [kunagent/kun](../repos/kunagent/kun.md) [coverage: partial]
+- [kunal12203/graperoot](../repos/kunal12203/graperoot.md) [coverage: partial]
 
 ## refresh-failed (76)
 

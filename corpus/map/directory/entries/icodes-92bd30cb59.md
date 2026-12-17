@@ -2,7 +2,7 @@
 
 [Back to directory index](../index.md)
 
-Directory membership: backing-only.
+Directory membership: backing+pages.
 
 - Category: other
 - Provider/maker: a115
@@ -22,6 +22,8 @@ Repository map entry: [a115/icodes](../../repos/a115/icodes.md) (source: backing
 
 ## Description
 
-(backing feed `description`, not a verified repo-code finding)
-iCODES addresses a narrow problem: Git histories record what changed but rarely why. The tool walks a repository's commit history, sends each commit to an LLM for intent summarization, and stores the
-Sources: [backing feed @ 59c63290fc63](https://github.com/prime-radiant-inc/alltheagents.org/blob/59c63290fc6391f18c769634a4982f7f5e63fe99/_data/agents.json)
+Highlight (site page `what_makes_it_special`): LLM-powered Git archeology tool (Intelligent Commit Ontology Distiller and Enhanced Search) that analyzes and indexes Git commit histories in context, summarizing commit intents and enabling semantic search. Suggests commit messages from staged changes and extracts insights/trends from code evolution history.
+
+(captured site page body (agents/icodes.md), not a verified repo-code finding)
+iCODES addresses a narrow problem: Git histories record what changed but rarely why. The tool walks a repository's commit history, sends each commit to an LLM for intent summarization, and stores the results in an index that supports filtered and semantic search over authors, paths, dates, and meanings. Secondary commands suggest commit messages from staged changes and surface trends across code evolution. There is no agentic loop — the LLM performs one-shot analysis per commit — and the project is single-maintainer hobby code on OpenAI's API, last touched in May 2024.
+Sources: [backing feed @ 59c63290fc63](https://github.com/prime-radiant-inc/alltheagents.org/blob/59c63290fc6391f18c769634a4982f7f5e63fe99/_data/agents.json); [site page @ 59c63290fc63](https://github.com/prime-radiant-inc/alltheagents.org/blob/59c63290fc6391f18c769634a4982f7f5e63fe99/agents/icodes.md)
