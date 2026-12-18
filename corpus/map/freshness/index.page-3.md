@@ -2,9 +2,6 @@
 
 Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 
-- [dnouri/pilish](../repos/dnouri/pilish.md) [coverage: complete]
-- [doable-me/doable](../repos/doable-me/doable.md) [coverage: partial]
-- [doucs91/hivelore](../repos/doucs91/hivelore.md) [coverage: partial]
 - [dreamide/dream](../repos/dreamide/dream.md) [coverage: complete]
 - [duckdb/extension-ci-tools](../repos/duckdb/extension-ci-tools.md) [coverage: complete]
 - [ducksss/codex-profiles](../repos/ducksss/codex-profiles.md) [coverage: partial]
@@ -137,6 +134,9 @@ Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 - [kuberwastaken/claurst](../repos/kuberwastaken/claurst.md) [coverage: partial]
 - [kunagent/kun](../repos/kunagent/kun.md) [coverage: partial]
 - [kunal12203/graperoot](../repos/kunal12203/graperoot.md) [coverage: partial]
+- [kyegomez/swarms](../repos/kyegomez/swarms.md) [coverage: partial]
+- [labring/sealos](../repos/labring/sealos.md) [coverage: partial]
+- [lajosdeme/mole](../repos/lajosdeme/mole.md) [coverage: complete]
 
 ## refresh-failed (76)
 

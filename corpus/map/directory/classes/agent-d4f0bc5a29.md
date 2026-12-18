@@ -283,7 +283,6 @@
 - [init](../entries/init-bb54068aea.md)
 - [instantrun](../entries/instantrun-4dede4bad3.md)
 - [intent](../entries/intent-282bcbc3f0.md)
-- [intentlang](../entries/intentlang-a4e5bf1002.md)
 - [invincat](../entries/invincat-0bfe4b498a.md)
 - [iosm-cli](../entries/iosm-cli-a4086c0802.md)
 - [jacob](../entries/jacob-c35d6aaf3b.md)

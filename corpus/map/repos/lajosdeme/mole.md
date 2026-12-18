@@ -1,9 +1,9 @@
 # lajosdeme/mole
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: none recorded
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit fcb92379120d @ 955c751591a38231
+Latest snapshot: commit 375581a1733e @ 92a798095f60a570
 
 ## Summary (orientation draft, not independently verified)
 

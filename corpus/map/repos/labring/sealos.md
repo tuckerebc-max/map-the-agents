@@ -1,9 +1,9 @@
 # labring/sealos
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: none recorded
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 1e97ffc47589 @ fc36ab0d011ee508
+Latest snapshot: commit fe2f81d73825 @ 25f07bce1768f92d
 
 ## Summary (orientation draft, not independently verified)
 

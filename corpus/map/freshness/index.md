@@ -8,7 +8,7 @@ Page 1 of 3. [First page](index.md) | [Next](index.page-2.md)
 
 Current means the dossier matches the latest locally collected snapshot. A lookup does not check upstream HEAD. Freshness does not measure evidence depth; see `coverage` for that.
 
-## current (710)
+## current (707)
 
 - [101dotxyz/gpteam](../repos/101dotxyz/gpteam.md) [coverage: complete]
 - [1jehuang/jcode](../repos/1jehuang/jcode.md) [coverage: partial]
@@ -225,11 +225,8 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [kristoferlund/duet-gpt](../repos/kristoferlund/duet-gpt.md) [coverage: complete]
 - [kusionstack/konfig](../repos/kusionstack/konfig.md) [coverage: complete]
 - [kyaukyuai/gpt-all-star](../repos/kyaukyuai/gpt-all-star.md) [coverage: complete]
-- [kyegomez/swarms](../repos/kyegomez/swarms.md) [coverage: partial]
 - [l3yx/intentlang](../repos/l3yx/intentlang.md) [coverage: complete]
-- [labring/sealos](../repos/labring/sealos.md) [coverage: partial]
 - [laizhou/opencode_ui](../repos/laizhou/opencode_ui.md) [coverage: complete]
-- [lajosdeme/mole](../repos/lajosdeme/mole.md) [coverage: complete]
 - [landing-ai/ade-cli](../repos/landing-ai/ade-cli.md) [coverage: partial]
 - [langchain-ai/deepagents](../repos/langchain-ai/deepagents.md) [coverage: complete]
 - [langchain-ai/langchainjs](../repos/langchain-ai/langchainjs.md) [coverage: partial]
@@ -437,3 +434,6 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [proxysoul/empryo](../repos/proxysoul/empryo.md) [coverage: partial]
 - [pythagora-io/gpt-pilot](../repos/pythagora-io/gpt-pilot.md) [coverage: complete]
 - [qaml-ai/camelai](../repos/qaml-ai/camelai.md) [coverage: complete]
+- [qcri/codebadger](../repos/qcri/codebadger.md) [coverage: partial]
+- [qodo-ai/open-aware](../repos/qodo-ai/open-aware.md) [coverage: complete]
+- [quack-ai/companion](../repos/quack-ai/companion.md) [coverage: partial]

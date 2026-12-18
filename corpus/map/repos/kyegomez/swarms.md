@@ -1,9 +1,9 @@
 # kyegomez/swarms
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: agent-sdk
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 9f51ebc3dd70 @ aa32ac6bb13251a7
+Latest snapshot: commit d94772d57967 @ 6204226995edcdf1
 
 ## Summary (orientation draft, not independently verified)
 

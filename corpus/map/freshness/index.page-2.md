@@ -2,9 +2,6 @@
 
 Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3.md)
 
-- [qcri/codebadger](../repos/qcri/codebadger.md) [coverage: partial]
-- [qodo-ai/open-aware](../repos/qodo-ai/open-aware.md) [coverage: complete]
-- [quack-ai/companion](../repos/quack-ai/companion.md) [coverage: partial]
 - [quack-ai/companion-vscode](../repos/quack-ai/companion-vscode.md) [coverage: complete]
 - [quinnod345/context-engine](../repos/quinnod345/context-engine.md) [coverage: partial]
 - [qwen-code-dev-bot/oh-my-cli](../repos/qwen-code-dev-bot/oh-my-cli.md) [coverage: partial]
@@ -330,7 +327,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [wuke123222/omnicode-agent](../repos/wuke123222/omnicode-agent.md)
 - [xerv-org/swades-agent](../repos/xerv-org/swades-agent.md)
 
-## stale (267)
+## stale (270)
 
 - [agentsmesh/agentsmesh](../repos/agentsmesh/agentsmesh.md) [coverage: partial]
 - [agnusdei1207/opencode-orchestrator](../repos/agnusdei1207/opencode-orchestrator.md) [coverage: partial]
@@ -464,3 +461,6 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [dimitrigeelen/agentic-engineering-framework](../repos/dimitrigeelen/agentic-engineering-framework.md) [coverage: partial]
 - [dinoanderson/qwen_cli_coder](../repos/dinoanderson/qwen_cli_coder.md) [coverage: partial]
 - [dmae97/omk](../repos/dmae97/omk.md) [coverage: partial]
+- [dnouri/pilish](../repos/dnouri/pilish.md) [coverage: complete]
+- [doable-me/doable](../repos/doable-me/doable.md) [coverage: partial]
+- [doucs91/hivelore](../repos/doucs91/hivelore.md) [coverage: partial]

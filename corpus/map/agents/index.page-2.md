@@ -194,11 +194,11 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [kunal12203/graperoot](../repos/kunal12203/graperoot.md) -- status=distilled, freshness=stale
 - [kusionstack/konfig](../repos/kusionstack/konfig.md) -- status=distilled, freshness=current
 - [kyaukyuai/gpt-all-star](../repos/kyaukyuai/gpt-all-star.md) -- status=distilled, freshness=current
-- [kyegomez/swarms](../repos/kyegomez/swarms.md) -- status=distilled, freshness=current
+- [kyegomez/swarms](../repos/kyegomez/swarms.md) -- status=distilled, freshness=stale
 - [l3yx/intentlang](../repos/l3yx/intentlang.md) -- status=distilled, freshness=current
-- [labring/sealos](../repos/labring/sealos.md) -- status=distilled, freshness=current
+- [labring/sealos](../repos/labring/sealos.md) -- status=distilled, freshness=stale
 - [laizhou/opencode_ui](../repos/laizhou/opencode_ui.md) -- status=distilled, freshness=current
-- [lajosdeme/mole](../repos/lajosdeme/mole.md) -- status=distilled, freshness=current
+- [lajosdeme/mole](../repos/lajosdeme/mole.md) -- status=distilled, freshness=stale
 - [lambda-symbolics/autolith](../repos/lambda-symbolics/autolith.md) -- status=discovered, freshness=pending
 - [landing-ai/ade-cli](../repos/landing-ai/ade-cli.md) -- status=distilled, freshness=current
 - [langchain-ai/deepagents](../repos/langchain-ai/deepagents.md) -- status=distilled, freshness=current
