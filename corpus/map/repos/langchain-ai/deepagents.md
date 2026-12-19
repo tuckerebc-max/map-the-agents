@@ -1,9 +1,9 @@
 # langchain-ai/deepagents
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: agent
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit c08cae693e00 @ a946885b8fc52b92
+Latest snapshot: commit 7c331f648526 @ afa06c3c63d0329d
 
 ## Summary (orientation draft, not independently verified)
 

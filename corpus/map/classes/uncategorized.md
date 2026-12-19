@@ -112,6 +112,7 @@
 - [dalestewart/promptengineering](../repos/dalestewart/promptengineering.md)
 - [dallay/agentsync](../repos/dallay/agentsync.md)
 - [danau5tin/tbench-agentic-data-pipeline](../repos/danau5tin/tbench-agentic-data-pipeline.md)
+- [daneb/keel](../repos/daneb/keel.md)
 - [danish296/codevibes](../repos/danish296/codevibes.md)
 - [dansiegel/codegenhelpers](../repos/dansiegel/codegenhelpers.md)
 - [databricks-solutions/ai-dev-kit](../repos/databricks-solutions/ai-dev-kit.md)

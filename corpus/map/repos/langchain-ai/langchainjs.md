@@ -1,9 +1,9 @@
 # langchain-ai/langchainjs
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: none recorded
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 778566e60d9d @ 9ead9592267ee4a8
+Latest snapshot: commit a0e1669cada3 @ 63be32cb42bc14e9
 
 ## Summary (orientation draft, not independently verified)
 

@@ -8,7 +8,7 @@ Page 1 of 3. [First page](index.md) | [Next](index.page-2.md)
 
 Current means the dossier matches the latest locally collected snapshot. A lookup does not check upstream HEAD. Freshness does not measure evidence depth; see `coverage` for that.
 
-## current (707)
+## current (703)
 
 - [101dotxyz/gpteam](../repos/101dotxyz/gpteam.md) [coverage: complete]
 - [1jehuang/jcode](../repos/1jehuang/jcode.md) [coverage: partial]
@@ -227,10 +227,6 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [kyaukyuai/gpt-all-star](../repos/kyaukyuai/gpt-all-star.md) [coverage: complete]
 - [l3yx/intentlang](../repos/l3yx/intentlang.md) [coverage: complete]
 - [laizhou/opencode_ui](../repos/laizhou/opencode_ui.md) [coverage: complete]
-- [landing-ai/ade-cli](../repos/landing-ai/ade-cli.md) [coverage: partial]
-- [langchain-ai/deepagents](../repos/langchain-ai/deepagents.md) [coverage: complete]
-- [langchain-ai/langchainjs](../repos/langchain-ai/langchainjs.md) [coverage: partial]
-- [langchain-ai/open-swe](../repos/langchain-ai/open-swe.md) [coverage: partial]
 - [langchain-ai/openwiki](../repos/langchain-ai/openwiki.md) [coverage: complete]
 - [langlang03/linecodepro](../repos/langlang03/linecodepro.md) [coverage: partial]
 - [langroid/langroid](../repos/langroid/langroid.md) [coverage: partial]
@@ -437,3 +433,7 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [qcri/codebadger](../repos/qcri/codebadger.md) [coverage: partial]
 - [qodo-ai/open-aware](../repos/qodo-ai/open-aware.md) [coverage: complete]
 - [quack-ai/companion](../repos/quack-ai/companion.md) [coverage: partial]
+- [quack-ai/companion-vscode](../repos/quack-ai/companion-vscode.md) [coverage: complete]
+- [quinnod345/context-engine](../repos/quinnod345/context-engine.md) [coverage: partial]
+- [qwen-code-dev-bot/oh-my-cli](../repos/qwen-code-dev-bot/oh-my-cli.md) [coverage: partial]
+- [qwenlm/qwen-agent](../repos/qwenlm/qwen-agent.md) [coverage: partial]

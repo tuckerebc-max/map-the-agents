@@ -2,6 +2,7 @@
 
 Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3.md)
 
+- [fivetaku/kkirikkiri](../repos/fivetaku/kkirikkiri.md) -- status=distilled, freshness=stale
 - [flexigpt/agent-repoguardian](../repos/flexigpt/agent-repoguardian.md) -- status=blocked, freshness=refresh-failed
 - [flexpilot-ai/vscode-extension](../repos/flexpilot-ai/vscode-extension.md) -- status=distilled, freshness=current
 - [foundationagents/metagpt](../repos/foundationagents/metagpt.md) -- status=distilled, freshness=stale
@@ -199,11 +200,11 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [labring/sealos](../repos/labring/sealos.md) -- status=distilled, freshness=stale
 - [laizhou/opencode_ui](../repos/laizhou/opencode_ui.md) -- status=distilled, freshness=current
 - [lajosdeme/mole](../repos/lajosdeme/mole.md) -- status=distilled, freshness=stale
-- [lambda-symbolics/autolith](../repos/lambda-symbolics/autolith.md) -- status=discovered, freshness=pending
-- [landing-ai/ade-cli](../repos/landing-ai/ade-cli.md) -- status=distilled, freshness=current
-- [langchain-ai/deepagents](../repos/langchain-ai/deepagents.md) -- status=distilled, freshness=current
-- [langchain-ai/langchainjs](../repos/langchain-ai/langchainjs.md) -- status=distilled, freshness=current
-- [langchain-ai/open-swe](../repos/langchain-ai/open-swe.md) -- status=distilled, freshness=current
+- [lambda-symbolics/autolith](../repos/lambda-symbolics/autolith.md) -- status=snapshotted, freshness=pending
+- [landing-ai/ade-cli](../repos/landing-ai/ade-cli.md) -- status=distilled, freshness=stale
+- [langchain-ai/deepagents](../repos/langchain-ai/deepagents.md) -- status=distilled, freshness=stale
+- [langchain-ai/langchainjs](../repos/langchain-ai/langchainjs.md) -- status=distilled, freshness=stale
+- [langchain-ai/open-swe](../repos/langchain-ai/open-swe.md) -- status=distilled, freshness=stale
 - [langchain-ai/openwiki](../repos/langchain-ai/openwiki.md) -- status=distilled, freshness=current
 - [langlang03/linecodepro](../repos/langlang03/linecodepro.md) -- status=distilled, freshness=current
 - [langroid/langroid](../repos/langroid/langroid.md) -- status=distilled, freshness=current
@@ -351,4 +352,3 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [ofekron/better-agent](../repos/ofekron/better-agent.md) -- status=blocked, freshness=refresh-failed
 - [ogulcancelik/pi-extensions](../repos/ogulcancelik/pi-extensions.md) -- status=distilled, freshness=current
 - [ohad6k/viberaven](../repos/ohad6k/viberaven.md) -- status=distilled, freshness=current
-- [oi-overide/oi](../repos/oi-overide/oi.md) -- status=distilled, freshness=current

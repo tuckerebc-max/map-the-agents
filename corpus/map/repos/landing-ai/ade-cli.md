@@ -1,9 +1,9 @@
 # landing-ai/ade-cli
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: none recorded
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit d1995ffef4e6 @ c1500fbf08ca7088
+Latest snapshot: commit d1995ffef4e6 @ 5990a0649f15dfeb
 
 ## Summary (orientation draft, not independently verified)
 

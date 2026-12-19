@@ -1,12 +1,13 @@
 # lambda-symbolics/autolith
 
-Status: discovered - Freshness: pending
+Status: snapshotted - Freshness: pending
 Catalog classes: none recorded
 Origins: directory-resolve - Projects: directory-intake
+Latest snapshot: commit 49eb2aa49372 @ 09293854f63dbdf7
 
 ## Evidence
 
-This is an intake lead only. No source snapshot or code has been analyzed.
+Status is `snapshotted`; a snapshot exists but no dossier has been distilled and applied yet.
 
 ## Facets
 

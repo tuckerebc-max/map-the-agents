@@ -1,9 +1,9 @@
 # langchain-ai/open-swe
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: agent
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 1aa5d3b068c0 @ 96ddadd1932f01c2
+Latest snapshot: commit 15d04b02fefd @ 1d615ea1b01426f4
 
 ## Summary (orientation draft, not independently verified)
 

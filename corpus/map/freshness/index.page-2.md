@@ -2,10 +2,6 @@
 
 Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3.md)
 
-- [quack-ai/companion-vscode](../repos/quack-ai/companion-vscode.md) [coverage: complete]
-- [quinnod345/context-engine](../repos/quinnod345/context-engine.md) [coverage: partial]
-- [qwen-code-dev-bot/oh-my-cli](../repos/qwen-code-dev-bot/oh-my-cli.md) [coverage: partial]
-- [qwenlm/qwen-agent](../repos/qwenlm/qwen-agent.md) [coverage: partial]
 - [qwenlm/qwen-code](../repos/qwenlm/qwen-code.md) [coverage: partial]
 - [r1n7aro/locus](../repos/r1n7aro/locus.md) [coverage: partial]
 - [r2e-gym/r2e-gym](../repos/r2e-gym/r2e-gym.md) [coverage: complete]
@@ -283,13 +279,14 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [zoo-code-org/zoo-code](../repos/zoo-code-org/zoo-code.md) [coverage: partial]
 - [zykjshadow/async](../repos/zykjshadow/async.md) [coverage: partial]
 
-## pending (41)
+## pending (42)
 
 - [aarondfrancis/counselors](../repos/aarondfrancis/counselors.md)
 - [aidreamy/co-sh](../repos/aidreamy/co-sh.md)
 - [andreylukin/bough](../repos/andreylukin/bough.md)
 - [clawdotnet/sharpclawcode](../repos/clawdotnet/sharpclawcode.md)
 - [coderbaba-si/coderbaba](../repos/coderbaba-si/coderbaba.md)
+- [daneb/keel](../repos/daneb/keel.md)
 - [datasette/datasette-agent](../repos/datasette/datasette-agent.md)
 - [deepseek-ai/dsh-superagent-prototype](../repos/deepseek-ai/dsh-superagent-prototype.md)
 - [docker/docker-agent](../repos/docker/docker-agent.md)
@@ -327,7 +324,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [wuke123222/omnicode-agent](../repos/wuke123222/omnicode-agent.md)
 - [xerv-org/swades-agent](../repos/xerv-org/swades-agent.md)
 
-## stale (270)
+## stale (274)
 
 - [agentsmesh/agentsmesh](../repos/agentsmesh/agentsmesh.md) [coverage: partial]
 - [agnusdei1207/opencode-orchestrator](../repos/agnusdei1207/opencode-orchestrator.md) [coverage: partial]
@@ -464,3 +461,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [dnouri/pilish](../repos/dnouri/pilish.md) [coverage: complete]
 - [doable-me/doable](../repos/doable-me/doable.md) [coverage: partial]
 - [doucs91/hivelore](../repos/doucs91/hivelore.md) [coverage: partial]
+- [dreamide/dream](../repos/dreamide/dream.md) [coverage: complete]
+- [duckdb/extension-ci-tools](../repos/duckdb/extension-ci-tools.md) [coverage: complete]
+- [ducksss/codex-profiles](../repos/ducksss/codex-profiles.md) [coverage: partial]
+- [dudufcb1/codebase-index-cli](../repos/dudufcb1/codebase-index-cli.md) [coverage: partial]

@@ -4,7 +4,7 @@ Page 1 of 4. [First page](index.md) | [Next](index.page-2.md)
 
 # Agents -- full index
 
-1094 repositories.
+1095 repositories.
 
 [Back to map index](../index.md)
 
@@ -266,6 +266,7 @@ Page 1 of 4. [First page](index.md) | [Next](index.page-2.md)
 - [dalestewart/promptengineering](../repos/dalestewart/promptengineering.md) -- status=distilled, freshness=current
 - [dallay/agentsync](../repos/dallay/agentsync.md) -- status=distilled, freshness=stale
 - [danau5tin/tbench-agentic-data-pipeline](../repos/danau5tin/tbench-agentic-data-pipeline.md) -- status=distilled, freshness=current
+- [daneb/keel](../repos/daneb/keel.md) -- status=discovered, freshness=pending
 - [danilofalcao/jarvis](../repos/danilofalcao/jarvis.md) -- status=distilled, freshness=stale
 - [danish296/codevibes](../repos/danish296/codevibes.md) -- status=distilled, freshness=current
 - [danshapiro/freshell](../repos/danshapiro/freshell.md) -- status=distilled, freshness=stale
@@ -354,4 +355,3 @@ Page 1 of 4. [First page](index.md) | [Next](index.page-2.md)
 - [fireproof-storage/fireproof](../repos/fireproof-storage/fireproof.md) -- status=distilled, freshness=current
 - [firetix/vibe-coding-penetration-tester](../repos/firetix/vibe-coding-penetration-tester.md) -- status=distilled, freshness=stale
 - [fission-ai/openspec](../repos/fission-ai/openspec.md) -- status=distilled, freshness=stale
-- [fivetaku/kkirikkiri](../repos/fivetaku/kkirikkiri.md) -- status=distilled, freshness=stale

@@ -2,10 +2,6 @@
 
 Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 
-- [dreamide/dream](../repos/dreamide/dream.md) [coverage: complete]
-- [duckdb/extension-ci-tools](../repos/duckdb/extension-ci-tools.md) [coverage: complete]
-- [ducksss/codex-profiles](../repos/ducksss/codex-profiles.md) [coverage: partial]
-- [dudufcb1/codebase-index-cli](../repos/dudufcb1/codebase-index-cli.md) [coverage: partial]
 - [dyad-sh/dyad](../repos/dyad-sh/dyad.md) [coverage: partial]
 - [earendil-works/pi](../repos/earendil-works/pi.md) [coverage: complete]
 - [echovic/blade-code](../repos/echovic/blade-code.md) [coverage: partial]
@@ -137,6 +133,10 @@ Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 - [kyegomez/swarms](../repos/kyegomez/swarms.md) [coverage: partial]
 - [labring/sealos](../repos/labring/sealos.md) [coverage: partial]
 - [lajosdeme/mole](../repos/lajosdeme/mole.md) [coverage: complete]
+- [landing-ai/ade-cli](../repos/landing-ai/ade-cli.md) [coverage: partial]
+- [langchain-ai/deepagents](../repos/langchain-ai/deepagents.md) [coverage: complete]
+- [langchain-ai/langchainjs](../repos/langchain-ai/langchainjs.md) [coverage: partial]
+- [langchain-ai/open-swe](../repos/langchain-ai/open-swe.md) [coverage: partial]
 
 ## refresh-failed (76)
 
