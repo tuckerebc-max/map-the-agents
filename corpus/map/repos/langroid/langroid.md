@@ -1,9 +1,9 @@
 # langroid/langroid
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: agent-sdk
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 53c01d4e1a9e @ 15dd2d992e81e966
+Latest snapshot: commit 25a084a06e6b @ a1e936fab09b7f4e
 
 ## Summary (orientation draft, not independently verified)
 

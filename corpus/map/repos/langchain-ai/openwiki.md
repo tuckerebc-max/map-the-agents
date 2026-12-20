@@ -1,9 +1,9 @@
 # langchain-ai/openwiki
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: none recorded
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit e92cc11723a8 @ 33a575400f233391
+Latest snapshot: commit 12a0e1a20078 @ f696d563883006ab
 
 ## Summary (orientation draft, not independently verified)
 

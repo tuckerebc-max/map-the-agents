@@ -2,11 +2,6 @@
 
 Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3.md)
 
-- [qwenlm/qwen-code](../repos/qwenlm/qwen-code.md) [coverage: partial]
-- [r1n7aro/locus](../repos/r1n7aro/locus.md) [coverage: partial]
-- [r2e-gym/r2e-gym](../repos/r2e-gym/r2e-gym.md) [coverage: complete]
-- [raizamartin/gemini-code](../repos/raizamartin/gemini-code.md) [coverage: complete]
-- [ralph-workflow/ralph-workflow](../repos/ralph-workflow/ralph-workflow.md) [coverage: partial]
 - [ramarlina/agx](../repos/ramarlina/agx.md) [coverage: partial]
 - [ramonbgc/nl2iac](../repos/ramonbgc/nl2iac.md) [coverage: complete]
 - [raphaelregnier/vibe-annotations](../repos/raphaelregnier/vibe-annotations.md) [coverage: complete]
@@ -324,7 +319,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [wuke123222/omnicode-agent](../repos/wuke123222/omnicode-agent.md)
 - [xerv-org/swades-agent](../repos/xerv-org/swades-agent.md)
 
-## stale (274)
+## stale (278)
 
 - [agentsmesh/agentsmesh](../repos/agentsmesh/agentsmesh.md) [coverage: partial]
 - [agnusdei1207/opencode-orchestrator](../repos/agnusdei1207/opencode-orchestrator.md) [coverage: partial]
@@ -465,3 +460,8 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [duckdb/extension-ci-tools](../repos/duckdb/extension-ci-tools.md) [coverage: complete]
 - [ducksss/codex-profiles](../repos/ducksss/codex-profiles.md) [coverage: partial]
 - [dudufcb1/codebase-index-cli](../repos/dudufcb1/codebase-index-cli.md) [coverage: partial]
+- [dyad-sh/dyad](../repos/dyad-sh/dyad.md) [coverage: partial]
+- [earendil-works/pi](../repos/earendil-works/pi.md) [coverage: complete]
+- [echovic/blade-code](../repos/echovic/blade-code.md) [coverage: partial]
+- [editor-code-assistant/eca](../repos/editor-code-assistant/eca.md) [coverage: partial]
+- [egoist/waku](../repos/egoist/waku.md) [coverage: partial]

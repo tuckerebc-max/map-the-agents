@@ -2,11 +2,6 @@
 
 Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 
-- [dyad-sh/dyad](../repos/dyad-sh/dyad.md) [coverage: partial]
-- [earendil-works/pi](../repos/earendil-works/pi.md) [coverage: complete]
-- [echovic/blade-code](../repos/echovic/blade-code.md) [coverage: partial]
-- [editor-code-assistant/eca](../repos/editor-code-assistant/eca.md) [coverage: partial]
-- [egoist/waku](../repos/egoist/waku.md) [coverage: partial]
 - [eigent-ai/eigent](../repos/eigent-ai/eigent.md) [coverage: partial]
 - [electric-sql/electric](../repos/electric-sql/electric.md) [coverage: partial]
 - [elirantutia/vibeyard](../repos/elirantutia/vibeyard.md) [coverage: partial]
@@ -137,8 +132,12 @@ Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 - [langchain-ai/deepagents](../repos/langchain-ai/deepagents.md) [coverage: complete]
 - [langchain-ai/langchainjs](../repos/langchain-ai/langchainjs.md) [coverage: partial]
 - [langchain-ai/open-swe](../repos/langchain-ai/open-swe.md) [coverage: partial]
+- [langchain-ai/openwiki](../repos/langchain-ai/openwiki.md) [coverage: complete]
+- [langroid/langroid](../repos/langroid/langroid.md) [coverage: partial]
+- [langwatch/scenario](../repos/langwatch/scenario.md) [coverage: partial]
+- [larens94/codedna](../repos/larens94/codedna.md) [coverage: partial]
 
-## refresh-failed (76)
+## refresh-failed (77)
 
 - [0xpayne/gpt-migrate](../repos/0xpayne/gpt-migrate.md) -- FetchFailed
 - [airtai/fastagency](../repos/airtai/fastagency.md) -- FetchFailed
@@ -181,6 +180,7 @@ Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 - [ivanwng97/pixtuoid](../repos/ivanwng97/pixtuoid.md) -- FetchFailed [coverage: partial]
 - [joaomdmoura/crewai](../repos/joaomdmoura/crewai.md) -- FetchFailed
 - [juliusbrussee/caveman-code](../repos/juliusbrussee/caveman-code.md) -- FetchFailed [coverage: partial]
+- [langlang03/linecodepro](../repos/langlang03/linecodepro.md) -- FetchFailed [coverage: partial]
 - [laris-co/multi-agent-workflow-kit](../repos/laris-co/multi-agent-workflow-kit.md) -- FetchFailed
 - [launsion-boop/echocoding](../repos/launsion-boop/echocoding.md) -- FetchFailed
 - [lekssays/codebadger](../repos/lekssays/codebadger.md) -- FetchFailed

@@ -1,9 +1,9 @@
 # larens94/codedna
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: none recorded
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit b3fe577b47c9 @ 2fbd854a2942e463
+Latest snapshot: commit 594e0d52d060 @ 354e5f02f8aba191
 
 ## Summary (orientation draft, not independently verified)
 

@@ -1,9 +1,9 @@
 # langwatch/scenario
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: none recorded
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 29dea3374ef4 @ 38fb07a586afa0be
+Latest snapshot: commit c4441c13f6bf @ 052029f1f3563481
 
 ## Summary (orientation draft, not independently verified)
 

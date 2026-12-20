@@ -1,9 +1,10 @@
 # langlang03/linecodepro
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: refresh-failed
 Catalog classes: agent
 Origins: alltheagents.org-backing - Projects: none
 Latest snapshot: commit 247903d320ec @ cd6eed6d0012dec2
+Last collection error: FetchFailed: redirect-refused http-301: https://api.github.com/repos/langlang03/linecodepro
 
 ## Summary (orientation draft, not independently verified)
 

@@ -8,7 +8,7 @@ Page 1 of 3. [First page](index.md) | [Next](index.page-2.md)
 
 Current means the dossier matches the latest locally collected snapshot. A lookup does not check upstream HEAD. Freshness does not measure evidence depth; see `coverage` for that.
 
-## current (703)
+## current (698)
 
 - [101dotxyz/gpteam](../repos/101dotxyz/gpteam.md) [coverage: complete]
 - [1jehuang/jcode](../repos/1jehuang/jcode.md) [coverage: partial]
@@ -227,11 +227,6 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [kyaukyuai/gpt-all-star](../repos/kyaukyuai/gpt-all-star.md) [coverage: complete]
 - [l3yx/intentlang](../repos/l3yx/intentlang.md) [coverage: complete]
 - [laizhou/opencode_ui](../repos/laizhou/opencode_ui.md) [coverage: complete]
-- [langchain-ai/openwiki](../repos/langchain-ai/openwiki.md) [coverage: complete]
-- [langlang03/linecodepro](../repos/langlang03/linecodepro.md) [coverage: partial]
-- [langroid/langroid](../repos/langroid/langroid.md) [coverage: partial]
-- [langwatch/scenario](../repos/langwatch/scenario.md) [coverage: partial]
-- [larens94/codedna](../repos/larens94/codedna.md) [coverage: partial]
 - [leezhuuuuu/code-interpreter-api](../repos/leezhuuuuu/code-interpreter-api.md) [coverage: complete]
 - [legioncodeinc/honeycomb](../repos/legioncodeinc/honeycomb.md) [coverage: partial]
 - [legorobotdude/privatecode](../repos/legorobotdude/privatecode.md) [coverage: complete]
@@ -437,3 +432,8 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [quinnod345/context-engine](../repos/quinnod345/context-engine.md) [coverage: partial]
 - [qwen-code-dev-bot/oh-my-cli](../repos/qwen-code-dev-bot/oh-my-cli.md) [coverage: partial]
 - [qwenlm/qwen-agent](../repos/qwenlm/qwen-agent.md) [coverage: partial]
+- [qwenlm/qwen-code](../repos/qwenlm/qwen-code.md) [coverage: partial]
+- [r1n7aro/locus](../repos/r1n7aro/locus.md) [coverage: partial]
+- [r2e-gym/r2e-gym](../repos/r2e-gym/r2e-gym.md) [coverage: complete]
+- [raizamartin/gemini-code](../repos/raizamartin/gemini-code.md) [coverage: complete]
+- [ralph-workflow/ralph-workflow](../repos/ralph-workflow/ralph-workflow.md) [coverage: partial]
