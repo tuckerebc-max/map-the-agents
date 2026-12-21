@@ -2,7 +2,6 @@
 
 Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3.md)
 
-- [ramarlina/agx](../repos/ramarlina/agx.md) [coverage: partial]
 - [ramonbgc/nl2iac](../repos/ramonbgc/nl2iac.md) [coverage: complete]
 - [raphaelregnier/vibe-annotations](../repos/raphaelregnier/vibe-annotations.md) [coverage: complete]
 - [rasbt/mini-coding-agent](../repos/rasbt/mini-coding-agent.md) [coverage: complete]
@@ -465,3 +464,4 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [echovic/blade-code](../repos/echovic/blade-code.md) [coverage: partial]
 - [editor-code-assistant/eca](../repos/editor-code-assistant/eca.md) [coverage: partial]
 - [egoist/waku](../repos/egoist/waku.md) [coverage: partial]
+- [eigent-ai/eigent](../repos/eigent-ai/eigent.md) [coverage: partial]

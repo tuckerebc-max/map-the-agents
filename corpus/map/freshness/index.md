@@ -8,7 +8,7 @@ Page 1 of 3. [First page](index.md) | [Next](index.page-2.md)
 
 Current means the dossier matches the latest locally collected snapshot. A lookup does not check upstream HEAD. Freshness does not measure evidence depth; see `coverage` for that.
 
-## current (698)
+## current (697)
 
 - [101dotxyz/gpteam](../repos/101dotxyz/gpteam.md) [coverage: complete]
 - [1jehuang/jcode](../repos/1jehuang/jcode.md) [coverage: partial]
@@ -228,7 +228,6 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [l3yx/intentlang](../repos/l3yx/intentlang.md) [coverage: complete]
 - [laizhou/opencode_ui](../repos/laizhou/opencode_ui.md) [coverage: complete]
 - [leezhuuuuu/code-interpreter-api](../repos/leezhuuuuu/code-interpreter-api.md) [coverage: complete]
-- [legioncodeinc/honeycomb](../repos/legioncodeinc/honeycomb.md) [coverage: partial]
 - [legorobotdude/privatecode](../repos/legorobotdude/privatecode.md) [coverage: complete]
 - [lemony-ai/cascadeflow](../repos/lemony-ai/cascadeflow.md) [coverage: partial]
 - [lengff123/cursor-bridge](../repos/lengff123/cursor-bridge.md) [coverage: complete]
@@ -437,3 +436,4 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [r2e-gym/r2e-gym](../repos/r2e-gym/r2e-gym.md) [coverage: complete]
 - [raizamartin/gemini-code](../repos/raizamartin/gemini-code.md) [coverage: complete]
 - [ralph-workflow/ralph-workflow](../repos/ralph-workflow/ralph-workflow.md) [coverage: partial]
+- [ramarlina/agx](../repos/ramarlina/agx.md) [coverage: partial]

@@ -1,7 +1,7 @@
 {
   "aliases_digest": "45e794f274843c5f03caf97be1960e30b6020bae012b4f1e02ea7024db0d96f2",
-  "catalog_digest": "0cdac874c304ff75ca8f37c201f20beb40963d600560b3be79b0c9586e6c9a4e",
-  "directory_digest": "4147e185260d0af348b5862532f9b4606b19a9baa1ad4d00006a28838d36da3e",
+  "catalog_digest": "9e5cc6e357759a8144603acf1083fec142cd5dd0996b678b768aa93fd794cf4f",
+  "directory_digest": "7a59d11ad36439dcadf8be71fcafcae83bff78edd2a8bfdf6204fd735dc22dc2",
   "file_repos": {
     "map/repos/0xpayne/gpt-migrate.detail.md": "0xpayne/gpt-migrate",
     "map/repos/0xpayne/gpt-migrate.md": "0xpayne/gpt-migrate",
@@ -37773,10 +37773,15 @@
       "claims": 15,
       "classes": [],
       "dossier": "wiki/dossiers/legioncodeinc/honeycomb/c1cb6bf5674ca169728e79433bf035e0d3d1483c/c3ac5449590e9e74.json",
-      "freshness": "current",
+      "freshness": "refresh-failed",
       "indexed_commit": "c1cb6bf5674ca169728e79433bf035e0d3d1483c",
       "indexed_operation_id": "op_1a91a288aa82444db7b471b4c9ec71e4",
       "indexed_snapshot_id": "c3ac5449590e9e74",
+      "last_error": {
+        "code": "FetchFailed",
+        "locator": "https://github.com/legioncodeinc/honeycomb",
+        "message": "http-404: https://api.github.com/repos/legioncodeinc/honeycomb"
+      },
       "latest_commit": "c1cb6bf5674ca169728e79433bf035e0d3d1483c",
       "latest_snapshot": {
         "commit": "c1cb6bf5674ca169728e79433bf035e0d3d1483c",
@@ -37843,6 +37848,7 @@
       "owner": "legorobotdude",
       "projects": [],
       "repo": "privatecode",
+      "repository_id": 943720628,
       "sources": [
         {
           "catalog": "alltheagents.org-backing",

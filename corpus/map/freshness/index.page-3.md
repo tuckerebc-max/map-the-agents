@@ -2,7 +2,6 @@
 
 Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 
-- [eigent-ai/eigent](../repos/eigent-ai/eigent.md) [coverage: partial]
 - [electric-sql/electric](../repos/electric-sql/electric.md) [coverage: partial]
 - [elirantutia/vibeyard](../repos/elirantutia/vibeyard.md) [coverage: partial]
 - [elpsykongloo/paperbanana-pro](../repos/elpsykongloo/paperbanana-pro.md) [coverage: complete]
@@ -137,7 +136,7 @@ Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 - [langwatch/scenario](../repos/langwatch/scenario.md) [coverage: partial]
 - [larens94/codedna](../repos/larens94/codedna.md) [coverage: partial]
 
-## refresh-failed (77)
+## refresh-failed (78)
 
 - [0xpayne/gpt-migrate](../repos/0xpayne/gpt-migrate.md) -- FetchFailed
 - [airtai/fastagency](../repos/airtai/fastagency.md) -- FetchFailed
@@ -183,6 +182,7 @@ Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 - [langlang03/linecodepro](../repos/langlang03/linecodepro.md) -- FetchFailed [coverage: partial]
 - [laris-co/multi-agent-workflow-kit](../repos/laris-co/multi-agent-workflow-kit.md) -- FetchFailed
 - [launsion-boop/echocoding](../repos/launsion-boop/echocoding.md) -- FetchFailed
+- [legioncodeinc/honeycomb](../repos/legioncodeinc/honeycomb.md) -- FetchFailed [coverage: partial]
 - [lekssays/codebadger](../repos/lekssays/codebadger.md) -- FetchFailed
 - [meta-ai/codellama](../repos/meta-ai/codellama.md) -- FetchFailed
 - [meta-ai/muse-code](../repos/meta-ai/muse-code.md) -- FetchFailed

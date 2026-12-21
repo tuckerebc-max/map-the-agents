@@ -213,7 +213,7 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [laris-co/multi-agent-workflow-kit](../repos/laris-co/multi-agent-workflow-kit.md) -- status=blocked, freshness=refresh-failed
 - [launsion-boop/echocoding](../repos/launsion-boop/echocoding.md) -- status=blocked, freshness=refresh-failed
 - [leezhuuuuu/code-interpreter-api](../repos/leezhuuuuu/code-interpreter-api.md) -- status=distilled, freshness=current
-- [legioncodeinc/honeycomb](../repos/legioncodeinc/honeycomb.md) -- status=distilled, freshness=current
+- [legioncodeinc/honeycomb](../repos/legioncodeinc/honeycomb.md) -- status=distilled, freshness=refresh-failed
 - [legorobotdude/privatecode](../repos/legorobotdude/privatecode.md) -- status=distilled, freshness=current
 - [lekssays/codebadger](../repos/lekssays/codebadger.md) -- status=blocked, freshness=refresh-failed
 - [lemony-ai/cascadeflow](../repos/lemony-ai/cascadeflow.md) -- status=distilled, freshness=current
