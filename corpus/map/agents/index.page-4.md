@@ -2,6 +2,8 @@
 
 Page 4 of 4. [First page](index.md) | [Previous](index.page-3.md)
 
+- [wuke123222/omnicode-agent](../repos/wuke123222/omnicode-agent.md) -- status=discovered, freshness=pending
+- [xai-org/grok-build](../repos/xai-org/grok-build.md) -- status=distilled, freshness=current
 - [xcodinglab/xcoding](../repos/xcodinglab/xcoding.md) -- status=distilled, freshness=current
 - [xeol-io/bumpgen](../repos/xeol-io/bumpgen.md) -- status=distilled, freshness=current
 - [xerv-org/swades-agent](../repos/xerv-org/swades-agent.md) -- status=discovered, freshness=pending

@@ -2,6 +2,8 @@
 
 Page 3 of 4. [First page](index.md) | [Previous](index.page-2.md) | [Next](index.page-4.md)
 
+- [ogulcancelik/pi-extensions](../repos/ogulcancelik/pi-extensions.md) -- status=distilled, freshness=current
+- [ohad6k/viberaven](../repos/ohad6k/viberaven.md) -- status=distilled, freshness=current
 - [oi-overide/oi](../repos/oi-overide/oi.md) -- status=distilled, freshness=current
 - [oinone/oinone-pamirs](../repos/oinone/oinone-pamirs.md) -- status=distilled, freshness=current
 - [olasunkanmi-se/codebuddy](../repos/olasunkanmi-se/codebuddy.md) -- status=distilled, freshness=current
@@ -350,5 +352,3 @@ Page 3 of 4. [First page](index.md) | [Previous](index.page-2.md) | [Next](index
 - [workstream-labs/workstreams](../repos/workstream-labs/workstreams.md) -- status=distilled, freshness=current
 - [wrongstack/wrongstack](../repos/wrongstack/wrongstack.md) -- status=distilled, freshness=current
 - [wrtnlabs/autobe](../repos/wrtnlabs/autobe.md) -- status=distilled, freshness=current
-- [wuke123222/omnicode-agent](../repos/wuke123222/omnicode-agent.md) -- status=discovered, freshness=pending
-- [xai-org/grok-build](../repos/xai-org/grok-build.md) -- status=distilled, freshness=current

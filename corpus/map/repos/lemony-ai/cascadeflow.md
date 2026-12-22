@@ -1,9 +1,9 @@
 # lemony-ai/cascadeflow
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: none recorded
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit d8251001a51c @ 75606ca846a6a60c
+Latest snapshot: commit 280ac9728aae @ dbe865374431fd4e
 
 ## Summary (orientation draft, not independently verified)
 

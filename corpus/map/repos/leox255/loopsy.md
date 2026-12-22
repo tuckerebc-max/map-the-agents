@@ -1,9 +1,9 @@
 # leox255/loopsy
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: multiplexer
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 73c165476279 @ 1ed6aebb8112bb9a
+Latest snapshot: commit 73c165476279 @ c987afbcac8f5273
 
 ## Summary (orientation draft, not independently verified)
 

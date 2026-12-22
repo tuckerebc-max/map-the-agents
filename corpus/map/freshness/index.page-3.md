@@ -2,8 +2,6 @@
 
 Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 
-- [electric-sql/electric](../repos/electric-sql/electric.md) [coverage: partial]
-- [elirantutia/vibeyard](../repos/elirantutia/vibeyard.md) [coverage: partial]
 - [elpsykongloo/paperbanana-pro](../repos/elpsykongloo/paperbanana-pro.md) [coverage: complete]
 - [emrgnt-cmplxty/automata](../repos/emrgnt-cmplxty/automata.md) [coverage: partial]
 - [eneskirca/nodeterm](../repos/eneskirca/nodeterm.md) [coverage: partial]
@@ -135,6 +133,9 @@ Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 - [langroid/langroid](../repos/langroid/langroid.md) [coverage: partial]
 - [langwatch/scenario](../repos/langwatch/scenario.md) [coverage: partial]
 - [larens94/codedna](../repos/larens94/codedna.md) [coverage: partial]
+- [lemony-ai/cascadeflow](../repos/lemony-ai/cascadeflow.md) [coverage: partial]
+- [leonardcser/smelt](../repos/leonardcser/smelt.md) [coverage: partial]
+- [leox255/loopsy](../repos/leox255/loopsy.md) [coverage: partial]
 
 ## refresh-failed (78)
 

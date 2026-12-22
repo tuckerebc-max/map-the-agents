@@ -2,9 +2,6 @@
 
 Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3.md)
 
-- [ramonbgc/nl2iac](../repos/ramonbgc/nl2iac.md) [coverage: complete]
-- [raphaelregnier/vibe-annotations](../repos/raphaelregnier/vibe-annotations.md) [coverage: complete]
-- [rasbt/mini-coding-agent](../repos/rasbt/mini-coding-agent.md) [coverage: complete]
 - [rath-team/openrath](../repos/rath-team/openrath.md) [coverage: complete]
 - [ratnesh-181998/ai-engineer](../repos/ratnesh-181998/ai-engineer.md) [coverage: complete]
 - [rawwerks/recursive-coding-agents](../repos/rawwerks/recursive-coding-agents.md) [coverage: complete]
@@ -273,7 +270,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [zoo-code-org/zoo-code](../repos/zoo-code-org/zoo-code.md) [coverage: partial]
 - [zykjshadow/async](../repos/zykjshadow/async.md) [coverage: partial]
 
-## pending (42)
+## pending (44)
 
 - [aarondfrancis/counselors](../repos/aarondfrancis/counselors.md)
 - [aidreamy/co-sh](../repos/aidreamy/co-sh.md)
@@ -289,8 +286,10 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [gi-dellav/multistack](../repos/gi-dellav/multistack.md)
 - [google-research/harness2](../repos/google-research/harness2.md)
 - [google/ax](../repos/google/ax.md)
+- [gszr/lunar](../repos/gszr/lunar.md)
 - [gvergnaud/bise](../repos/gvergnaud/bise.md)
 - [halv-ai/halv](../repos/halv-ai/halv.md)
+- [infusius/masala](../repos/infusius/masala.md)
 - [jolexxa/bestie](../repos/jolexxa/bestie.md)
 - [lambda-symbolics/autolith](../repos/lambda-symbolics/autolith.md)
 - [longsurf-ai/endo](../repos/longsurf-ai/endo.md)
@@ -318,7 +317,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [wuke123222/omnicode-agent](../repos/wuke123222/omnicode-agent.md)
 - [xerv-org/swades-agent](../repos/xerv-org/swades-agent.md)
 
-## stale (278)
+## stale (281)
 
 - [agentsmesh/agentsmesh](../repos/agentsmesh/agentsmesh.md) [coverage: partial]
 - [agnusdei1207/opencode-orchestrator](../repos/agnusdei1207/opencode-orchestrator.md) [coverage: partial]
@@ -465,3 +464,5 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [editor-code-assistant/eca](../repos/editor-code-assistant/eca.md) [coverage: partial]
 - [egoist/waku](../repos/egoist/waku.md) [coverage: partial]
 - [eigent-ai/eigent](../repos/eigent-ai/eigent.md) [coverage: partial]
+- [electric-sql/electric](../repos/electric-sql/electric.md) [coverage: partial]
+- [elirantutia/vibeyard](../repos/elirantutia/vibeyard.md) [coverage: partial]

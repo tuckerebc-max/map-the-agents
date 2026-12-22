@@ -1,0 +1,27 @@
+# Compatibility debt
+
+Compatibility code we intend to remove while smelt is alpha is marked with
+`COMPAT(<id>)` and documented here.
+
+## `usage-schema-3`
+
+Schema 4 adds attribution to the usage ledger. Upgrade schema 3 in place so
+users keep their saved sessions and totals. Remove the schema 3 upgrade and
+its test one minor release after schema 4 ships, when the previous minor
+already writes schema 4.
+
+## `plugins-dir`
+
+`init.lua` is the only Lua entry point of a config directory and of `.smelt/`.
+Earlier versions also ran every `plugins/*.lua` on their own. When a
+`plugins/` folder still holds Lua files, smelt warns that they no longer load
+and points to `lua/` and `require`.
+
+Remove the warning once users have had a few releases to move their plugins.
+
+## `summary-prefix-v1`
+
+The text that introduces a compaction summary in model history tells the model
+to continue the task. Summaries saved before still start with the earlier
+prefix, so it is recognized too. Remove it one minor release after the new
+prefix ships.

@@ -344,7 +344,6 @@
 - [mage](../entries/mage-6661473579.md)
 - [maige](../entries/maige-b578a8d1eb.md)
 - [maki](../entries/maki-90f8a03f23.md)
-- [mantlecore-ai](../entries/mantlecore-ai-3d183e4c4c.md)
 - [manus](../entries/manus-7cdbc9084f.md)
 - [mapcoder](../entries/mapcoder-83af4be846.md)
 - [masala](../entries/masala-a42a255538.md)

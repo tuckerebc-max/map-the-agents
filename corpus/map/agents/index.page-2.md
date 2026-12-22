@@ -65,6 +65,7 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [groupzer0/vs-code-agents](../repos/groupzer0/vs-code-agents.md) -- status=distilled, freshness=current
 - [gsa-tts/agentic-coding-quickstart](../repos/gsa-tts/agentic-coding-quickstart.md) -- status=distilled, freshness=stale
 - [gszhangwei/open-spdd](../repos/gszhangwei/open-spdd.md) -- status=distilled, freshness=stale
+- [gszr/lunar](../repos/gszr/lunar.md) -- status=discovered, freshness=pending
 - [guanyang/open-agent-hub](../repos/guanyang/open-agent-hub.md) -- status=distilled, freshness=stale
 - [guanyilun/agent-sh](../repos/guanyilun/agent-sh.md) -- status=distilled, freshness=stale
 - [gvergnaud/bise](../repos/gvergnaud/bise.md) -- status=discovered, freshness=pending
@@ -116,6 +117,7 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [icebear0828/clio](../repos/icebear0828/clio.md) -- status=distilled, freshness=stale
 - [ikamensh/kodo](../repos/ikamensh/kodo.md) -- status=distilled, freshness=stale
 - [incredibledevhq/incredible.dev](../repos/incredibledevhq/incredible.dev.md) -- status=distilled, freshness=refresh-failed
+- [infusius/masala](../repos/infusius/masala.md) -- status=discovered, freshness=pending
 - [inmve/free-ai-coding](../repos/inmve/free-ai-coding.md) -- status=distilled, freshness=stale
 - [insforge/insforge](../repos/insforge/insforge.md) -- status=distilled, freshness=stale
 - [instadeepai/mava](../repos/instadeepai/mava.md) -- status=distilled, freshness=current
@@ -216,10 +218,10 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [legioncodeinc/honeycomb](../repos/legioncodeinc/honeycomb.md) -- status=distilled, freshness=refresh-failed
 - [legorobotdude/privatecode](../repos/legorobotdude/privatecode.md) -- status=distilled, freshness=current
 - [lekssays/codebadger](../repos/lekssays/codebadger.md) -- status=blocked, freshness=refresh-failed
-- [lemony-ai/cascadeflow](../repos/lemony-ai/cascadeflow.md) -- status=distilled, freshness=current
+- [lemony-ai/cascadeflow](../repos/lemony-ai/cascadeflow.md) -- status=distilled, freshness=stale
 - [lengff123/cursor-bridge](../repos/lengff123/cursor-bridge.md) -- status=distilled, freshness=current
-- [leonardcser/smelt](../repos/leonardcser/smelt.md) -- status=distilled, freshness=current
-- [leox255/loopsy](../repos/leox255/loopsy.md) -- status=distilled, freshness=current
+- [leonardcser/smelt](../repos/leonardcser/smelt.md) -- status=distilled, freshness=stale
+- [leox255/loopsy](../repos/leox255/loopsy.md) -- status=distilled, freshness=stale
 - [letstri/druk](../repos/letstri/druk.md) -- status=distilled, freshness=current
 - [letta-ai/letta-code](../repos/letta-ai/letta-code.md) -- status=distilled, freshness=current
 - [lg-ai-exaone/exaone-3.0](../repos/lg-ai-exaone/exaone-3.0.md) -- status=distilled, freshness=current
@@ -350,5 +352,3 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [ocean-luna/hmrag](../repos/ocean-luna/hmrag.md) -- status=distilled, freshness=current
 - [ochyai/vibe-local](../repos/ochyai/vibe-local.md) -- status=distilled, freshness=current
 - [ofekron/better-agent](../repos/ofekron/better-agent.md) -- status=blocked, freshness=refresh-failed
-- [ogulcancelik/pi-extensions](../repos/ogulcancelik/pi-extensions.md) -- status=distilled, freshness=current
-- [ohad6k/viberaven](../repos/ohad6k/viberaven.md) -- status=distilled, freshness=current

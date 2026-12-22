@@ -1,9 +1,9 @@
 # leonardcser/smelt
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: agent
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 9a7e6536df52 @ 1b7df65587b36aa1
+Latest snapshot: commit 75b630ec8528 @ f27926e7ec0cdc52
 
 ## Summary (orientation draft, not independently verified)
 
