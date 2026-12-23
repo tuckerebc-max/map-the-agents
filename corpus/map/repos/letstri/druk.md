@@ -1,9 +1,9 @@
 # letstri/druk
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: none recorded
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 0027143d76ae @ b4006ea39e978a75
+Latest snapshot: commit ce65de3a3f51 @ 1d138f6dc5f93d8e
 
 ## Summary (orientation draft, not independently verified)
 

@@ -1,9 +1,10 @@
 # lidge-jun/ima2-gen
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: refresh-failed
 Catalog classes: none recorded
 Origins: alltheagents.org-backing - Projects: none
 Latest snapshot: commit 7fa7d426d928 @ ba2849709af842f3
+Last collection error: FetchFailed: redirect-refused http-301: https://api.github.com/repos/lidge-jun/ima2-gen
 
 ## Summary (orientation draft, not independently verified)
 

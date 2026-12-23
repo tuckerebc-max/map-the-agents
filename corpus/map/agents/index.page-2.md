@@ -222,11 +222,11 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [lengff123/cursor-bridge](../repos/lengff123/cursor-bridge.md) -- status=distilled, freshness=current
 - [leonardcser/smelt](../repos/leonardcser/smelt.md) -- status=distilled, freshness=stale
 - [leox255/loopsy](../repos/leox255/loopsy.md) -- status=distilled, freshness=stale
-- [letstri/druk](../repos/letstri/druk.md) -- status=distilled, freshness=current
-- [letta-ai/letta-code](../repos/letta-ai/letta-code.md) -- status=distilled, freshness=current
+- [letstri/druk](../repos/letstri/druk.md) -- status=distilled, freshness=stale
+- [letta-ai/letta-code](../repos/letta-ai/letta-code.md) -- status=distilled, freshness=stale
 - [lg-ai-exaone/exaone-3.0](../repos/lg-ai-exaone/exaone-3.0.md) -- status=distilled, freshness=current
 - [lidangzzz/ai-coding-style-guides](../repos/lidangzzz/ai-coding-style-guides.md) -- status=distilled, freshness=current
-- [lidge-jun/ima2-gen](../repos/lidge-jun/ima2-gen.md) -- status=distilled, freshness=current
+- [lidge-jun/ima2-gen](../repos/lidge-jun/ima2-gen.md) -- status=distilled, freshness=refresh-failed
 - [lidge-jun/opencodex](../repos/lidge-jun/opencodex.md) -- status=distilled, freshness=current
 - [limecloud/lime](../repos/limecloud/lime.md) -- status=distilled, freshness=current
 - [linghungegeg/linghun](../repos/linghungegeg/linghun.md) -- status=distilled, freshness=current
@@ -292,6 +292,7 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [microsoft/vision-ai-developer-kit](../repos/microsoft/vision-ai-developer-kit.md) -- status=distilled, freshness=current
 - [microsoft/webwright](../repos/microsoft/webwright.md) -- status=distilled, freshness=current
 - [mikotokawaii25/local-ai-code-assistant](../repos/mikotokawaii25/local-ai-code-assistant.md) -- status=distilled, freshness=current
+- [mingbird/mingbird-agent](../repos/mingbird/mingbird-agent.md) -- status=discovered, freshness=pending
 - [minghinmatthewlam/pi-gui](../repos/minghinmatthewlam/pi-gui.md) -- status=distilled, freshness=current
 - [mininglamp-oss/octo-web](../repos/mininglamp-oss/octo-web.md) -- status=distilled, freshness=current
 - [minmaxflow/mini-kode](../repos/minmaxflow/mini-kode.md) -- status=distilled, freshness=current
@@ -351,4 +352,3 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [obra/smallest-agent](../repos/obra/smallest-agent.md) -- status=distilled, freshness=current
 - [ocean-luna/hmrag](../repos/ocean-luna/hmrag.md) -- status=distilled, freshness=current
 - [ochyai/vibe-local](../repos/ochyai/vibe-local.md) -- status=distilled, freshness=current
-- [ofekron/better-agent](../repos/ofekron/better-agent.md) -- status=blocked, freshness=refresh-failed

@@ -2,8 +2,6 @@
 
 Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 
-- [elpsykongloo/paperbanana-pro](../repos/elpsykongloo/paperbanana-pro.md) [coverage: complete]
-- [emrgnt-cmplxty/automata](../repos/emrgnt-cmplxty/automata.md) [coverage: partial]
 - [eneskirca/nodeterm](../repos/eneskirca/nodeterm.md) [coverage: partial]
 - [enola-labs/enola](../repos/enola-labs/enola.md) [coverage: partial]
 - [esengine/deepseek-reasonix](../repos/esengine/deepseek-reasonix.md) [coverage: partial]
@@ -136,8 +134,10 @@ Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 - [lemony-ai/cascadeflow](../repos/lemony-ai/cascadeflow.md) [coverage: partial]
 - [leonardcser/smelt](../repos/leonardcser/smelt.md) [coverage: partial]
 - [leox255/loopsy](../repos/leox255/loopsy.md) [coverage: partial]
+- [letstri/druk](../repos/letstri/druk.md) [coverage: partial]
+- [letta-ai/letta-code](../repos/letta-ai/letta-code.md) [coverage: partial]
 
-## refresh-failed (78)
+## refresh-failed (79)
 
 - [0xpayne/gpt-migrate](../repos/0xpayne/gpt-migrate.md) -- FetchFailed
 - [airtai/fastagency](../repos/airtai/fastagency.md) -- FetchFailed
@@ -185,6 +185,7 @@ Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 - [launsion-boop/echocoding](../repos/launsion-boop/echocoding.md) -- FetchFailed
 - [legioncodeinc/honeycomb](../repos/legioncodeinc/honeycomb.md) -- FetchFailed [coverage: partial]
 - [lekssays/codebadger](../repos/lekssays/codebadger.md) -- FetchFailed
+- [lidge-jun/ima2-gen](../repos/lidge-jun/ima2-gen.md) -- FetchFailed [coverage: partial]
 - [meta-ai/codellama](../repos/meta-ai/codellama.md) -- FetchFailed
 - [meta-ai/muse-code](../repos/meta-ai/muse-code.md) -- FetchFailed
 - [micro-agent/micro-agent](../repos/micro-agent/micro-agent.md) -- CollectError

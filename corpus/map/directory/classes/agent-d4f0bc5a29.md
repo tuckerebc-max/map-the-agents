@@ -348,7 +348,6 @@
 - [mapcoder](../entries/mapcoder-83af4be846.md)
 - [masala](../entries/masala-a42a255538.md)
 - [mathcode](../entries/mathcode-2cfa9f56b9.md)
-- [mbti-coding-agents](../entries/mbti-coding-agents-56fc55b75f.md)
 - [mechanical-orchard](../entries/mechanical-orchard-b4918a615b.md)
 - [melty](../entries/melty-056e7c2922.md)
 - [memex](../entries/memex-22e09db18c.md)

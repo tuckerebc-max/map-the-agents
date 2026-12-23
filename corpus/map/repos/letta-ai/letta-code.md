@@ -1,9 +1,9 @@
 # letta-ai/letta-code
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: agent
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit f2bd2392a824 @ 28b1a65f09718697
+Latest snapshot: commit 8ff5ec22c772 @ e4fc8bad552d48ae
 
 ## Summary (orientation draft, not independently verified)
 

@@ -2,6 +2,7 @@
 
 Page 3 of 4. [First page](index.md) | [Previous](index.page-2.md) | [Next](index.page-4.md)
 
+- [ofekron/better-agent](../repos/ofekron/better-agent.md) -- status=blocked, freshness=refresh-failed
 - [ogulcancelik/pi-extensions](../repos/ogulcancelik/pi-extensions.md) -- status=distilled, freshness=current
 - [ohad6k/viberaven](../repos/ohad6k/viberaven.md) -- status=distilled, freshness=current
 - [oi-overide/oi](../repos/oi-overide/oi.md) -- status=distilled, freshness=current
@@ -342,6 +343,7 @@ Page 3 of 4. [First page](index.md) | [Previous](index.page-2.md) | [Next](index
 - [weiyangzen/mbti-coding-agents](../repos/weiyangzen/mbti-coding-agents.md) -- status=distilled, freshness=current
 - [wellingfeng/ultragamestudio](../repos/wellingfeng/ultragamestudio.md) -- status=distilled, freshness=current
 - [wendy7756/vibe-coding-guide](../repos/wendy7756/vibe-coding-guide.md) -- status=distilled, freshness=current
+- [wholiver/metis](../repos/wholiver/metis.md) -- status=discovered, freshness=pending
 - [whut09/opencode-plusplus](../repos/whut09/opencode-plusplus.md) -- status=distilled, freshness=current
 - [wienerdog-ai/wienerdog](../repos/wienerdog-ai/wienerdog.md) -- status=distilled, freshness=current
 - [willynikes2/agent-orchestrator](../repos/willynikes2/agent-orchestrator.md) -- status=distilled, freshness=current
@@ -350,5 +352,3 @@ Page 3 of 4. [First page](index.md) | [Previous](index.page-2.md) | [Next](index
 - [with-geun/alive-analysis](../repos/with-geun/alive-analysis.md) -- status=distilled, freshness=current
 - [withastro/flue](../repos/withastro/flue.md) -- status=distilled, freshness=current
 - [workstream-labs/workstreams](../repos/workstream-labs/workstreams.md) -- status=distilled, freshness=current
-- [wrongstack/wrongstack](../repos/wrongstack/wrongstack.md) -- status=distilled, freshness=current
-- [wrtnlabs/autobe](../repos/wrtnlabs/autobe.md) -- status=distilled, freshness=current

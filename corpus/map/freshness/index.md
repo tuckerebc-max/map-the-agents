@@ -8,7 +8,7 @@ Page 1 of 3. [First page](index.md) | [Next](index.page-2.md)
 
 Current means the dossier matches the latest locally collected snapshot. A lookup does not check upstream HEAD. Freshness does not measure evidence depth; see `coverage` for that.
 
-## current (694)
+## current (691)
 
 - [101dotxyz/gpteam](../repos/101dotxyz/gpteam.md) [coverage: complete]
 - [1jehuang/jcode](../repos/1jehuang/jcode.md) [coverage: partial]
@@ -230,11 +230,8 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [leezhuuuuu/code-interpreter-api](../repos/leezhuuuuu/code-interpreter-api.md) [coverage: complete]
 - [legorobotdude/privatecode](../repos/legorobotdude/privatecode.md) [coverage: complete]
 - [lengff123/cursor-bridge](../repos/lengff123/cursor-bridge.md) [coverage: complete]
-- [letstri/druk](../repos/letstri/druk.md) [coverage: partial]
-- [letta-ai/letta-code](../repos/letta-ai/letta-code.md) [coverage: partial]
 - [lg-ai-exaone/exaone-3.0](../repos/lg-ai-exaone/exaone-3.0.md) [coverage: complete]
 - [lidangzzz/ai-coding-style-guides](../repos/lidangzzz/ai-coding-style-guides.md) [coverage: complete]
-- [lidge-jun/ima2-gen](../repos/lidge-jun/ima2-gen.md) [coverage: partial]
 - [lidge-jun/opencodex](../repos/lidge-jun/opencodex.md) [coverage: partial]
 - [limecloud/lime](../repos/limecloud/lime.md) [coverage: partial]
 - [linghungegeg/linghun](../repos/linghungegeg/linghun.md) [coverage: partial]
@@ -437,3 +434,6 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [ramonbgc/nl2iac](../repos/ramonbgc/nl2iac.md) [coverage: complete]
 - [raphaelregnier/vibe-annotations](../repos/raphaelregnier/vibe-annotations.md) [coverage: complete]
 - [rasbt/mini-coding-agent](../repos/rasbt/mini-coding-agent.md) [coverage: complete]
+- [rath-team/openrath](../repos/rath-team/openrath.md) [coverage: complete]
+- [ratnesh-181998/ai-engineer](../repos/ratnesh-181998/ai-engineer.md) [coverage: complete]
+- [rawwerks/recursive-coding-agents](../repos/rawwerks/recursive-coding-agents.md) [coverage: complete]

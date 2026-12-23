@@ -2,9 +2,6 @@
 
 Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3.md)
 
-- [rath-team/openrath](../repos/rath-team/openrath.md) [coverage: complete]
-- [ratnesh-181998/ai-engineer](../repos/ratnesh-181998/ai-engineer.md) [coverage: complete]
-- [rawwerks/recursive-coding-agents](../repos/rawwerks/recursive-coding-agents.md) [coverage: complete]
 - [razzant/claudexor](../repos/razzant/claudexor.md) [coverage: partial]
 - [rcarmo/piclaw](../repos/rcarmo/piclaw.md) [coverage: partial]
 - [ref-tools/ref-tools-mcp](../repos/ref-tools/ref-tools-mcp.md) [coverage: complete]
@@ -270,7 +267,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [zoo-code-org/zoo-code](../repos/zoo-code-org/zoo-code.md) [coverage: partial]
 - [zykjshadow/async](../repos/zykjshadow/async.md) [coverage: partial]
 
-## pending (44)
+## pending (46)
 
 - [aarondfrancis/counselors](../repos/aarondfrancis/counselors.md)
 - [aidreamy/co-sh](../repos/aidreamy/co-sh.md)
@@ -296,6 +293,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [matsumo0922/agent-gui-plugin](../repos/matsumo0922/agent-gui-plugin.md)
 - [mezmo/aura](../repos/mezmo/aura.md)
 - [microsoft/agensh](../repos/microsoft/agensh.md)
+- [mingbird/mingbird-agent](../repos/mingbird/mingbird-agent.md)
 - [moonbitlang/moonbit-docs](../repos/moonbitlang/moonbit-docs.md)
 - [mukundzha/hazzel](../repos/mukundzha/hazzel.md)
 - [nagisanzenin/init-agent](../repos/nagisanzenin/init-agent.md)
@@ -314,10 +312,11 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [tals/corgi](../repos/tals/corgi.md)
 - [tejas-soni/omnipilot](../repos/tejas-soni/omnipilot.md)
 - [tontinton/maki](../repos/tontinton/maki.md)
+- [wholiver/metis](../repos/wholiver/metis.md)
 - [wuke123222/omnicode-agent](../repos/wuke123222/omnicode-agent.md)
 - [xerv-org/swades-agent](../repos/xerv-org/swades-agent.md)
 
-## stale (281)
+## stale (283)
 
 - [agentsmesh/agentsmesh](../repos/agentsmesh/agentsmesh.md) [coverage: partial]
 - [agnusdei1207/opencode-orchestrator](../repos/agnusdei1207/opencode-orchestrator.md) [coverage: partial]
@@ -466,3 +465,5 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [eigent-ai/eigent](../repos/eigent-ai/eigent.md) [coverage: partial]
 - [electric-sql/electric](../repos/electric-sql/electric.md) [coverage: partial]
 - [elirantutia/vibeyard](../repos/elirantutia/vibeyard.md) [coverage: partial]
+- [elpsykongloo/paperbanana-pro](../repos/elpsykongloo/paperbanana-pro.md) [coverage: complete]
+- [emrgnt-cmplxty/automata](../repos/emrgnt-cmplxty/automata.md) [coverage: partial]
