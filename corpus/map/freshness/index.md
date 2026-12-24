@@ -8,7 +8,7 @@ Page 1 of 3. [First page](index.md) | [Next](index.page-2.md)
 
 Current means the dossier matches the latest locally collected snapshot. A lookup does not check upstream HEAD. Freshness does not measure evidence depth; see `coverage` for that.
 
-## current (691)
+## current (686)
 
 - [101dotxyz/gpteam](../repos/101dotxyz/gpteam.md) [coverage: complete]
 - [1jehuang/jcode](../repos/1jehuang/jcode.md) [coverage: partial]
@@ -232,11 +232,6 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [lengff123/cursor-bridge](../repos/lengff123/cursor-bridge.md) [coverage: complete]
 - [lg-ai-exaone/exaone-3.0](../repos/lg-ai-exaone/exaone-3.0.md) [coverage: complete]
 - [lidangzzz/ai-coding-style-guides](../repos/lidangzzz/ai-coding-style-guides.md) [coverage: complete]
-- [lidge-jun/opencodex](../repos/lidge-jun/opencodex.md) [coverage: partial]
-- [limecloud/lime](../repos/limecloud/lime.md) [coverage: partial]
-- [linghungegeg/linghun](../repos/linghungegeg/linghun.md) [coverage: partial]
-- [littlebearapps/untether](../repos/littlebearapps/untether.md) [coverage: partial]
-- [liu-hy/genomas](../repos/liu-hy/genomas.md) [coverage: complete]
 - [liumengxuan04/minicode](../repos/liumengxuan04/minicode.md) [coverage: partial]
 - [lnxpy/hey](../repos/lnxpy/hey.md) [coverage: complete]
 - [lnyo-cly/ai4j](../repos/lnyo-cly/ai4j.md) [coverage: partial]
@@ -437,3 +432,8 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [rath-team/openrath](../repos/rath-team/openrath.md) [coverage: complete]
 - [ratnesh-181998/ai-engineer](../repos/ratnesh-181998/ai-engineer.md) [coverage: complete]
 - [rawwerks/recursive-coding-agents](../repos/rawwerks/recursive-coding-agents.md) [coverage: complete]
+- [razzant/claudexor](../repos/razzant/claudexor.md) [coverage: partial]
+- [rcarmo/piclaw](../repos/rcarmo/piclaw.md) [coverage: partial]
+- [ref-tools/ref-tools-mcp](../repos/ref-tools/ref-tools-mcp.md) [coverage: complete]
+- [renaissance-innovation-labs/jacob-ai](../repos/renaissance-innovation-labs/jacob-ai.md) [coverage: complete]
+- [respeak-io/episko](../repos/respeak-io/episko.md) [coverage: partial]

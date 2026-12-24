@@ -1,9 +1,9 @@
 # liu-hy/genomas
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: none recorded
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit d6365a700794 @ 5c67da614f29c857
+Latest snapshot: commit 2d934e122f66 @ 3cee7f91159f1550
 
 ## Summary (orientation draft, not independently verified)
 

@@ -2,6 +2,7 @@
 
 Page 4 of 4. [First page](index.md) | [Previous](index.page-3.md)
 
+- [workstream-labs/workstreams](../repos/workstream-labs/workstreams.md) -- status=distilled, freshness=current
 - [wrongstack/wrongstack](../repos/wrongstack/wrongstack.md) -- status=distilled, freshness=current
 - [wrtnlabs/autobe](../repos/wrtnlabs/autobe.md) -- status=distilled, freshness=current
 - [wuke123222/omnicode-agent](../repos/wuke123222/omnicode-agent.md) -- status=discovered, freshness=pending

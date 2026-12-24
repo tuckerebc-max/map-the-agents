@@ -1,9 +1,9 @@
 # lidge-jun/opencodex
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: none recorded
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 9f7397ed1582 @ 37d187e8e70b0f0a
+Latest snapshot: commit c07e59a22903 @ fbd7375bedea2188
 
 ## Summary (orientation draft, not independently verified)
 

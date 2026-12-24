@@ -1,9 +1,9 @@
 # linghungegeg/linghun
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: agent
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 05d8457bd04a @ 64bad13006da78ed
+Latest snapshot: commit 74d26ea4559d @ 569763786c060d6d
 
 ## Summary (orientation draft, not independently verified)
 

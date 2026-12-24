@@ -218,31 +218,31 @@ Page 3 of 5. [First page](index.md) | [Previous](index.page-2.md) | [Next](index
 - [Mingbird (`mingbird`)](mingbird-9f8a0073e0.md) -- published+pages
 - [mini-coding-agent (`mini-coding-agent`)](mini-coding-agent-e27fee71fe.md) -- published+backing+pages
 - [Mini-Kode (`mini-kode`)](mini-kode-fd2edbab97.md) -- published+backing+pages
-- [MiniAgent (`miniagent`)](miniagent-46ad82c54f.md) -- published+backing
-- [MiniCode (`minicode`)](minicode-f3e8affa9d.md) -- published+backing
-- [mission-control (`mission-control`)](mission-control-67b7b26de9.md) -- published+backing
-- [Mistral Vibe (`mistral-vibe`)](mistral-vibe-eb94b37b31.md) -- published+backing
-- [Mixdog (`mixdog`)](mixdog-ab128c821d.md) -- published-only
-- [MLE-STAR-Open (`mle-star-open`)](mle-star-open-d5ae0077bc.md) -- published+backing
-- [Mobb (`mobb`)](mobb-9a84c4bfd8.md) -- published+backing
-- [MobileVC (`mobilevc`)](mobilevc-864e55e510.md) -- published+backing
-- [Mocha (`mocha`)](mocha-2cc34347ce.md) -- backing-only
-- [ModelCode (`modelcode`)](modelcode-3ed779ebcd.md) -- published+backing
-- [Moderne (`moderne`)](moderne-84204cdda7.md) -- published+backing
-- [Mole (`mole`)](mole-e18ebaabb9.md) -- backing-only
-- [momo-code (`momo-code`)](momo-code-c211f315f7.md) -- published+backing
-- [Monk (`monk`)](monk-9b550d15e2.md) -- published+backing
-- [MonkeyCode (`monkeycode`)](monkeycode-da44093bce.md) -- published+backing
-- [Monocle (`monocle`)](monocle-c9945a27fd.md) -- backing-only
-- [MoonBit Pilot (`moonbit-pilot`)](moonbit-pilot-af913d2394.md) -- backing-only
-- [Moore Threads AI Coding (`moore-threads-ai-coding`)](moore-threads-ai-coding-d51955aec6.md) -- published+backing
-- [MPLAB AI Coding Assistant (`mplab-ai-coding-assistant`)](mplab-ai-coding-assistant-400ddf2ded.md) -- published+backing
-- [Mql (`mql`)](mql-c6f1c2fc49.md) -- backing-only
-- [MSN-Flocking-Formation-Control (`msn-flocking-formation-control`)](msn-flocking-formation-control-6520ab7218.md) -- backing-only
-- [multi-agent-ai-sdr-flink-orchestrator (`multi-agent-ai-sdr-flink-orchestrator`)](multi-agent-ai-sdr-flink-orchestrator-758e71d451.md) -- backing-only
-- [Multi-Agent-AI-System (`multi-agent-ai-system`)](multi-agent-ai-system-70c0c68645.md) -- backing-only
-- [multi-agent-emergence-environments (`multi-agent-emergence-environments`)](multi-agent-emergence-environments-7b911c8677.md) -- backing-only
-- [Multi-Agent-Secops-Llm (`multi-agent-secops-llm`)](multi-agent-secops-llm-e3e5ddedc6.md) -- backing-only
+- [MiniAgent (`miniagent`)](miniagent-46ad82c54f.md) -- published+backing+pages
+- [MiniCode (`minicode`)](minicode-f3e8affa9d.md) -- published+backing+pages
+- [mission-control (`mission-control`)](mission-control-67b7b26de9.md) -- published+backing+pages
+- [Mistral Vibe (`mistral-vibe`)](mistral-vibe-eb94b37b31.md) -- published+backing+pages
+- [Mixdog (`mixdog`)](mixdog-ab128c821d.md) -- published+pages
+- [MLE-STAR-Open (`mle-star-open`)](mle-star-open-d5ae0077bc.md) -- published+backing+pages
+- [Mobb (`mobb`)](mobb-9a84c4bfd8.md) -- published+backing+pages
+- [MobileVC (`mobilevc`)](mobilevc-864e55e510.md) -- published+backing+pages
+- [Mocha (`mocha`)](mocha-2cc34347ce.md) -- backing+pages
+- [ModelCode (`modelcode`)](modelcode-3ed779ebcd.md) -- published+backing+pages
+- [Moderne (`moderne`)](moderne-84204cdda7.md) -- published+backing+pages
+- [Mole (`mole`)](mole-e18ebaabb9.md) -- backing+pages
+- [momo-code (`momo-code`)](momo-code-c211f315f7.md) -- published+backing+pages
+- [Monk (`monk`)](monk-9b550d15e2.md) -- published+backing+pages
+- [MonkeyCode (`monkeycode`)](monkeycode-da44093bce.md) -- published+backing+pages
+- [Monocle (`monocle`)](monocle-c9945a27fd.md) -- backing+pages
+- [MoonBit Pilot (`moonbit-pilot`)](moonbit-pilot-af913d2394.md) -- backing+pages
+- [Moore Threads AI Coding (`moore-threads-ai-coding`)](moore-threads-ai-coding-d51955aec6.md) -- published+backing+pages
+- [MPLAB AI Coding Assistant (`mplab-ai-coding-assistant`)](mplab-ai-coding-assistant-400ddf2ded.md) -- published+backing+pages
+- [Mql (`mql`)](mql-c6f1c2fc49.md) -- backing+pages
+- [MSN-Flocking-Formation-Control (`msn-flocking-formation-control`)](msn-flocking-formation-control-6520ab7218.md) -- backing+pages
+- [multi-agent-ai-sdr-flink-orchestrator (`multi-agent-ai-sdr-flink-orchestrator`)](multi-agent-ai-sdr-flink-orchestrator-758e71d451.md) -- backing+pages
+- [Multi-Agent-AI-System (`multi-agent-ai-system`)](multi-agent-ai-system-70c0c68645.md) -- backing+pages
+- [multi-agent-emergence-environments (`multi-agent-emergence-environments`)](multi-agent-emergence-environments-7b911c8677.md) -- backing+pages
+- [Multi-Agent-Secops-Llm (`multi-agent-secops-llm`)](multi-agent-secops-llm-e3e5ddedc6.md) -- backing+pages
 - [multi-agent-training-grpo (`multi-agent-training-grpo`)](multi-agent-training-grpo-f98af680a1.md) -- backing-only
 - [multi-agent-workflow-kit (`multi-agent-workflow-kit`)](multi-agent-workflow-kit-dc46df3cf0.md) -- published+backing
 - [Multiagent Debate (`multiagent-debate`)](multiagent-debate-7e2a79ff1c.md) -- backing-only

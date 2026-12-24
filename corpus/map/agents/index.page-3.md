@@ -291,6 +291,7 @@ Page 3 of 4. [First page](index.md) | [Previous](index.page-2.md) | [Next](index
 - [trafficguard/typedai](../repos/trafficguard/typedai.md) -- status=distilled, freshness=current
 - [trailhq/graft](../repos/trailhq/graft.md) -- status=distilled, freshness=current
 - [traycerai/traycer](../repos/traycerai/traycer.md) -- status=distilled, freshness=current
+- [tribgames/mixdog](../repos/tribgames/mixdog.md) -- status=discovered, freshness=pending
 - [truefoundry/trueforge](../repos/truefoundry/trueforge.md) -- status=distilled, freshness=current
 - [truffle-ai/dexto](../repos/truffle-ai/dexto.md) -- status=distilled, freshness=current
 - [trypear/pear-landing-page](../repos/trypear/pear-landing-page.md) -- status=distilled, freshness=current
@@ -351,4 +352,3 @@ Page 3 of 4. [First page](index.md) | [Previous](index.page-2.md) | [Next](index
 - [wisdomshell/codeshell-vscode](../repos/wisdomshell/codeshell-vscode.md) -- status=distilled, freshness=current
 - [with-geun/alive-analysis](../repos/with-geun/alive-analysis.md) -- status=distilled, freshness=current
 - [withastro/flue](../repos/withastro/flue.md) -- status=distilled, freshness=current
-- [workstream-labs/workstreams](../repos/workstream-labs/workstreams.md) -- status=distilled, freshness=current

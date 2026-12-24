@@ -2,11 +2,6 @@
 
 Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3.md)
 
-- [razzant/claudexor](../repos/razzant/claudexor.md) [coverage: partial]
-- [rcarmo/piclaw](../repos/rcarmo/piclaw.md) [coverage: partial]
-- [ref-tools/ref-tools-mcp](../repos/ref-tools/ref-tools-mcp.md) [coverage: complete]
-- [renaissance-innovation-labs/jacob-ai](../repos/renaissance-innovation-labs/jacob-ai.md) [coverage: complete]
-- [respeak-io/episko](../repos/respeak-io/episko.md) [coverage: partial]
 - [reyzenello/crewai-101](../repos/reyzenello/crewai-101.md) [coverage: complete]
 - [rivet-dev/sandbox-agent](../repos/rivet-dev/sandbox-agent.md) [coverage: partial]
 - [rizwan3d/stemcode](../repos/rizwan3d/stemcode.md) [coverage: complete]
@@ -267,7 +262,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [zoo-code-org/zoo-code](../repos/zoo-code-org/zoo-code.md) [coverage: partial]
 - [zykjshadow/async](../repos/zykjshadow/async.md) [coverage: partial]
 
-## pending (46)
+## pending (47)
 
 - [aarondfrancis/counselors](../repos/aarondfrancis/counselors.md)
 - [aidreamy/co-sh](../repos/aidreamy/co-sh.md)
@@ -312,11 +307,12 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [tals/corgi](../repos/tals/corgi.md)
 - [tejas-soni/omnipilot](../repos/tejas-soni/omnipilot.md)
 - [tontinton/maki](../repos/tontinton/maki.md)
+- [tribgames/mixdog](../repos/tribgames/mixdog.md)
 - [wholiver/metis](../repos/wholiver/metis.md)
 - [wuke123222/omnicode-agent](../repos/wuke123222/omnicode-agent.md)
 - [xerv-org/swades-agent](../repos/xerv-org/swades-agent.md)
 
-## stale (283)
+## stale (288)
 
 - [agentsmesh/agentsmesh](../repos/agentsmesh/agentsmesh.md) [coverage: partial]
 - [agnusdei1207/opencode-orchestrator](../repos/agnusdei1207/opencode-orchestrator.md) [coverage: partial]
@@ -467,3 +463,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [elirantutia/vibeyard](../repos/elirantutia/vibeyard.md) [coverage: partial]
 - [elpsykongloo/paperbanana-pro](../repos/elpsykongloo/paperbanana-pro.md) [coverage: complete]
 - [emrgnt-cmplxty/automata](../repos/emrgnt-cmplxty/automata.md) [coverage: partial]
+- [eneskirca/nodeterm](../repos/eneskirca/nodeterm.md) [coverage: partial]
+- [enola-labs/enola](../repos/enola-labs/enola.md) [coverage: partial]
+- [esengine/deepseek-reasonix](../repos/esengine/deepseek-reasonix.md) [coverage: partial]
+- [exqqstar/exagent](../repos/exqqstar/exagent.md) [coverage: partial]

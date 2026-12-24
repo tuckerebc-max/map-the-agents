@@ -1,9 +1,9 @@
 # limecloud/lime
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: agent
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 580022b574cb @ abaebea4bce76cc8
+Latest snapshot: commit ed21e0870ee1 @ 900b64751a61ab3c
 
 ## Summary (orientation draft, not independently verified)
 

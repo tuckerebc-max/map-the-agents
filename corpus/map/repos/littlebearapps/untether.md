@@ -1,9 +1,9 @@
 # littlebearapps/untether
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: multiplexer
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 4285dad5a12e @ 0436e3cf05c6d927
+Latest snapshot: commit 25739248b336 @ 6bdc17cf10565177
 
 ## Summary (orientation draft, not independently verified)
 

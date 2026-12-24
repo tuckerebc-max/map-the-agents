@@ -402,6 +402,7 @@
 - [tom-doerr/vim_codex](../repos/tom-doerr/vim_codex.md)
 - [tontinton/maki](../repos/tontinton/maki.md)
 - [trailhq/graft](../repos/trailhq/graft.md)
+- [tribgames/mixdog](../repos/tribgames/mixdog.md)
 - [trypear/pear-landing-page](../repos/trypear/pear-landing-page.md)
 - [trypromptly/llmstack](../repos/trypromptly/llmstack.md)
 - [tuo-lei/vibe-replay](../repos/tuo-lei/vibe-replay.md)

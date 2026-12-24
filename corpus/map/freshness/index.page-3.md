@@ -2,10 +2,6 @@
 
 Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 
-- [eneskirca/nodeterm](../repos/eneskirca/nodeterm.md) [coverage: partial]
-- [enola-labs/enola](../repos/enola-labs/enola.md) [coverage: partial]
-- [esengine/deepseek-reasonix](../repos/esengine/deepseek-reasonix.md) [coverage: partial]
-- [exqqstar/exagent](../repos/exqqstar/exagent.md) [coverage: partial]
 - [factory-ai/factory](../repos/factory-ai/factory.md) [coverage: complete]
 - [failproofai/failproofai](../repos/failproofai/failproofai.md) [coverage: partial]
 - [feiskyer/koder](../repos/feiskyer/koder.md) [coverage: partial]
@@ -136,6 +132,11 @@ Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 - [leox255/loopsy](../repos/leox255/loopsy.md) [coverage: partial]
 - [letstri/druk](../repos/letstri/druk.md) [coverage: partial]
 - [letta-ai/letta-code](../repos/letta-ai/letta-code.md) [coverage: partial]
+- [lidge-jun/opencodex](../repos/lidge-jun/opencodex.md) [coverage: partial]
+- [limecloud/lime](../repos/limecloud/lime.md) [coverage: partial]
+- [linghungegeg/linghun](../repos/linghungegeg/linghun.md) [coverage: partial]
+- [littlebearapps/untether](../repos/littlebearapps/untether.md) [coverage: partial]
+- [liu-hy/genomas](../repos/liu-hy/genomas.md) [coverage: complete]
 
 ## refresh-failed (79)
 

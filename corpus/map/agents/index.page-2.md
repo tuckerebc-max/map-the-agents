@@ -227,11 +227,11 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [lg-ai-exaone/exaone-3.0](../repos/lg-ai-exaone/exaone-3.0.md) -- status=distilled, freshness=current
 - [lidangzzz/ai-coding-style-guides](../repos/lidangzzz/ai-coding-style-guides.md) -- status=distilled, freshness=current
 - [lidge-jun/ima2-gen](../repos/lidge-jun/ima2-gen.md) -- status=distilled, freshness=refresh-failed
-- [lidge-jun/opencodex](../repos/lidge-jun/opencodex.md) -- status=distilled, freshness=current
-- [limecloud/lime](../repos/limecloud/lime.md) -- status=distilled, freshness=current
-- [linghungegeg/linghun](../repos/linghungegeg/linghun.md) -- status=distilled, freshness=current
-- [littlebearapps/untether](../repos/littlebearapps/untether.md) -- status=distilled, freshness=current
-- [liu-hy/genomas](../repos/liu-hy/genomas.md) -- status=distilled, freshness=current
+- [lidge-jun/opencodex](../repos/lidge-jun/opencodex.md) -- status=distilled, freshness=stale
+- [limecloud/lime](../repos/limecloud/lime.md) -- status=distilled, freshness=stale
+- [linghungegeg/linghun](../repos/linghungegeg/linghun.md) -- status=distilled, freshness=stale
+- [littlebearapps/untether](../repos/littlebearapps/untether.md) -- status=distilled, freshness=stale
+- [liu-hy/genomas](../repos/liu-hy/genomas.md) -- status=distilled, freshness=stale
 - [liumengxuan04/minicode](../repos/liumengxuan04/minicode.md) -- status=distilled, freshness=current
 - [lnxpy/hey](../repos/lnxpy/hey.md) -- status=distilled, freshness=current
 - [lnyo-cly/ai4j](../repos/lnyo-cly/ai4j.md) -- status=distilled, freshness=current
