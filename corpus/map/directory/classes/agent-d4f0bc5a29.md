@@ -382,7 +382,6 @@
 - [mycoder](../entries/mycoder-1a9f306539.md)
 - [myflicker](../entries/myflicker-1d71cd69a7.md)
 - [naixt](../entries/naixt-72419d6648.md)
-- [nano-bots](../entries/nano-bots-949880da0c.md)
 - [nanocoder](../entries/nanocoder-c250095568.md)
 - [nanomuse](../entries/nanomuse-6a7fe783de.md)
 - [nefi](../entries/nefi-ec4a5e02f3.md)

@@ -1,9 +1,9 @@
 # lnxpy/hey
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: none recorded
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 9b1b2ab680a4 @ f65bf68cccf6626a
+Latest snapshot: commit 5e320606f83d @ 536ed71c5200b45b
 
 ## Summary (orientation draft, not independently verified)
 

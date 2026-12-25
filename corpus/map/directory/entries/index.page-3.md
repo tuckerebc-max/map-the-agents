@@ -243,31 +243,31 @@ Page 3 of 5. [First page](index.md) | [Previous](index.page-2.md) | [Next](index
 - [Multi-Agent-AI-System (`multi-agent-ai-system`)](multi-agent-ai-system-70c0c68645.md) -- backing+pages
 - [multi-agent-emergence-environments (`multi-agent-emergence-environments`)](multi-agent-emergence-environments-7b911c8677.md) -- backing+pages
 - [Multi-Agent-Secops-Llm (`multi-agent-secops-llm`)](multi-agent-secops-llm-e3e5ddedc6.md) -- backing+pages
-- [multi-agent-training-grpo (`multi-agent-training-grpo`)](multi-agent-training-grpo-f98af680a1.md) -- backing-only
-- [multi-agent-workflow-kit (`multi-agent-workflow-kit`)](multi-agent-workflow-kit-dc46df3cf0.md) -- published+backing
-- [Multiagent Debate (`multiagent-debate`)](multiagent-debate-7e2a79ff1c.md) -- backing-only
-- [Multiagentworkflow (`multiagentworkflow`)](multiagentworkflow-aec2b7fc26.md) -- backing-only
-- [multiplayer (`multiplayer`)](multiplayer-2d39f94fb9.md) -- published+backing
-- [Multistack (`multistack`)](multistack-13ef186250.md) -- published-only
-- [Munder Difflin (`munder-difflin`)](munder-difflin-1f94ed717c.md) -- published+backing
-- [Murmell (`murmell`)](murmell-094def63a8.md) -- published+backing
-- [Muse Code (`muse-code`)](muse-code-7fba317ff2.md) -- backing-only
-- [mutable.ai (`mutableai`)](mutableai-71d5427296.md) -- backing-only
-- [MutahunterAI (`mutahunterai`)](mutahunterai-bdb36f2aab.md) -- published+backing
-- [MutyAgent – AI Agent (`mutyagent-ai-agent`)](mutyagent-ai-agent-8276895cf6.md) -- published+backing
-- [mux (`mux`)](mux-99830b20a9.md) -- published+backing
-- [Mux (Rust) (`mux-rs`)](mux-rs-0bddeb48ea.md) -- published-only
-- [MyCoder (`mycoder`)](mycoder-1a9f306539.md) -- published+backing
-- [MyFlicker (`myflicker`)](myflicker-1d71cd69a7.md) -- published+backing
-- [Naixt (`naixt`)](naixt-72419d6648.md) -- published+backing
-- [Nano-Bots (`nano-bots`)](nano-bots-949880da0c.md) -- backing-only
-- [NanoClaw (`nanoclaw`)](nanoclaw-8028a2cf6d.md) -- published-only
-- [Nanocoder (`nanocoder`)](nanocoder-c250095568.md) -- published+backing
-- [nanoMuse (`nanomuse`)](nanomuse-6a7fe783de.md) -- published-only
-- [nasiko (`nasiko`)](nasiko-3bc62fd5ea.md) -- backing-only
-- [Needle2 (`needle2`)](needle2-c7929e79b1.md) -- backing-only
-- [nefi (`nefi`)](nefi-ec4a5e02f3.md) -- published+backing
-- [nehemiah (`nehemiah`)](nehemiah-6c0a1e944e.md) -- backing-only
+- [multi-agent-training-grpo (`multi-agent-training-grpo`)](multi-agent-training-grpo-f98af680a1.md) -- backing+pages
+- [multi-agent-workflow-kit (`multi-agent-workflow-kit`)](multi-agent-workflow-kit-dc46df3cf0.md) -- published+backing+pages
+- [Multiagent Debate (`multiagent-debate`)](multiagent-debate-7e2a79ff1c.md) -- backing+pages
+- [Multiagentworkflow (`multiagentworkflow`)](multiagentworkflow-aec2b7fc26.md) -- backing+pages
+- [multiplayer (`multiplayer`)](multiplayer-2d39f94fb9.md) -- published+backing+pages
+- [Multistack (`multistack`)](multistack-13ef186250.md) -- published+pages
+- [Munder Difflin (`munder-difflin`)](munder-difflin-1f94ed717c.md) -- published+backing+pages
+- [Murmell (`murmell`)](murmell-094def63a8.md) -- published+backing+pages
+- [Muse Code (`muse-code`)](muse-code-7fba317ff2.md) -- backing+pages
+- [mutable.ai (`mutableai`)](mutableai-71d5427296.md) -- backing+pages
+- [MutahunterAI (`mutahunterai`)](mutahunterai-bdb36f2aab.md) -- published+backing+pages
+- [MutyAgent – AI Agent (`mutyagent-ai-agent`)](mutyagent-ai-agent-8276895cf6.md) -- published+backing+pages
+- [mux (`mux`)](mux-99830b20a9.md) -- published+backing+pages
+- [Mux (Rust) (`mux-rs`)](mux-rs-0bddeb48ea.md) -- published+pages
+- [MyCoder (`mycoder`)](mycoder-1a9f306539.md) -- published+backing+pages
+- [MyFlicker (`myflicker`)](myflicker-1d71cd69a7.md) -- published+backing+pages
+- [Naixt (`naixt`)](naixt-72419d6648.md) -- published+backing+pages
+- [Nano-Bots (`nano-bots`)](nano-bots-949880da0c.md) -- backing+pages
+- [NanoClaw (`nanoclaw`)](nanoclaw-8028a2cf6d.md) -- published+pages
+- [Nanocoder (`nanocoder`)](nanocoder-c250095568.md) -- published+backing+pages
+- [nanoMuse (`nanomuse`)](nanomuse-6a7fe783de.md) -- published+pages
+- [nasiko (`nasiko`)](nasiko-3bc62fd5ea.md) -- backing+pages
+- [Needle2 (`needle2`)](needle2-c7929e79b1.md) -- backing+pages
+- [nefi (`nefi`)](nefi-ec4a5e02f3.md) -- published+backing+pages
+- [nehemiah (`nehemiah`)](nehemiah-6c0a1e944e.md) -- backing+pages
 - [NeoCode (`neocode`)](neocode-322badab43.md) -- published+backing
 - [Neovate Code (`neovate-code`)](neovate-code-687008cefc.md) -- published+backing
 - [NetEase Youdao Lobster (`netease-youdao-lobster`)](netease-youdao-lobster-9fc87140e4.md) -- backing-only

@@ -2,9 +2,6 @@
 
 Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3.md)
 
-- [reyzenello/crewai-101](../repos/reyzenello/crewai-101.md) [coverage: complete]
-- [rivet-dev/sandbox-agent](../repos/rivet-dev/sandbox-agent.md) [coverage: partial]
-- [rizwan3d/stemcode](../repos/rizwan3d/stemcode.md) [coverage: complete]
 - [roberto-mello/lavra](../repos/roberto-mello/lavra.md) [coverage: partial]
 - [robzilla1738/harness-terminal](../repos/robzilla1738/harness-terminal.md) [coverage: partial]
 - [rokoss21/iosm-cli](../repos/rokoss21/iosm-cli.md) [coverage: partial]
@@ -262,7 +259,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [zoo-code-org/zoo-code](../repos/zoo-code-org/zoo-code.md) [coverage: partial]
 - [zykjshadow/async](../repos/zykjshadow/async.md) [coverage: partial]
 
-## pending (47)
+## pending (48)
 
 - [aarondfrancis/counselors](../repos/aarondfrancis/counselors.md)
 - [aidreamy/co-sh](../repos/aidreamy/co-sh.md)
@@ -292,6 +289,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [moonbitlang/moonbit-docs](../repos/moonbitlang/moonbit-docs.md)
 - [mukundzha/hazzel](../repos/mukundzha/hazzel.md)
 - [nagisanzenin/init-agent](../repos/nagisanzenin/init-agent.md)
+- [nano-muse/nanomuse](../repos/nano-muse/nanomuse.md)
 - [nousresearch/hermes-agent](../repos/nousresearch/hermes-agent.md)
 - [nvidia/nemo-agent-toolkit](../repos/nvidia/nemo-agent-toolkit.md)
 - [prapaa-ai/agav](../repos/prapaa-ai/agav.md)
@@ -312,7 +310,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [wuke123222/omnicode-agent](../repos/wuke123222/omnicode-agent.md)
 - [xerv-org/swades-agent](../repos/xerv-org/swades-agent.md)
 
-## stale (288)
+## stale (291)
 
 - [agentsmesh/agentsmesh](../repos/agentsmesh/agentsmesh.md) [coverage: partial]
 - [agnusdei1207/opencode-orchestrator](../repos/agnusdei1207/opencode-orchestrator.md) [coverage: partial]
@@ -467,3 +465,6 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [enola-labs/enola](../repos/enola-labs/enola.md) [coverage: partial]
 - [esengine/deepseek-reasonix](../repos/esengine/deepseek-reasonix.md) [coverage: partial]
 - [exqqstar/exagent](../repos/exqqstar/exagent.md) [coverage: partial]
+- [factory-ai/factory](../repos/factory-ai/factory.md) [coverage: complete]
+- [failproofai/failproofai](../repos/failproofai/failproofai.md) [coverage: partial]
+- [feiskyer/koder](../repos/feiskyer/koder.md) [coverage: partial]

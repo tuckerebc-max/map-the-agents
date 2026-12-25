@@ -232,9 +232,9 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [linghungegeg/linghun](../repos/linghungegeg/linghun.md) -- status=distilled, freshness=stale
 - [littlebearapps/untether](../repos/littlebearapps/untether.md) -- status=distilled, freshness=stale
 - [liu-hy/genomas](../repos/liu-hy/genomas.md) -- status=distilled, freshness=stale
-- [liumengxuan04/minicode](../repos/liumengxuan04/minicode.md) -- status=distilled, freshness=current
-- [lnxpy/hey](../repos/lnxpy/hey.md) -- status=distilled, freshness=current
-- [lnyo-cly/ai4j](../repos/lnyo-cly/ai4j.md) -- status=distilled, freshness=current
+- [liumengxuan04/minicode](../repos/liumengxuan04/minicode.md) -- status=distilled, freshness=stale
+- [lnxpy/hey](../repos/lnxpy/hey.md) -- status=distilled, freshness=stale
+- [lnyo-cly/ai4j](../repos/lnyo-cly/ai4j.md) -- status=distilled, freshness=stale
 - [locoremind/locooperator](../repos/locoremind/locooperator.md) -- status=distilled, freshness=current
 - [locoremind/locotrainer](../repos/locoremind/locotrainer.md) -- status=distilled, freshness=current
 - [loganthorneloe/ai-for-software-engineers](../repos/loganthorneloe/ai-for-software-engineers.md) -- status=distilled, freshness=current
@@ -323,6 +323,7 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [nahimnasser/pu](../repos/nahimnasser/pu.md) -- status=distilled, freshness=current
 - [nam271212/strategic-advisor-orchestrator](../repos/nam271212/strategic-advisor-orchestrator.md) -- status=distilled, freshness=current
 - [nano-collective/nanocoder](../repos/nano-collective/nanocoder.md) -- status=distilled, freshness=current
+- [nano-muse/nanomuse](../repos/nano-muse/nanomuse.md) -- status=discovered, freshness=pending
 - [nanocoai/nanoclaw](../repos/nanocoai/nanoclaw.md) -- status=distilled, freshness=current
 - [nanonets/graft](../repos/nanonets/graft.md) -- status=blocked, freshness=refresh-failed
 - [narcooo/inkos](../repos/narcooo/inkos.md) -- status=distilled, freshness=current
@@ -351,4 +352,3 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [obra/coderabbit-review-helper](../repos/obra/coderabbit-review-helper.md) -- status=distilled, freshness=current
 - [obra/smallest-agent](../repos/obra/smallest-agent.md) -- status=distilled, freshness=current
 - [ocean-luna/hmrag](../repos/ocean-luna/hmrag.md) -- status=distilled, freshness=current
-- [ochyai/vibe-local](../repos/ochyai/vibe-local.md) -- status=distilled, freshness=current

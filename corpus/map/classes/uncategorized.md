@@ -301,6 +301,7 @@
 - [nadinelipeiyu-jpg/ai-vibe-coding-notes-form-threads](../repos/nadinelipeiyu-jpg/ai-vibe-coding-notes-form-threads.md)
 - [nagisanzenin/init-agent](../repos/nagisanzenin/init-agent.md)
 - [nam271212/strategic-advisor-orchestrator](../repos/nam271212/strategic-advisor-orchestrator.md)
+- [nano-muse/nanomuse](../repos/nano-muse/nanomuse.md)
 - [nanonets/graft](../repos/nanonets/graft.md)
 - [narenmanoharan/gpt-code-assistant](../repos/narenmanoharan/gpt-code-assistant.md)
 - [nasiko-labs/nasiko](../repos/nasiko-labs/nasiko.md)

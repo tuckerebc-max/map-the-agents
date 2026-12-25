@@ -1,9 +1,9 @@
 # lnyo-cly/ai4j
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: agent
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit ba6b79738535 @ 5d55cba7d712ee44
+Latest snapshot: commit 3aa3492afced @ dc2ab9731c76f8a4
 
 ## Summary (orientation draft, not independently verified)
 

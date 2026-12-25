@@ -1,9 +1,9 @@
 # liumengxuan04/minicode
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: agent
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 40413758cc12 @ 45c51cd2158f37a9
+Latest snapshot: commit 6dad332bd6e3 @ 9ec5d1678c434b9f
 
 ## Summary (orientation draft, not independently verified)
 

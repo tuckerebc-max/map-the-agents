@@ -352,6 +352,7 @@
 - [multiagentworkflow](../entries/multiagentworkflow-aec2b7fc26.md)
 - [muse-code](../entries/muse-code-7fba317ff2.md)
 - [mutableai](../entries/mutableai-71d5427296.md)
+- [nano-bots](../entries/nano-bots-949880da0c.md)
 - [nasiko](../entries/nasiko-3bc62fd5ea.md)
 - [needle2](../entries/needle2-c7929e79b1.md)
 - [nehemiah](../entries/nehemiah-6c0a1e944e.md)

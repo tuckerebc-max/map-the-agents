@@ -8,7 +8,7 @@ Page 1 of 3. [First page](index.md) | [Next](index.page-2.md)
 
 Current means the dossier matches the latest locally collected snapshot. A lookup does not check upstream HEAD. Freshness does not measure evidence depth; see `coverage` for that.
 
-## current (686)
+## current (683)
 
 - [101dotxyz/gpteam](../repos/101dotxyz/gpteam.md) [coverage: complete]
 - [1jehuang/jcode](../repos/1jehuang/jcode.md) [coverage: partial]
@@ -232,9 +232,6 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [lengff123/cursor-bridge](../repos/lengff123/cursor-bridge.md) [coverage: complete]
 - [lg-ai-exaone/exaone-3.0](../repos/lg-ai-exaone/exaone-3.0.md) [coverage: complete]
 - [lidangzzz/ai-coding-style-guides](../repos/lidangzzz/ai-coding-style-guides.md) [coverage: complete]
-- [liumengxuan04/minicode](../repos/liumengxuan04/minicode.md) [coverage: partial]
-- [lnxpy/hey](../repos/lnxpy/hey.md) [coverage: complete]
-- [lnyo-cly/ai4j](../repos/lnyo-cly/ai4j.md) [coverage: partial]
 - [locoremind/locooperator](../repos/locoremind/locooperator.md) [coverage: complete]
 - [locoremind/locotrainer](../repos/locoremind/locotrainer.md) [coverage: complete]
 - [loganthorneloe/ai-for-software-engineers](../repos/loganthorneloe/ai-for-software-engineers.md) [coverage: complete]
@@ -437,3 +434,6 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [ref-tools/ref-tools-mcp](../repos/ref-tools/ref-tools-mcp.md) [coverage: complete]
 - [renaissance-innovation-labs/jacob-ai](../repos/renaissance-innovation-labs/jacob-ai.md) [coverage: complete]
 - [respeak-io/episko](../repos/respeak-io/episko.md) [coverage: partial]
+- [reyzenello/crewai-101](../repos/reyzenello/crewai-101.md) [coverage: complete]
+- [rivet-dev/sandbox-agent](../repos/rivet-dev/sandbox-agent.md) [coverage: partial]
+- [rizwan3d/stemcode](../repos/rizwan3d/stemcode.md) [coverage: complete]
