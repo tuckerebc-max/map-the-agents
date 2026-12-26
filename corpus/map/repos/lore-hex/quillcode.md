@@ -1,9 +1,9 @@
 # lore-hex/quillcode
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: agent
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 9f412834f0d6 @ c9647230348e1d7f
+Latest snapshot: commit 774e1506df30 @ 3f82cbac72ae19f5
 
 ## Summary (orientation draft, not independently verified)
 

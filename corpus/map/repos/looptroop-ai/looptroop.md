@@ -1,9 +1,9 @@
 # looptroop-ai/looptroop
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: multiplexer
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit b96f5448251c @ 3f7a06becba16b57
+Latest snapshot: commit 2b61d13fe1be @ 54940ca0428ce7cd
 
 ## Summary (orientation draft, not independently verified)
 

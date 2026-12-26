@@ -2,9 +2,6 @@
 
 Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 
-- [firetix/vibe-coding-penetration-tester](../repos/firetix/vibe-coding-penetration-tester.md) [coverage: partial]
-- [fission-ai/openspec](../repos/fission-ai/openspec.md) [coverage: partial]
-- [fivetaku/kkirikkiri](../repos/fivetaku/kkirikkiri.md) [coverage: partial]
 - [foundationagents/metagpt](../repos/foundationagents/metagpt.md) [coverage: partial]
 - [fredericvan/pku_mdagent](../repos/fredericvan/pku_mdagent.md) [coverage: partial]
 - [fstandhartinger/ralph-wiggum](../repos/fstandhartinger/ralph-wiggum.md) [coverage: partial]
@@ -137,6 +134,10 @@ Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 - [liumengxuan04/minicode](../repos/liumengxuan04/minicode.md) [coverage: partial]
 - [lnxpy/hey](../repos/lnxpy/hey.md) [coverage: complete]
 - [lnyo-cly/ai4j](../repos/lnyo-cly/ai4j.md) [coverage: partial]
+- [loganthorneloe/ai-for-software-engineers](../repos/loganthorneloe/ai-for-software-engineers.md) [coverage: complete]
+- [longngn204/local-coding-agent](../repos/longngn204/local-coding-agent.md) [coverage: partial]
+- [looptroop-ai/looptroop](../repos/looptroop-ai/looptroop.md) [coverage: partial]
+- [lore-hex/quillcode](../repos/lore-hex/quillcode.md) [coverage: partial]
 
 ## refresh-failed (79)
 

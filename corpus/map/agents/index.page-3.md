@@ -2,6 +2,7 @@
 
 Page 3 of 4. [First page](index.md) | [Previous](index.page-2.md) | [Next](index.page-4.md)
 
+- [ocean-luna/hmrag](../repos/ocean-luna/hmrag.md) -- status=distilled, freshness=current
 - [ochyai/vibe-local](../repos/ochyai/vibe-local.md) -- status=distilled, freshness=current
 - [ofekron/better-agent](../repos/ofekron/better-agent.md) -- status=blocked, freshness=refresh-failed
 - [ogulcancelik/pi-extensions](../repos/ogulcancelik/pi-extensions.md) -- status=distilled, freshness=current
@@ -351,4 +352,3 @@ Page 3 of 4. [First page](index.md) | [Previous](index.page-2.md) | [Next](index
 - [willynikes2/agent-orchestrator](../repos/willynikes2/agent-orchestrator.md) -- status=distilled, freshness=current
 - [winfunc/opcode](../repos/winfunc/opcode.md) -- status=distilled, freshness=current
 - [wisdomshell/codeshell-vscode](../repos/wisdomshell/codeshell-vscode.md) -- status=distilled, freshness=current
-- [with-geun/alive-analysis](../repos/with-geun/alive-analysis.md) -- status=distilled, freshness=current

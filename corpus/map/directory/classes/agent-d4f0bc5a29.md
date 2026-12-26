@@ -387,7 +387,6 @@
 - [nefi](../entries/nefi-ec4a5e02f3.md)
 - [neocode](../entries/neocode-322badab43.md)
 - [neovate-code](../entries/neovate-code-687008cefc.md)
-- [netease-youdao-lobster](../entries/netease-youdao-lobster-9fc87140e4.md)
 - [netlify-ai](../entries/netlify-ai-25768d97af.md)
 - [neuralinverse](../entries/neuralinverse-0c1e9a7bd5.md)
 - [nl2iac](../entries/nl2iac-77caaa7486.md)

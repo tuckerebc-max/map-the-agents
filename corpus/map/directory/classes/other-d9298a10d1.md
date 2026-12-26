@@ -356,6 +356,7 @@
 - [nasiko](../entries/nasiko-3bc62fd5ea.md)
 - [needle2](../entries/needle2-c7929e79b1.md)
 - [nehemiah](../entries/nehemiah-6c0a1e944e.md)
+- [netease-youdao-lobster](../entries/netease-youdao-lobster-9fc87140e4.md)
 - [next-ai-starter](../entries/next-ai-starter-391e744977.md)
 - [nlp-with-llms](../entries/nlp-with-llms-8b375af843.md)
 - [no-fate-ai](../entries/no-fate-ai-3d875a74e1.md)

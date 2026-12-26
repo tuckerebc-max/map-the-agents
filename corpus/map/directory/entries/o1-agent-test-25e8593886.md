@@ -2,7 +2,7 @@
 
 [Back to directory index](../index.md)
 
-Directory membership: backing-only.
+Directory membership: backing+pages.
 
 - Category: other
 - Provider/maker: alexmoses
@@ -22,6 +22,8 @@ Repository map entry: [alexmoses/o1_agent_test](../../repos/alexmoses/o1_agent_t
 
 ## Description
 
-(backing feed `description`, not a verified repo-code finding)
-o1_Agent_Test is a minimal personal experiment that chains multiple OpenAI system roles to produce focused answers, wrapped in a small web app. The repository contains a handful of Python files and te
-Sources: [backing feed @ 59c63290fc63](https://github.com/prime-radiant-inc/alltheagents.org/blob/59c63290fc6391f18c769634a4982f7f5e63fe99/_data/agents.json)
+Highlight (site page `what_makes_it_special`): Builds a multi-agent flow using OpenAI with multiple system roles to synthesize focused, context-aware answers. Includes a web wrapper for hosting the multi-agent system.
+
+(captured site page body (agents/o1-agent-test.md), not a verified repo-code finding)
+o1_Agent_Test is a minimal personal experiment that chains multiple OpenAI system roles to produce focused answers, wrapped in a small web app. The repository contains a handful of Python files and templates with no setup documentation, license, releases, or community engagement. Despite the o1-branded name, the README describes a GPT-4o multi-agent test, suggesting the repository was repurposed without documentation. With four commits and no activity since late 2024, it functions as an abandoned prototype rather than a usable tool.
+Sources: [backing feed @ 59c63290fc63](https://github.com/prime-radiant-inc/alltheagents.org/blob/59c63290fc6391f18c769634a4982f7f5e63fe99/_data/agents.json); [site page @ 59c63290fc63](https://github.com/prime-radiant-inc/alltheagents.org/blob/59c63290fc6391f18c769634a4982f7f5e63fe99/agents/o1-agent-test.md)

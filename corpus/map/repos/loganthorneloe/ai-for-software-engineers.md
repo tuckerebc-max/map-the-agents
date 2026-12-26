@@ -1,9 +1,9 @@
 # loganthorneloe/ai-for-software-engineers
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: none recorded
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit be0823d71945 @ 3893faae38798e6a
+Latest snapshot: commit d46ddd7f95b0 @ c69a5451962cb2c1
 
 ## Summary (orientation draft, not independently verified)
 

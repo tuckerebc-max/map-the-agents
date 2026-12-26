@@ -8,7 +8,7 @@ Page 1 of 3. [First page](index.md) | [Next](index.page-2.md)
 
 Current means the dossier matches the latest locally collected snapshot. A lookup does not check upstream HEAD. Freshness does not measure evidence depth; see `coverage` for that.
 
-## current (683)
+## current (679)
 
 - [101dotxyz/gpteam](../repos/101dotxyz/gpteam.md) [coverage: complete]
 - [1jehuang/jcode](../repos/1jehuang/jcode.md) [coverage: partial]
@@ -234,10 +234,6 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [lidangzzz/ai-coding-style-guides](../repos/lidangzzz/ai-coding-style-guides.md) [coverage: complete]
 - [locoremind/locooperator](../repos/locoremind/locooperator.md) [coverage: complete]
 - [locoremind/locotrainer](../repos/locoremind/locotrainer.md) [coverage: complete]
-- [loganthorneloe/ai-for-software-engineers](../repos/loganthorneloe/ai-for-software-engineers.md) [coverage: complete]
-- [longngn204/local-coding-agent](../repos/longngn204/local-coding-agent.md) [coverage: partial]
-- [looptroop-ai/looptroop](../repos/looptroop-ai/looptroop.md) [coverage: partial]
-- [lore-hex/quillcode](../repos/lore-hex/quillcode.md) [coverage: partial]
 - [lostintangent/conduit-release](../repos/lostintangent/conduit-release.md) [coverage: complete]
 - [luangjokaj/wordpressify](../repos/luangjokaj/wordpressify.md) [coverage: complete]
 - [lucagazzola/forgeo](../repos/lucagazzola/forgeo.md) [coverage: partial]
@@ -437,3 +433,7 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [reyzenello/crewai-101](../repos/reyzenello/crewai-101.md) [coverage: complete]
 - [rivet-dev/sandbox-agent](../repos/rivet-dev/sandbox-agent.md) [coverage: partial]
 - [rizwan3d/stemcode](../repos/rizwan3d/stemcode.md) [coverage: complete]
+- [roberto-mello/lavra](../repos/roberto-mello/lavra.md) [coverage: partial]
+- [robzilla1738/harness-terminal](../repos/robzilla1738/harness-terminal.md) [coverage: partial]
+- [rokoss21/iosm-cli](../repos/rokoss21/iosm-cli.md) [coverage: partial]
+- [roocodeinc/roo-code](../repos/roocodeinc/roo-code.md) [coverage: partial]

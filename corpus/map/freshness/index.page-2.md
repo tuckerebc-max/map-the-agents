@@ -2,10 +2,6 @@
 
 Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3.md)
 
-- [roberto-mello/lavra](../repos/roberto-mello/lavra.md) [coverage: partial]
-- [robzilla1738/harness-terminal](../repos/robzilla1738/harness-terminal.md) [coverage: partial]
-- [rokoss21/iosm-cli](../repos/rokoss21/iosm-cli.md) [coverage: partial]
-- [roocodeinc/roo-code](../repos/roocodeinc/roo-code.md) [coverage: partial]
 - [roocodeinc/roo-code-docs](../repos/roocodeinc/roo-code-docs.md) [coverage: partial]
 - [rookedsysc/kanvibe](../repos/rookedsysc/kanvibe.md) [coverage: partial]
 - [rowboatlabs/rowboat](../repos/rowboatlabs/rowboat.md) [coverage: partial]
@@ -259,7 +255,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [zoo-code-org/zoo-code](../repos/zoo-code-org/zoo-code.md) [coverage: partial]
 - [zykjshadow/async](../repos/zykjshadow/async.md) [coverage: partial]
 
-## pending (48)
+## pending (49)
 
 - [aarondfrancis/counselors](../repos/aarondfrancis/counselors.md)
 - [aidreamy/co-sh](../repos/aidreamy/co-sh.md)
@@ -290,6 +286,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [mukundzha/hazzel](../repos/mukundzha/hazzel.md)
 - [nagisanzenin/init-agent](../repos/nagisanzenin/init-agent.md)
 - [nano-muse/nanomuse](../repos/nano-muse/nanomuse.md)
+- [nodecode-ai/nodecode](../repos/nodecode-ai/nodecode.md)
 - [nousresearch/hermes-agent](../repos/nousresearch/hermes-agent.md)
 - [nvidia/nemo-agent-toolkit](../repos/nvidia/nemo-agent-toolkit.md)
 - [prapaa-ai/agav](../repos/prapaa-ai/agav.md)
@@ -310,7 +307,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [wuke123222/omnicode-agent](../repos/wuke123222/omnicode-agent.md)
 - [xerv-org/swades-agent](../repos/xerv-org/swades-agent.md)
 
-## stale (291)
+## stale (295)
 
 - [agentsmesh/agentsmesh](../repos/agentsmesh/agentsmesh.md) [coverage: partial]
 - [agnusdei1207/opencode-orchestrator](../repos/agnusdei1207/opencode-orchestrator.md) [coverage: partial]
@@ -468,3 +465,6 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [factory-ai/factory](../repos/factory-ai/factory.md) [coverage: complete]
 - [failproofai/failproofai](../repos/failproofai/failproofai.md) [coverage: partial]
 - [feiskyer/koder](../repos/feiskyer/koder.md) [coverage: partial]
+- [firetix/vibe-coding-penetration-tester](../repos/firetix/vibe-coding-penetration-tester.md) [coverage: partial]
+- [fission-ai/openspec](../repos/fission-ai/openspec.md) [coverage: partial]
+- [fivetaku/kkirikkiri](../repos/fivetaku/kkirikkiri.md) [coverage: partial]

@@ -1,9 +1,9 @@
 # longngn204/local-coding-agent
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: none recorded
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 95144e610ddc @ 0ba6128836bbd797
+Latest snapshot: commit e145e8aa3a7d @ 24cdffdbb0d79542
 
 ## Summary (orientation draft, not independently verified)
 

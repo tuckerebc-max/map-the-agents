@@ -237,11 +237,11 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [lnyo-cly/ai4j](../repos/lnyo-cly/ai4j.md) -- status=distilled, freshness=stale
 - [locoremind/locooperator](../repos/locoremind/locooperator.md) -- status=distilled, freshness=current
 - [locoremind/locotrainer](../repos/locoremind/locotrainer.md) -- status=distilled, freshness=current
-- [loganthorneloe/ai-for-software-engineers](../repos/loganthorneloe/ai-for-software-engineers.md) -- status=distilled, freshness=current
-- [longngn204/local-coding-agent](../repos/longngn204/local-coding-agent.md) -- status=distilled, freshness=current
-- [longsurf-ai/endo](../repos/longsurf-ai/endo.md) -- status=discovered, freshness=pending
-- [looptroop-ai/looptroop](../repos/looptroop-ai/looptroop.md) -- status=distilled, freshness=current
-- [lore-hex/quillcode](../repos/lore-hex/quillcode.md) -- status=distilled, freshness=current
+- [loganthorneloe/ai-for-software-engineers](../repos/loganthorneloe/ai-for-software-engineers.md) -- status=distilled, freshness=stale
+- [longngn204/local-coding-agent](../repos/longngn204/local-coding-agent.md) -- status=distilled, freshness=stale
+- [longsurf-ai/endo](../repos/longsurf-ai/endo.md) -- status=snapshotted, freshness=pending
+- [looptroop-ai/looptroop](../repos/looptroop-ai/looptroop.md) -- status=distilled, freshness=stale
+- [lore-hex/quillcode](../repos/lore-hex/quillcode.md) -- status=distilled, freshness=stale
 - [lostintangent/conduit-release](../repos/lostintangent/conduit-release.md) -- status=distilled, freshness=current
 - [luangjokaj/wordpressify](../repos/luangjokaj/wordpressify.md) -- status=distilled, freshness=current
 - [lucagazzola/forgeo](../repos/lucagazzola/forgeo.md) -- status=distilled, freshness=current
@@ -341,6 +341,7 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [nisarg38/claude-northstar](../repos/nisarg38/claude-northstar.md) -- status=distilled, freshness=current
 - [njbrake/agent-of-empires](../repos/njbrake/agent-of-empires.md) -- status=blocked, freshness=refresh-failed
 - [no1msd/seance](../repos/no1msd/seance.md) -- status=distilled, freshness=current
+- [nodecode-ai/nodecode](../repos/nodecode-ai/nodecode.md) -- status=discovered, freshness=pending
 - [norvialabs/forge](../repos/norvialabs/forge.md) -- status=distilled, freshness=current
 - [notasithlord/peerd](../repos/notasithlord/peerd.md) -- status=distilled, freshness=current
 - [nousresearch/hermes-agent](../repos/nousresearch/hermes-agent.md) -- status=discovered, freshness=pending
@@ -351,4 +352,3 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [obbylabs/obby-dev](../repos/obbylabs/obby-dev.md) -- status=distilled, freshness=current
 - [obra/coderabbit-review-helper](../repos/obra/coderabbit-review-helper.md) -- status=distilled, freshness=current
 - [obra/smallest-agent](../repos/obra/smallest-agent.md) -- status=distilled, freshness=current
-- [ocean-luna/hmrag](../repos/ocean-luna/hmrag.md) -- status=distilled, freshness=current
