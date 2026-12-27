@@ -2,9 +2,6 @@
 
 Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3.md)
 
-- [roocodeinc/roo-code-docs](../repos/roocodeinc/roo-code-docs.md) [coverage: partial]
-- [rookedsysc/kanvibe](../repos/rookedsysc/kanvibe.md) [coverage: partial]
-- [rowboatlabs/rowboat](../repos/rowboatlabs/rowboat.md) [coverage: partial]
 - [rsrohan99/tig](../repos/rsrohan99/tig.md) [coverage: complete]
 - [runvendo/vendo](../repos/runvendo/vendo.md) [coverage: partial]
 - [rushi-code1/ai-powered-chatbot-generator](../repos/rushi-code1/ai-powered-chatbot-generator.md) [coverage: complete]
@@ -255,7 +252,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [zoo-code-org/zoo-code](../repos/zoo-code-org/zoo-code.md) [coverage: partial]
 - [zykjshadow/async](../repos/zykjshadow/async.md) [coverage: partial]
 
-## pending (49)
+## pending (50)
 
 - [aarondfrancis/counselors](../repos/aarondfrancis/counselors.md)
 - [aidreamy/co-sh](../repos/aidreamy/co-sh.md)
@@ -291,6 +288,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [nvidia/nemo-agent-toolkit](../repos/nvidia/nemo-agent-toolkit.md)
 - [prapaa-ai/agav](../repos/prapaa-ai/agav.md)
 - [prime-radiant-inc/sprout](../repos/prime-radiant-inc/sprout.md)
+- [ringlochid/oh-my-subagents](../repos/ringlochid/oh-my-subagents.md)
 - [rsi-gear/gear](../repos/rsi-gear/gear.md)
 - [saranyan/agent-relay](../repos/saranyan/agent-relay.md)
 - [scgopi/graphcode](../repos/scgopi/graphcode.md)
@@ -307,7 +305,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [wuke123222/omnicode-agent](../repos/wuke123222/omnicode-agent.md)
 - [xerv-org/swades-agent](../repos/xerv-org/swades-agent.md)
 
-## stale (295)
+## stale (297)
 
 - [agentsmesh/agentsmesh](../repos/agentsmesh/agentsmesh.md) [coverage: partial]
 - [agnusdei1207/opencode-orchestrator](../repos/agnusdei1207/opencode-orchestrator.md) [coverage: partial]
@@ -468,3 +466,6 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [firetix/vibe-coding-penetration-tester](../repos/firetix/vibe-coding-penetration-tester.md) [coverage: partial]
 - [fission-ai/openspec](../repos/fission-ai/openspec.md) [coverage: partial]
 - [fivetaku/kkirikkiri](../repos/fivetaku/kkirikkiri.md) [coverage: partial]
+- [foundationagents/metagpt](../repos/foundationagents/metagpt.md) [coverage: partial]
+- [fredericvan/pku_mdagent](../repos/fredericvan/pku_mdagent.md) [coverage: partial]
+- [fstandhartinger/ralph-wiggum](../repos/fstandhartinger/ralph-wiggum.md) [coverage: partial]

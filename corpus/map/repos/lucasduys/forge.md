@@ -1,9 +1,9 @@
 # lucasduys/forge
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: agent
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 642c60b104f0 @ 6c3a4dda31584cbd
+Latest snapshot: commit 642c60b104f0 @ bd83f14df554b5f4
 
 ## Summary (orientation draft, not independently verified)
 

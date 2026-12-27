@@ -1,9 +1,9 @@
 # lucagazzola/forgeo
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: multiplexer
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 6e709a374a66 @ 12163ac21a1508c3
+Latest snapshot: commit e9901cb3e83a @ ed4bfc19d13cbbb4
 
 ## Summary (orientation draft, not independently verified)
 

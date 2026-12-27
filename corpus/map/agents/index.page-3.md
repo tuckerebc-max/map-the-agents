@@ -119,6 +119,7 @@ Page 3 of 4. [First page](index.md) | [Previous](index.page-2.md) | [Next](index
 - [renaissance-innovation-labs/jacob-ai](../repos/renaissance-innovation-labs/jacob-ai.md) -- status=distilled, freshness=current
 - [respeak-io/episko](../repos/respeak-io/episko.md) -- status=distilled, freshness=current
 - [reyzenello/crewai-101](../repos/reyzenello/crewai-101.md) -- status=distilled, freshness=current
+- [ringlochid/oh-my-subagents](../repos/ringlochid/oh-my-subagents.md) -- status=discovered, freshness=pending
 - [rivet-dev/sandbox-agent](../repos/rivet-dev/sandbox-agent.md) -- status=distilled, freshness=current
 - [rizwan3d/stemcode](../repos/rizwan3d/stemcode.md) -- status=distilled, freshness=current
 - [roberto-mello/lavra](../repos/roberto-mello/lavra.md) -- status=distilled, freshness=current
@@ -351,4 +352,3 @@ Page 3 of 4. [First page](index.md) | [Previous](index.page-2.md) | [Next](index
 - [wienerdog-ai/wienerdog](../repos/wienerdog-ai/wienerdog.md) -- status=distilled, freshness=current
 - [willynikes2/agent-orchestrator](../repos/willynikes2/agent-orchestrator.md) -- status=distilled, freshness=current
 - [winfunc/opcode](../repos/winfunc/opcode.md) -- status=distilled, freshness=current
-- [wisdomshell/codeshell-vscode](../repos/wisdomshell/codeshell-vscode.md) -- status=distilled, freshness=current

@@ -2,9 +2,6 @@
 
 Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 
-- [foundationagents/metagpt](../repos/foundationagents/metagpt.md) [coverage: partial]
-- [fredericvan/pku_mdagent](../repos/fredericvan/pku_mdagent.md) [coverage: partial]
-- [fstandhartinger/ralph-wiggum](../repos/fstandhartinger/ralph-wiggum.md) [coverage: partial]
 - [fullive-ai/anima](../repos/fullive-ai/anima.md) [coverage: partial]
 - [fuxicodex/fuxi](../repos/fuxicodex/fuxi.md) [coverage: partial]
 - [fy0/codekanban](../repos/fy0/codekanban.md) [coverage: partial]
@@ -138,8 +135,10 @@ Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 - [longngn204/local-coding-agent](../repos/longngn204/local-coding-agent.md) [coverage: partial]
 - [looptroop-ai/looptroop](../repos/looptroop-ai/looptroop.md) [coverage: partial]
 - [lore-hex/quillcode](../repos/lore-hex/quillcode.md) [coverage: partial]
+- [lucagazzola/forgeo](../repos/lucagazzola/forgeo.md) [coverage: partial]
+- [lucasduys/forge](../repos/lucasduys/forge.md) [coverage: partial]
 
-## refresh-failed (79)
+## refresh-failed (80)
 
 - [0xpayne/gpt-migrate](../repos/0xpayne/gpt-migrate.md) -- FetchFailed
 - [airtai/fastagency](../repos/airtai/fastagency.md) -- FetchFailed
@@ -188,6 +187,7 @@ Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 - [legioncodeinc/honeycomb](../repos/legioncodeinc/honeycomb.md) -- FetchFailed [coverage: partial]
 - [lekssays/codebadger](../repos/lekssays/codebadger.md) -- FetchFailed
 - [lidge-jun/ima2-gen](../repos/lidge-jun/ima2-gen.md) -- FetchFailed [coverage: partial]
+- [lostintangent/conduit-release](../repos/lostintangent/conduit-release.md) -- FetchFailed [coverage: complete]
 - [meta-ai/codellama](../repos/meta-ai/codellama.md) -- FetchFailed
 - [meta-ai/muse-code](../repos/meta-ai/muse-code.md) -- FetchFailed
 - [micro-agent/micro-agent](../repos/micro-agent/micro-agent.md) -- CollectError

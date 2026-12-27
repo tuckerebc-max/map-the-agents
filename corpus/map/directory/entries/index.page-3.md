@@ -293,31 +293,31 @@ Page 3 of 5. [First page](index.md) | [Previous](index.page-2.md) | [Next](index
 - [obby-dev (`obby-dev`)](obby-dev-09a0565b78.md) -- published+backing+pages
 - [oc-plugin-vault-tec (`oc-plugin-vault-tec`)](oc-plugin-vault-tec-b0ebbaf9ee.md) -- backing+pages
 - [ocode (`ocode`)](ocode-af6ae2e3d0.md) -- published+backing+pages
-- [octo-web (`octo-web`)](octo-web-3f4c349892.md) -- published+backing
-- [Octofriend (`octofriend`)](octofriend-a7efe5bc78.md) -- published+backing
-- [Offrun (`offrun`)](offrun-9132cc2a98.md) -- published-only
-- [ogcode (`ogcode`)](ogcode-a33a090696.md) -- published+backing
-- [oh-my-claudecode (`oh-my-claudecode`)](oh-my-claudecode-1e36aab98c.md) -- published+backing
-- [oh-my-cli (`oh-my-cli`)](oh-my-cli-99af8975ac.md) -- published+backing
-- [oh-my-cursor (`oh-my-cursor`)](oh-my-cursor-ff24e61eab.md) -- backing-only
-- [OH-MY-PI (`oh-my-pi`)](oh-my-pi-e6de263005.md) -- published+backing
-- [Oh My Subagents (`oh-my-subagents`)](oh-my-subagents-392c6fe840.md) -- published-only
-- [oi (`oi`)](oi-87f633634c.md) -- published+backing
-- [oinone-pamirs (`oinone-pamirs`)](oinone-pamirs-4809d61a87.md) -- backing-only
-- [oli (`oli`)](oli-9b532be169.md) -- published+backing
-- [OMK (`omk`)](omk-b5cfdaed23.md) -- published+backing
-- [Omnara (`omnara`)](omnara-16d1919c1c.md) -- published+backing
-- [OmniCode Agent (`omnicode-agent`)](omnicode-agent-47402c60f3.md) -- published+backing
-- [omnidesk (`omnidesk`)](omnidesk-7c45ecf05b.md) -- published+backing
-- [Omnigent (`omnigent`)](omnigent-ab9a1a62bc.md) -- published+backing
-- [OmniPilot - Bring Your Own Model (`omnipilot-bring-your-own-model`)](omnipilot-bring-your-own-model-2fcac40703.md) -- published+backing
-- [Ona (`ona`)](ona-b87e811a94.md) -- published+backing
-- [OneCLI (`onecli`)](onecli-ac2784de4d.md) -- published+backing
-- [onUI (`onui`)](onui-b4165ee6d9.md) -- backing-only
-- [Onuro - AI Code Assistant (`onuro-ai-code-assistant`)](onuro-ai-code-assistant-5ca8cc4f16.md) -- published+backing
-- [opcode (`opcode`)](opcode-5c14f71237.md) -- published+backing
-- [open-agent-hub (`open-agent-hub`)](open-agent-hub-d5dbae09e7.md) -- backing-only
-- [open-aware (`open-aware`)](open-aware-f71b0c6edb.md) -- backing-only
+- [octo-web (`octo-web`)](octo-web-3f4c349892.md) -- published+backing+pages
+- [Octofriend (`octofriend`)](octofriend-a7efe5bc78.md) -- published+backing+pages
+- [Offrun (`offrun`)](offrun-9132cc2a98.md) -- published+pages
+- [ogcode (`ogcode`)](ogcode-a33a090696.md) -- published+backing+pages
+- [oh-my-claudecode (`oh-my-claudecode`)](oh-my-claudecode-1e36aab98c.md) -- published+backing+pages
+- [oh-my-cli (`oh-my-cli`)](oh-my-cli-99af8975ac.md) -- published+backing+pages
+- [oh-my-cursor (`oh-my-cursor`)](oh-my-cursor-ff24e61eab.md) -- backing+pages
+- [OH-MY-PI (`oh-my-pi`)](oh-my-pi-e6de263005.md) -- published+backing+pages
+- [Oh My Subagents (`oh-my-subagents`)](oh-my-subagents-392c6fe840.md) -- published+pages
+- [oi (`oi`)](oi-87f633634c.md) -- published+backing+pages
+- [oinone-pamirs (`oinone-pamirs`)](oinone-pamirs-4809d61a87.md) -- backing+pages
+- [oli (`oli`)](oli-9b532be169.md) -- published+backing+pages
+- [OMK (`omk`)](omk-b5cfdaed23.md) -- published+backing+pages
+- [Omnara (`omnara`)](omnara-16d1919c1c.md) -- published+backing+pages
+- [OmniCode Agent (`omnicode-agent`)](omnicode-agent-47402c60f3.md) -- published+backing+pages
+- [omnidesk (`omnidesk`)](omnidesk-7c45ecf05b.md) -- published+backing+pages
+- [Omnigent (`omnigent`)](omnigent-ab9a1a62bc.md) -- published+backing+pages
+- [OmniPilot - Bring Your Own Model (`omnipilot-bring-your-own-model`)](omnipilot-bring-your-own-model-2fcac40703.md) -- published+backing+pages
+- [Ona (`ona`)](ona-b87e811a94.md) -- published+backing+pages
+- [OneCLI (`onecli`)](onecli-ac2784de4d.md) -- published+backing+pages
+- [onUI (`onui`)](onui-b4165ee6d9.md) -- backing+pages
+- [Onuro - AI Code Assistant (`onuro-ai-code-assistant`)](onuro-ai-code-assistant-5ca8cc4f16.md) -- published+backing+pages
+- [opcode (`opcode`)](opcode-5c14f71237.md) -- published+backing+pages
+- [open-agent-hub (`open-agent-hub`)](open-agent-hub-d5dbae09e7.md) -- backing+pages
+- [open-aware (`open-aware`)](open-aware-f71b0c6edb.md) -- backing+pages
 - [Open Codex (`open-codex`)](open-codex-15b838a29a.md) -- published+backing
 - [Open Interpreter (`open-interpreter`)](open-interpreter-779e4edd86.md) -- published+backing
 - [open-multi-agent (`open-multi-agent`)](open-multi-agent-9ce9b25bd8.md) -- published+backing

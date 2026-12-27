@@ -1,9 +1,10 @@
 # lostintangent/conduit-release
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: refresh-failed
 Catalog classes: multiplexer
 Origins: alltheagents.org-backing - Projects: none
 Latest snapshot: commit 25766dcc59ee @ 19d04ef84883ae74
+Last collection error: FetchFailed: redirect-refused http-301: https://api.github.com/repos/lostintangent/conduit-release
 
 ## Summary (orientation draft, not independently verified)
 
@@ -40,7 +41,6 @@ Source coverage (complete): 1 of 1 candidate file(s) selected; repository tree c
   - [observation/documented] The latest release is distributed as a Conduit.dmg download and is currently macOS-only. -- evidence: [README.md#L9-L12](https://github.com/lostintangent/conduit-release/blob/25766dcc59eebdb74059f90ad1df38838e58c865/README.md#L9-L12)
 - limitations (1 claim(s)):
   - [observation/documented] The README frames the project as an exploration meant to be fun, questioning whether these primitives will suffice as coding agents grow more powerful. -- evidence: [README.md#L5-L5](https://github.com/lostintangent/conduit-release/blob/25766dcc59eebdb74059f90ad1df38838e58c865/README.md#L5-L5)
-- relevance: unknown (no source-linked claim submitted for this facet)
 More evidence: [full detail](conduit-release.detail.md)
 
 Metadata and full claim list: [full detail](conduit-release.detail.md)

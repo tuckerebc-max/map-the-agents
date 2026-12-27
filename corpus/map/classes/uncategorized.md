@@ -346,6 +346,7 @@
 - [rawwerks/recursive-coding-agents](../repos/rawwerks/recursive-coding-agents.md)
 - [ref-tools/ref-tools-mcp](../repos/ref-tools/ref-tools-mcp.md)
 - [reyzenello/crewai-101](../repos/reyzenello/crewai-101.md)
+- [ringlochid/oh-my-subagents](../repos/ringlochid/oh-my-subagents.md)
 - [roocodeinc/roo-code-docs](../repos/roocodeinc/roo-code-docs.md)
 - [rsi-gear/gear](../repos/rsi-gear/gear.md)
 - [rushi-code1/ai-powered-chatbot-generator](../repos/rushi-code1/ai-powered-chatbot-generator.md)

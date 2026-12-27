@@ -242,10 +242,10 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [longsurf-ai/endo](../repos/longsurf-ai/endo.md) -- status=snapshotted, freshness=pending
 - [looptroop-ai/looptroop](../repos/looptroop-ai/looptroop.md) -- status=distilled, freshness=stale
 - [lore-hex/quillcode](../repos/lore-hex/quillcode.md) -- status=distilled, freshness=stale
-- [lostintangent/conduit-release](../repos/lostintangent/conduit-release.md) -- status=distilled, freshness=current
+- [lostintangent/conduit-release](../repos/lostintangent/conduit-release.md) -- status=distilled, freshness=refresh-failed
 - [luangjokaj/wordpressify](../repos/luangjokaj/wordpressify.md) -- status=distilled, freshness=current
-- [lucagazzola/forgeo](../repos/lucagazzola/forgeo.md) -- status=distilled, freshness=current
-- [lucasduys/forge](../repos/lucasduys/forge.md) -- status=distilled, freshness=current
+- [lucagazzola/forgeo](../repos/lucagazzola/forgeo.md) -- status=distilled, freshness=stale
+- [lucasduys/forge](../repos/lucasduys/forge.md) -- status=distilled, freshness=stale
 - [lucianodiisouza/semaphore](../repos/lucianodiisouza/semaphore.md) -- status=distilled, freshness=current
 - [luckeyfaraday/athena](../repos/luckeyfaraday/athena.md) -- status=distilled, freshness=current
 - [luoyuctl/agenttrace](../repos/luoyuctl/agenttrace.md) -- status=distilled, freshness=current

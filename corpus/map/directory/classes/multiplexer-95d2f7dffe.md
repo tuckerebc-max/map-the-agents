@@ -173,6 +173,7 @@
 - [omnara](../entries/omnara-16d1919c1c.md)
 - [omnidesk](../entries/omnidesk-7c45ecf05b.md)
 - [omnigent](../entries/omnigent-ab9a1a62bc.md)
+- [onecli](../entries/onecli-ac2784de4d.md)
 - [opcode](../entries/opcode-5c14f71237.md)
 - [openflow](../entries/openflow-db8e8c8288.md)
 - [openhands](../entries/openhands-ead627e2b1.md)
