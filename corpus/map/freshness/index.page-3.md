@@ -2,8 +2,6 @@
 
 Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 
-- [fullive-ai/anima](../repos/fullive-ai/anima.md) [coverage: partial]
-- [fuxicodex/fuxi](../repos/fuxicodex/fuxi.md) [coverage: partial]
 - [fy0/codekanban](../repos/fy0/codekanban.md) [coverage: partial]
 - [gabrielmaialva33/winx-code-agent](../repos/gabrielmaialva33/winx-code-agent.md) [coverage: partial]
 - [gastownhall/gastown](../repos/gastownhall/gastown.md) [coverage: partial]
@@ -137,6 +135,9 @@ Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 - [lore-hex/quillcode](../repos/lore-hex/quillcode.md) [coverage: partial]
 - [lucagazzola/forgeo](../repos/lucagazzola/forgeo.md) [coverage: partial]
 - [lucasduys/forge](../repos/lucasduys/forge.md) [coverage: partial]
+- [luckeyfaraday/athena](../repos/luckeyfaraday/athena.md) [coverage: complete]
+- [luoyuctl/agenttrace](../repos/luoyuctl/agenttrace.md) [coverage: partial]
+- [madarco/agentbox](../repos/madarco/agentbox.md) [coverage: partial]
 
 ## refresh-failed (80)
 

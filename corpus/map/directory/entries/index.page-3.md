@@ -318,15 +318,15 @@ Page 3 of 5. [First page](index.md) | [Previous](index.page-2.md) | [Next](index
 - [opcode (`opcode`)](opcode-5c14f71237.md) -- published+backing+pages
 - [open-agent-hub (`open-agent-hub`)](open-agent-hub-d5dbae09e7.md) -- backing+pages
 - [open-aware (`open-aware`)](open-aware-f71b0c6edb.md) -- backing+pages
-- [Open Codex (`open-codex`)](open-codex-15b838a29a.md) -- published+backing
-- [Open Interpreter (`open-interpreter`)](open-interpreter-779e4edd86.md) -- published+backing
-- [open-multi-agent (`open-multi-agent`)](open-multi-agent-9ce9b25bd8.md) -- published+backing
-- [open-spdd (`open-spdd`)](open-spdd-57acaf25d4.md) -- backing-only
-- [Open SWE (`open-swe`)](open-swe-ba7e188349.md) -- published+backing
-- [Open-Webui-Tools (`open-webui-tools`)](open-webui-tools-a8ba6a985b.md) -- backing-only
-- [openagent (`openagent`)](openagent-ac56ac1145.md) -- published+backing
-- [OpenAlpha_Evolve (`openalpha-evolve`)](openalpha-evolve-ff34fe31ad.md) -- published+backing
-- [OpenBlock Agent (OB-1) (`openblock-agent-ob-1`)](openblock-agent-ob-1-6003d41df4.md) -- backing-only
-- [OpenCastle (`opencastle`)](opencastle-c47d0db380.md) -- backing-only
-- [OpenChamber (`openchamber`)](openchamber-d926af35e9.md) -- published+backing
-- [openclaw-code-agent (`openclaw-code-agent`)](openclaw-code-agent-3923cac69c.md) -- published+backing
+- [Open Codex (`open-codex`)](open-codex-15b838a29a.md) -- published+backing+pages
+- [Open Interpreter (`open-interpreter`)](open-interpreter-779e4edd86.md) -- published+backing+pages
+- [open-multi-agent (`open-multi-agent`)](open-multi-agent-9ce9b25bd8.md) -- published+backing+pages
+- [open-spdd (`open-spdd`)](open-spdd-57acaf25d4.md) -- backing+pages
+- [Open SWE (`open-swe`)](open-swe-ba7e188349.md) -- published+backing+pages
+- [Open-Webui-Tools (`open-webui-tools`)](open-webui-tools-a8ba6a985b.md) -- backing+pages
+- [openagent (`openagent`)](openagent-ac56ac1145.md) -- published+backing+pages
+- [OpenAlpha_Evolve (`openalpha-evolve`)](openalpha-evolve-ff34fe31ad.md) -- published+backing+pages
+- [OpenBlock Agent (OB-1) (`openblock-agent-ob-1`)](openblock-agent-ob-1-6003d41df4.md) -- backing+pages
+- [OpenCastle (`opencastle`)](opencastle-c47d0db380.md) -- backing+pages
+- [OpenChamber (`openchamber`)](openchamber-d926af35e9.md) -- published+backing+pages
+- [openclaw-code-agent (`openclaw-code-agent`)](openclaw-code-agent-3923cac69c.md) -- published+backing+pages

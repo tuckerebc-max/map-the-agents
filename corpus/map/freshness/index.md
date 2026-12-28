@@ -8,7 +8,7 @@ Page 1 of 3. [First page](index.md) | [Next](index.page-2.md)
 
 Current means the dossier matches the latest locally collected snapshot. A lookup does not check upstream HEAD. Freshness does not measure evidence depth; see `coverage` for that.
 
-## current (676)
+## current (673)
 
 - [101dotxyz/gpteam](../repos/101dotxyz/gpteam.md) [coverage: complete]
 - [1jehuang/jcode](../repos/1jehuang/jcode.md) [coverage: partial]
@@ -236,11 +236,8 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [locoremind/locotrainer](../repos/locoremind/locotrainer.md) [coverage: complete]
 - [luangjokaj/wordpressify](../repos/luangjokaj/wordpressify.md) [coverage: complete]
 - [lucianodiisouza/semaphore](../repos/lucianodiisouza/semaphore.md) [coverage: complete]
-- [luckeyfaraday/athena](../repos/luckeyfaraday/athena.md) [coverage: complete]
-- [luoyuctl/agenttrace](../repos/luoyuctl/agenttrace.md) [coverage: partial]
 - [lupantech/agentflow](../repos/lupantech/agentflow.md) [coverage: complete]
 - [mac999/bim_llm_code_agent](../repos/mac999/bim_llm_code_agent.md) [coverage: complete]
-- [madarco/agentbox](../repos/madarco/agentbox.md) [coverage: partial]
 - [magiccube/helixent](../repos/magiccube/helixent.md) [coverage: partial]
 - [mahawi1992/letta-deepseek](../repos/mahawi1992/letta-deepseek.md) [coverage: complete]
 - [manaflow-ai/cmux](../repos/manaflow-ai/cmux.md) [coverage: partial]
@@ -437,3 +434,6 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [roocodeinc/roo-code-docs](../repos/roocodeinc/roo-code-docs.md) [coverage: partial]
 - [rookedsysc/kanvibe](../repos/rookedsysc/kanvibe.md) [coverage: partial]
 - [rowboatlabs/rowboat](../repos/rowboatlabs/rowboat.md) [coverage: partial]
+- [rsrohan99/tig](../repos/rsrohan99/tig.md) [coverage: complete]
+- [runvendo/vendo](../repos/runvendo/vendo.md) [coverage: partial]
+- [rushi-code1/ai-powered-chatbot-generator](../repos/rushi-code1/ai-powered-chatbot-generator.md) [coverage: complete]

@@ -1,13 +1,13 @@
 # Directory -- alltheagents.org catalog layer
 
-Union of 1426 slug(s): published=893, backing=1347, pages=975.
-1038 entry(ies) resolve a normalized repository lead (1038 already tracked in this corpus); 82 have at least one cross-source discrepancy.
+Union of 1426 slug(s): published=893, backing=1347, pages=1000.
+1039 entry(ies) resolve a normalized repository lead (1039 already tracked in this corpus); 85 have at least one cross-source discrepancy.
 
 All facts on this page are attributed to the directory catalog, not to inspected repository code.
 
 Navigation: [entries](entries/index.md) | [classes](classes/index.md) | [providers](providers/index.md) | [features](features/index.md)
 
-456 known site page(s) not yet attempted; run `directory` again to resume.
+431 known site page(s) not yet attempted; run `directory` again to resume.
 1 site path(s) rejected as unsafe and excluded from capture.
 
 [Back to map index](../index.md)

@@ -2,6 +2,7 @@
 
 Page 4 of 4. [First page](index.md) | [Previous](index.page-3.md)
 
+- [winfunc/opcode](../repos/winfunc/opcode.md) -- status=distilled, freshness=current
 - [wisdomshell/codeshell-vscode](../repos/wisdomshell/codeshell-vscode.md) -- status=distilled, freshness=current
 - [with-geun/alive-analysis](../repos/with-geun/alive-analysis.md) -- status=distilled, freshness=current
 - [withastro/flue](../repos/withastro/flue.md) -- status=distilled, freshness=current

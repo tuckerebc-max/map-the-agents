@@ -1,9 +1,9 @@
 # luoyuctl/agenttrace
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: none recorded
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 6848aa10df9d @ 786a6feb4df14021
+Latest snapshot: commit 6cf0d8d46e73 @ d52b57be74595c86
 
 ## Summary (orientation draft, not independently verified)
 

@@ -1,9 +1,9 @@
 # luckeyfaraday/athena
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: multiplexer
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 47ec8132d51d @ 4ac2ac908f6c4b73
+Latest snapshot: commit 2576fc3fa74e @ d449b892ebceb272
 
 ## Summary (orientation draft, not independently verified)
 

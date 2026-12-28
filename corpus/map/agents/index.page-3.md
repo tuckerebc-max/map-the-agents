@@ -161,6 +161,7 @@ Page 3 of 4. [First page](index.md) | [Previous](index.page-2.md) | [Next](index
 - [securitylab-ucd/ai-agent-security](../repos/securitylab-ucd/ai-agent-security.md) -- status=distilled, freshness=current
 - [see-sol-lab/deepseekgui](../repos/see-sol-lab/deepseekgui.md) -- status=discovered, freshness=pending
 - [seemseam/claude_codex_bridge](../repos/seemseam/claude_codex_bridge.md) -- status=distilled, freshness=current
+- [seeray11/openflow](../repos/seeray11/openflow.md) -- status=discovered, freshness=pending
 - [semanser/codel](../repos/semanser/codel.md) -- status=distilled, freshness=current
 - [sfarpak/alifullstack](../repos/sfarpak/alifullstack.md) -- status=distilled, freshness=current
 - [sfelkner/ai-agent-test](../repos/sfelkner/ai-agent-test.md) -- status=distilled, freshness=current
@@ -351,4 +352,3 @@ Page 3 of 4. [First page](index.md) | [Previous](index.page-2.md) | [Next](index
 - [whut09/opencode-plusplus](../repos/whut09/opencode-plusplus.md) -- status=distilled, freshness=current
 - [wienerdog-ai/wienerdog](../repos/wienerdog-ai/wienerdog.md) -- status=distilled, freshness=current
 - [willynikes2/agent-orchestrator](../repos/willynikes2/agent-orchestrator.md) -- status=distilled, freshness=current
-- [winfunc/opcode](../repos/winfunc/opcode.md) -- status=distilled, freshness=current

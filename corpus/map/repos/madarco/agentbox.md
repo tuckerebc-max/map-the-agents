@@ -1,9 +1,9 @@
 # madarco/agentbox
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: multiplexer
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 138c1f585fdb @ a04bee36c7612b6b
+Latest snapshot: commit 0dcad10a5aa6 @ d07c4658b3719a55
 
 ## Summary (orientation draft, not independently verified)
 

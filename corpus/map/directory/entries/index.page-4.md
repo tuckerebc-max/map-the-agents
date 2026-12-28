@@ -2,19 +2,19 @@
 
 Page 4 of 5. [First page](index.md) | [Previous](index.page-3.md) | [Next](index.page-5.md)
 
-- [OpenCode (`opencode`)](opencode-62f8e1ec09.md) -- published+backing
-- [opencode-android (`opencode-android`)](opencode-android-a9e449ec55.md) -- backing-only
-- [opencode-orchestrator (`opencode-orchestrator`)](opencode-orchestrator-3718d01eb0.md) -- backing-only
-- [opencode-plusplus (`opencode-plusplus`)](opencode-plusplus-b135259cb5.md) -- backing-only
-- [opencode-swarm (`opencode-swarm`)](opencode-swarm-7fffa3faac.md) -- backing-only
-- [OpenCode_UI (`opencode-ui`)](opencode-ui-469931bd4e.md) -- backing-only
-- [opencode.nvim (`opencodenvim`)](opencodenvim-a96493ba54.md) -- backing-only
-- [OpenCodeReview (`opencodereview`)](opencodereview-8dfea9b508.md) -- published+backing
-- [OpenCodex (`opencodex`)](opencodex-82d5254194.md) -- backing-only
-- [OpenCursor (`opencursor`)](opencursor-68f43b6ccd.md) -- published+backing
-- [opendev (`opendev`)](opendev-93a632e4a0.md) -- published+backing
-- [OpenFlow (`openflow`)](openflow-db8e8c8288.md) -- published-only
-- [OpenGiraffe (`opengiraffe`)](opengiraffe-5d54d05014.md) -- published+backing
+- [OpenCode (`opencode`)](opencode-62f8e1ec09.md) -- published+backing+pages
+- [opencode-android (`opencode-android`)](opencode-android-a9e449ec55.md) -- backing+pages
+- [opencode-orchestrator (`opencode-orchestrator`)](opencode-orchestrator-3718d01eb0.md) -- backing+pages
+- [opencode-plusplus (`opencode-plusplus`)](opencode-plusplus-b135259cb5.md) -- backing+pages
+- [opencode-swarm (`opencode-swarm`)](opencode-swarm-7fffa3faac.md) -- backing+pages
+- [OpenCode_UI (`opencode-ui`)](opencode-ui-469931bd4e.md) -- backing+pages
+- [opencode.nvim (`opencodenvim`)](opencodenvim-a96493ba54.md) -- backing+pages
+- [OpenCodeReview (`opencodereview`)](opencodereview-8dfea9b508.md) -- published+backing+pages
+- [OpenCodex (`opencodex`)](opencodex-82d5254194.md) -- backing+pages
+- [OpenCursor (`opencursor`)](opencursor-68f43b6ccd.md) -- published+backing+pages
+- [opendev (`opendev`)](opendev-93a632e4a0.md) -- published+backing+pages
+- [OpenFlow (`openflow`)](openflow-db8e8c8288.md) -- published+pages
+- [OpenGiraffe (`opengiraffe`)](opengiraffe-5d54d05014.md) -- published+backing+pages
 - [OpenHands (`openhands`)](openhands-ead627e2b1.md) -- published+backing
 - [openHarness (`openharness`)](openharness-21bbf249a1.md) -- published+backing
 - [OpenMonoAgent.ai (`openmonoagentai`)](openmonoagentai-bdc78537fe.md) -- published+backing
