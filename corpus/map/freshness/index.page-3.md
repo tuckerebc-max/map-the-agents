@@ -2,9 +2,6 @@
 
 Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 
-- [fy0/codekanban](../repos/fy0/codekanban.md) [coverage: partial]
-- [gabrielmaialva33/winx-code-agent](../repos/gabrielmaialva33/winx-code-agent.md) [coverage: partial]
-- [gastownhall/gastown](../repos/gastownhall/gastown.md) [coverage: partial]
 - [generalaction/emdash](../repos/generalaction/emdash.md) [coverage: partial]
 - [genia-dev/genia](../repos/genia-dev/genia.md) [coverage: partial]
 - [gensyn-ai/codeassist](../repos/gensyn-ai/codeassist.md) [coverage: complete]
@@ -138,6 +135,9 @@ Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 - [luckeyfaraday/athena](../repos/luckeyfaraday/athena.md) [coverage: complete]
 - [luoyuctl/agenttrace](../repos/luoyuctl/agenttrace.md) [coverage: partial]
 - [madarco/agentbox](../repos/madarco/agentbox.md) [coverage: partial]
+- [magiccube/helixent](../repos/magiccube/helixent.md) [coverage: partial]
+- [manaflow-ai/cmux](../repos/manaflow-ai/cmux.md) [coverage: partial]
+- [markshust/hcf](../repos/markshust/hcf.md) [coverage: complete]
 
 ## refresh-failed (80)
 

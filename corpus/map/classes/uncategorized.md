@@ -320,6 +320,7 @@
 - [openhands/tom-swe](../repos/openhands/tom-swe.md)
 - [openmainframeproject/zorow](../repos/openmainframeproject/zorow.md)
 - [oracle-devrel/oracle-ai-developer-hub](../repos/oracle-devrel/oracle-ai-developer-hub.md)
+- [ordewell/ordewell](../repos/ordewell/ordewell.md)
 - [packtpublishing/30-agents-every-ai-engineer-must-build](../repos/packtpublishing/30-agents-every-ai-engineer-must-build.md)
 - [packtpublishing/agentic-coding-with-claude-code](../repos/packtpublishing/agentic-coding-with-claude-code.md)
 - [parthsareen/ducky](../repos/parthsareen/ducky.md)

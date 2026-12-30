@@ -2,6 +2,7 @@
 
 Page 4 of 4. [First page](index.md) | [Previous](index.page-3.md)
 
+- [willynikes2/agent-orchestrator](../repos/willynikes2/agent-orchestrator.md) -- status=distilled, freshness=current
 - [winfunc/opcode](../repos/winfunc/opcode.md) -- status=distilled, freshness=current
 - [wisdomshell/codeshell-vscode](../repos/wisdomshell/codeshell-vscode.md) -- status=distilled, freshness=current
 - [with-geun/alive-analysis](../repos/with-geun/alive-analysis.md) -- status=distilled, freshness=current

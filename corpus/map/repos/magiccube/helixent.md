@@ -1,9 +1,9 @@
 # magiccube/helixent
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: agent
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 5cc1fb3faf29 @ 1f960ac622028c5c
+Latest snapshot: commit 5cc1fb3faf29 @ 951ef4f821d8d005
 
 ## Summary (orientation draft, not independently verified)
 

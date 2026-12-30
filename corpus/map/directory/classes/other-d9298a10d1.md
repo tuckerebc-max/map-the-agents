@@ -387,6 +387,7 @@
 - [orchestration-framework](../entries/orchestration-framework-9c23bf815a.md)
 - [orchidsapp](../entries/orchidsapp-e5979255c2.md)
 - [ospec](../entries/ospec-3d5595d1ea.md)
+- [packnplay](../entries/packnplay-84d41058ce.md)
 - [pagecast](../entries/pagecast-4edae29f70.md)
 - [paiagent](../entries/paiagent-b7c4def855.md)
 - [paperbanana-pro](../entries/paperbanana-pro-a95d842ac4.md)

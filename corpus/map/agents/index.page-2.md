@@ -252,11 +252,11 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [lupantech/agentflow](../repos/lupantech/agentflow.md) -- status=distilled, freshness=current
 - [mac999/bim_llm_code_agent](../repos/mac999/bim_llm_code_agent.md) -- status=distilled, freshness=current
 - [madarco/agentbox](../repos/madarco/agentbox.md) -- status=distilled, freshness=stale
-- [magiccube/helixent](../repos/magiccube/helixent.md) -- status=distilled, freshness=current
+- [magiccube/helixent](../repos/magiccube/helixent.md) -- status=distilled, freshness=stale
 - [mahawi1992/letta-deepseek](../repos/mahawi1992/letta-deepseek.md) -- status=distilled, freshness=current
-- [manaflow-ai/cmux](../repos/manaflow-ai/cmux.md) -- status=distilled, freshness=current
+- [manaflow-ai/cmux](../repos/manaflow-ai/cmux.md) -- status=distilled, freshness=stale
 - [marcusschiesser/edge-pi](../repos/marcusschiesser/edge-pi.md) -- status=distilled, freshness=current
-- [markshust/hcf](../repos/markshust/hcf.md) -- status=distilled, freshness=current
+- [markshust/hcf](../repos/markshust/hcf.md) -- status=distilled, freshness=stale
 - [marsz42/awel](../repos/marsz42/awel.md) -- status=distilled, freshness=current
 - [martian56/lumnicode](../repos/martian56/lumnicode.md) -- status=distilled, freshness=current
 - [maruakshay/miii-cli](../repos/maruakshay/miii-cli.md) -- status=distilled, freshness=current

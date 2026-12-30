@@ -2,9 +2,6 @@
 
 Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3.md)
 
-- [rustykuntz/clideck](../repos/rustykuntz/clideck.md) [coverage: partial]
-- [ruvnet/ruflo](../repos/ruvnet/ruflo.md) [coverage: partial]
-- [rylaa/fable5-opus5-orchestrator](../repos/rylaa/fable5-opus5-orchestrator.md) [coverage: complete]
 - [sa4hnd/vibra-code](../repos/sa4hnd/vibra-code.md) [coverage: partial]
 - [saadnvd1/agent-os](../repos/saadnvd1/agent-os.md) [coverage: partial]
 - [sagentic-ai/sagentic-af](../repos/sagentic-ai/sagentic-af.md) [coverage: complete]
@@ -249,7 +246,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [zoo-code-org/zoo-code](../repos/zoo-code-org/zoo-code.md) [coverage: partial]
 - [zykjshadow/async](../repos/zykjshadow/async.md) [coverage: partial]
 
-## pending (51)
+## pending (52)
 
 - [aarondfrancis/counselors](../repos/aarondfrancis/counselors.md)
 - [aidreamy/co-sh](../repos/aidreamy/co-sh.md)
@@ -283,6 +280,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [nodecode-ai/nodecode](../repos/nodecode-ai/nodecode.md)
 - [nousresearch/hermes-agent](../repos/nousresearch/hermes-agent.md)
 - [nvidia/nemo-agent-toolkit](../repos/nvidia/nemo-agent-toolkit.md)
+- [ordewell/ordewell](../repos/ordewell/ordewell.md)
 - [prapaa-ai/agav](../repos/prapaa-ai/agav.md)
 - [prime-radiant-inc/sprout](../repos/prime-radiant-inc/sprout.md)
 - [ringlochid/oh-my-subagents](../repos/ringlochid/oh-my-subagents.md)
@@ -303,7 +301,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [wuke123222/omnicode-agent](../repos/wuke123222/omnicode-agent.md)
 - [xerv-org/swades-agent](../repos/xerv-org/swades-agent.md)
 
-## stale (300)
+## stale (303)
 
 - [agentsmesh/agentsmesh](../repos/agentsmesh/agentsmesh.md) [coverage: partial]
 - [agnusdei1207/opencode-orchestrator](../repos/agnusdei1207/opencode-orchestrator.md) [coverage: partial]
@@ -469,3 +467,6 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [fstandhartinger/ralph-wiggum](../repos/fstandhartinger/ralph-wiggum.md) [coverage: partial]
 - [fullive-ai/anima](../repos/fullive-ai/anima.md) [coverage: partial]
 - [fuxicodex/fuxi](../repos/fuxicodex/fuxi.md) [coverage: partial]
+- [fy0/codekanban](../repos/fy0/codekanban.md) [coverage: partial]
+- [gabrielmaialva33/winx-code-agent](../repos/gabrielmaialva33/winx-code-agent.md) [coverage: partial]
+- [gastownhall/gastown](../repos/gastownhall/gastown.md) [coverage: partial]

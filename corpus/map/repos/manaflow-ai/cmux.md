@@ -1,9 +1,9 @@
 # manaflow-ai/cmux
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: multiplexer
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 419cf0a00cc3 @ 7737fb865abe78b6
+Latest snapshot: commit 80801f653fd9 @ ae85cbbcf7c88488
 
 ## Summary (orientation draft, not independently verified)
 

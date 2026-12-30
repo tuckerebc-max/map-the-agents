@@ -418,7 +418,6 @@
 - [opendev](../entries/opendev-93a632e4a0.md)
 - [openharness](../entries/openharness-21bbf249a1.md)
 - [openmonoagentai](../entries/openmonoagentai-bdc78537fe.md)
-- [openrath](../entries/openrath-f790548ed0.md)
 - [orbital-ai-coding-agent-ai-code-reviews](../entries/orbital-ai-coding-agent-ai-code-reviews-3b2b2d4b49.md)
 - [orbiteditor](../entries/orbiteditor-8da4051202.md)
 - [orca-orchestrator](../entries/orca-orchestrator-f42e36b400.md)

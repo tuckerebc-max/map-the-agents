@@ -37,6 +37,7 @@ Page 3 of 4. [First page](index.md) | [Previous](index.page-2.md) | [Next](index
 - [openmainframeproject/zorow](../repos/openmainframeproject/zorow.md) -- status=distilled, freshness=current
 - [opensource03/harnss](../repos/opensource03/harnss.md) -- status=distilled, freshness=current
 - [oracle-devrel/oracle-ai-developer-hub](../repos/oracle-devrel/oracle-ai-developer-hub.md) -- status=distilled, freshness=current
+- [ordewell/ordewell](../repos/ordewell/ordewell.md) -- status=discovered, freshness=pending
 - [orionstarai/easycode](../repos/orionstarai/easycode.md) -- status=distilled, freshness=current
 - [oso95/codirigent](../repos/oso95/codirigent.md) -- status=distilled, freshness=current
 - [otto-ai/otto](../repos/otto-ai/otto.md) -- status=blocked, freshness=refresh-failed
@@ -351,4 +352,3 @@ Page 3 of 4. [First page](index.md) | [Previous](index.page-2.md) | [Next](index
 - [wholiver/metis](../repos/wholiver/metis.md) -- status=discovered, freshness=pending
 - [whut09/opencode-plusplus](../repos/whut09/opencode-plusplus.md) -- status=distilled, freshness=current
 - [wienerdog-ai/wienerdog](../repos/wienerdog-ai/wienerdog.md) -- status=distilled, freshness=current
-- [willynikes2/agent-orchestrator](../repos/willynikes2/agent-orchestrator.md) -- status=distilled, freshness=current

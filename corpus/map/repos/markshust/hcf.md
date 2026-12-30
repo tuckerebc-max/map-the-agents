@@ -1,9 +1,9 @@
 # markshust/hcf
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: agent
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 9cfca7de63c3 @ fd7ae5cfbe800a29
+Latest snapshot: commit 162cc3f36093 @ 254d01e4bebf90f0
 
 ## Summary (orientation draft, not independently verified)
 
