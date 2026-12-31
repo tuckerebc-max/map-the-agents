@@ -327,6 +327,7 @@
 - [patilshreyas/debroid](../repos/patilshreyas/debroid.md)
 - [pchalasani/claude-code-tools](../repos/pchalasani/claude-code-tools.md)
 - [perrypixel/10x-tool-calls](../repos/perrypixel/10x-tool-calls.md)
+- [phpclaw-php/phpclaw-monorepo](../repos/phpclaw-php/phpclaw-monorepo.md)
 - [pinskyrobin/llm---detect-ai-generated-text](../repos/pinskyrobin/llm---detect-ai-generated-text.md)
 - [pirua-game/ai_game_base_analysis_cli_mcp_tool](../repos/pirua-game/ai_game_base_analysis_cli_mcp_tool.md)
 - [polymathwizard/bhil-ai-first-development-toolkit](../repos/polymathwizard/bhil-ai-first-development-toolkit.md)

@@ -8,7 +8,7 @@ Page 1 of 3. [First page](index.md) | [Next](index.page-2.md)
 
 Current means the dossier matches the latest locally collected snapshot. A lookup does not check upstream HEAD. Freshness does not measure evidence depth; see `coverage` for that.
 
-## current (670)
+## current (667)
 
 - [101dotxyz/gpteam](../repos/101dotxyz/gpteam.md) [coverage: complete]
 - [1jehuang/jcode](../repos/1jehuang/jcode.md) [coverage: partial]
@@ -240,11 +240,8 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [mac999/bim_llm_code_agent](../repos/mac999/bim_llm_code_agent.md) [coverage: complete]
 - [mahawi1992/letta-deepseek](../repos/mahawi1992/letta-deepseek.md) [coverage: complete]
 - [marcusschiesser/edge-pi](../repos/marcusschiesser/edge-pi.md) [coverage: complete]
-- [marsz42/awel](../repos/marsz42/awel.md) [coverage: complete]
 - [martian56/lumnicode](../repos/martian56/lumnicode.md) [coverage: complete]
-- [maruakshay/miii-cli](../repos/maruakshay/miii-cli.md) [coverage: complete]
 - [mason131928/hashagent](../repos/mason131928/hashagent.md) [coverage: complete]
-- [mastra-ai/mastra](../repos/mastra-ai/mastra.md) [coverage: partial]
 - [math-ai-org/mathcode](../repos/math-ai-org/mathcode.md) [coverage: complete]
 - [matteraiorg/orbital-extension](../repos/matteraiorg/orbital-extension.md) [coverage: complete]
 - [matthewzmd/aidermacs](../repos/matthewzmd/aidermacs.md) [coverage: complete]
@@ -437,3 +434,6 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [rustykuntz/clideck](../repos/rustykuntz/clideck.md) [coverage: partial]
 - [ruvnet/ruflo](../repos/ruvnet/ruflo.md) [coverage: partial]
 - [rylaa/fable5-opus5-orchestrator](../repos/rylaa/fable5-opus5-orchestrator.md) [coverage: complete]
+- [sa4hnd/vibra-code](../repos/sa4hnd/vibra-code.md) [coverage: partial]
+- [saadnvd1/agent-os](../repos/saadnvd1/agent-os.md) [coverage: partial]
+- [sagentic-ai/sagentic-af](../repos/sagentic-ai/sagentic-af.md) [coverage: complete]

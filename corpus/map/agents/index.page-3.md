@@ -68,6 +68,7 @@ Page 3 of 4. [First page](index.md) | [Previous](index.page-2.md) | [Next](index
 - [phnx-labs/agi-cli](../repos/phnx-labs/agi-cli.md) -- status=distilled, freshness=current
 - [phodal/auto-dev](../repos/phodal/auto-dev.md) -- status=distilled, freshness=current
 - [phodal/routa](../repos/phodal/routa.md) -- status=distilled, freshness=current
+- [phpclaw-php/phpclaw-monorepo](../repos/phpclaw-php/phpclaw-monorepo.md) -- status=discovered, freshness=pending
 - [pingdotgg/t3code](../repos/pingdotgg/t3code.md) -- status=distilled, freshness=current
 - [pinskyrobin/llm---detect-ai-generated-text](../repos/pinskyrobin/llm---detect-ai-generated-text.md) -- status=distilled, freshness=current
 - [piotr1215/pairup.nvim](../repos/piotr1215/pairup.nvim.md) -- status=distilled, freshness=current
@@ -351,4 +352,3 @@ Page 3 of 4. [First page](index.md) | [Previous](index.page-2.md) | [Next](index
 - [wendy7756/vibe-coding-guide](../repos/wendy7756/vibe-coding-guide.md) -- status=distilled, freshness=current
 - [wholiver/metis](../repos/wholiver/metis.md) -- status=discovered, freshness=pending
 - [whut09/opencode-plusplus](../repos/whut09/opencode-plusplus.md) -- status=distilled, freshness=current
-- [wienerdog-ai/wienerdog](../repos/wienerdog-ai/wienerdog.md) -- status=distilled, freshness=current

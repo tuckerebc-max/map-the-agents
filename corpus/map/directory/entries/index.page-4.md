@@ -40,31 +40,31 @@ Page 4 of 5. [First page](index.md) | [Previous](index.page-3.md) | [Next](index
 - [Packnplay (`packnplay`)](packnplay-84d41058ce.md) -- pages-only
 - [pagecast (`pagecast`)](pagecast-4edae29f70.md) -- backing+pages
 - [PaiAgent (`paiagent`)](paiagent-b7c4def855.md) -- backing+pages
-- [pairup.nvim (`pairupnvim`)](pairupnvim-3881bd6425.md) -- backing-only
-- [Palmier (`palmier`)](palmier-962fbf1aa1.md) -- published+backing
-- [Palomino (`palomino`)](palomino-5451a26736.md) -- published-only
-- [Pane (`pane`)](pane-24a3737d6b.md) -- published+backing
-- [paper (`paper`)](paper-382635c932.md) -- published+backing
-- [PaperBanana-Pro (`paperbanana-pro`)](paperbanana-pro-a95d842ac4.md) -- backing-only
-- [par (`par`)](par-c9d9d2c4be.md) -- published+backing
-- [Parallel Code (`parallel-code`)](parallel-code-96315e97e5.md) -- published+backing
-- [Parley (`parley`)](parley-d689dfcda2.md) -- backing-only
-- [Paseo (`paseo`)](paseo-68a32dd6b2.md) -- published+backing
-- [PATAPIM (`patapim`)](patapim-291e49bc2d.md) -- published+backing
-- [Patchwork (`patchwork`)](patchwork-3af082fc9b.md) -- published+backing
-- [pear-landing-page (`pear-landing-page`)](pear-landing-page-ade813651f.md) -- backing-only
-- [PearAI (`pearai`)](pearai-66ac4f8f01.md) -- published+backing
-- [peerd (`peerd`)](peerd-c00c9e69b3.md) -- published+backing
-- [Pentestgpt (`pentestgpt`)](pentestgpt-e09f6687e7.md) -- backing-only
-- [perles (`perles`)](perles-03dcf1c483.md) -- backing-only
-- [Perplexity-Inspired LLM Answer Engine (`perplexity-inspired-llm-answer-engine`)](perplexity-inspired-llm-answer-engine-dc04ed369c.md) -- backing-only
-- [Perplexity Pro AI Chat (`perplexity-pro-ai-chat`)](perplexity-pro-ai-chat-0f3896183e.md) -- published+backing
-- [Personal Assistant by HyperWrite (`personal-assistant-by-hyperwrite`)](personal-assistant-by-hyperwrite-6e62477010.md) -- backing-only
-- [Phind (`phind`)](phind-0c32f6ed7a.md) -- backing-only
-- [phpClaw (`phpclaw`)](phpclaw-6a95ca14fa.md) -- published-only
-- [Pi (`pi`)](pi-85b42e1702.md) -- published+backing
-- [pi-agent-desktop (`pi-agent-desktop`)](pi-agent-desktop-b09aff9dfe.md) -- published+backing
-- [Pi Agent Launcher (`pi-agent-launcher`)](pi-agent-launcher-923df1d1e7.md) -- backing-only
+- [pairup.nvim (`pairupnvim`)](pairupnvim-3881bd6425.md) -- backing+pages
+- [Palmier (`palmier`)](palmier-962fbf1aa1.md) -- published+backing+pages
+- [Palomino (`palomino`)](palomino-5451a26736.md) -- published+pages
+- [Pane (`pane`)](pane-24a3737d6b.md) -- published+backing+pages
+- [paper (`paper`)](paper-382635c932.md) -- published+backing+pages
+- [PaperBanana-Pro (`paperbanana-pro`)](paperbanana-pro-a95d842ac4.md) -- backing+pages
+- [par (`par`)](par-c9d9d2c4be.md) -- published+backing+pages
+- [Parallel Code (`parallel-code`)](parallel-code-96315e97e5.md) -- published+backing+pages
+- [Parley (`parley`)](parley-d689dfcda2.md) -- backing+pages
+- [Paseo (`paseo`)](paseo-68a32dd6b2.md) -- published+backing+pages
+- [PATAPIM (`patapim`)](patapim-291e49bc2d.md) -- published+backing+pages
+- [Patchwork (`patchwork`)](patchwork-3af082fc9b.md) -- published+backing+pages
+- [pear-landing-page (`pear-landing-page`)](pear-landing-page-ade813651f.md) -- backing+pages
+- [PearAI (`pearai`)](pearai-66ac4f8f01.md) -- published+backing+pages
+- [peerd (`peerd`)](peerd-c00c9e69b3.md) -- published+backing+pages
+- [Pentestgpt (`pentestgpt`)](pentestgpt-e09f6687e7.md) -- backing+pages
+- [perles (`perles`)](perles-03dcf1c483.md) -- backing+pages
+- [Perplexity-Inspired LLM Answer Engine (`perplexity-inspired-llm-answer-engine`)](perplexity-inspired-llm-answer-engine-dc04ed369c.md) -- backing+pages
+- [Perplexity Pro AI Chat (`perplexity-pro-ai-chat`)](perplexity-pro-ai-chat-0f3896183e.md) -- published+backing+pages
+- [Personal Assistant by HyperWrite (`personal-assistant-by-hyperwrite`)](personal-assistant-by-hyperwrite-6e62477010.md) -- backing+pages
+- [Phind (`phind`)](phind-0c32f6ed7a.md) -- backing+pages
+- [phpClaw (`phpclaw`)](phpclaw-6a95ca14fa.md) -- published+pages
+- [Pi (`pi`)](pi-85b42e1702.md) -- published+backing+pages
+- [pi-agent-desktop (`pi-agent-desktop`)](pi-agent-desktop-b09aff9dfe.md) -- published+backing+pages
+- [Pi Agent Launcher (`pi-agent-launcher`)](pi-agent-launcher-923df1d1e7.md) -- backing+pages
 - [pi-boomerang (`pi-boomerang`)](pi-boomerang-bb7e336dfa.md) -- backing-only
 - [pi-coding-agent (`pi-coding-agent`)](pi-coding-agent-9baf21de11.md) -- backing-only
 - [pi-coding-agent-action (`pi-coding-agent-action`)](pi-coding-agent-action-90a6972dac.md) -- backing-only

@@ -1,9 +1,9 @@
 # maruakshay/miii-cli
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: agent
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 0a712d9f2d68 @ 5960cfd3fa980381
+Latest snapshot: commit aeb5f72984fc @ e9c0c5fb6b6ec074
 
 ## Summary (orientation draft, not independently verified)
 

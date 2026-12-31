@@ -1,9 +1,9 @@
 # marsz42/awel
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: agent
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 3687fea3fa73 @ 4b213dd8f93324f0
+Latest snapshot: commit 3687fea3fa73 @ d415e0c6c0f3faf0
 
 ## Summary (orientation draft, not independently verified)
 

@@ -257,11 +257,11 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [manaflow-ai/cmux](../repos/manaflow-ai/cmux.md) -- status=distilled, freshness=stale
 - [marcusschiesser/edge-pi](../repos/marcusschiesser/edge-pi.md) -- status=distilled, freshness=current
 - [markshust/hcf](../repos/markshust/hcf.md) -- status=distilled, freshness=stale
-- [marsz42/awel](../repos/marsz42/awel.md) -- status=distilled, freshness=current
+- [marsz42/awel](../repos/marsz42/awel.md) -- status=distilled, freshness=stale
 - [martian56/lumnicode](../repos/martian56/lumnicode.md) -- status=distilled, freshness=current
-- [maruakshay/miii-cli](../repos/maruakshay/miii-cli.md) -- status=distilled, freshness=current
+- [maruakshay/miii-cli](../repos/maruakshay/miii-cli.md) -- status=distilled, freshness=stale
 - [mason131928/hashagent](../repos/mason131928/hashagent.md) -- status=distilled, freshness=current
-- [mastra-ai/mastra](../repos/mastra-ai/mastra.md) -- status=distilled, freshness=current
+- [mastra-ai/mastra](../repos/mastra-ai/mastra.md) -- status=distilled, freshness=stale
 - [math-ai-org/mathcode](../repos/math-ai-org/mathcode.md) -- status=distilled, freshness=current
 - [matsumo0922/agent-gui-plugin](../repos/matsumo0922/agent-gui-plugin.md) -- status=discovered, freshness=pending
 - [matteraiorg/orbital-extension](../repos/matteraiorg/orbital-extension.md) -- status=distilled, freshness=current

@@ -2,9 +2,6 @@
 
 Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3.md)
 
-- [sa4hnd/vibra-code](../repos/sa4hnd/vibra-code.md) [coverage: partial]
-- [saadnvd1/agent-os](../repos/saadnvd1/agent-os.md) [coverage: partial]
-- [sagentic-ai/sagentic-af](../repos/sagentic-ai/sagentic-af.md) [coverage: complete]
 - [sagiyaacoby/teamhero](../repos/sagiyaacoby/teamhero.md) [coverage: partial]
 - [sahil87/fab-kit](../repos/sahil87/fab-kit.md) [coverage: partial]
 - [sahil87/run-kit](../repos/sahil87/run-kit.md) [coverage: partial]
@@ -246,7 +243,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [zoo-code-org/zoo-code](../repos/zoo-code-org/zoo-code.md) [coverage: partial]
 - [zykjshadow/async](../repos/zykjshadow/async.md) [coverage: partial]
 
-## pending (52)
+## pending (53)
 
 - [aarondfrancis/counselors](../repos/aarondfrancis/counselors.md)
 - [aidreamy/co-sh](../repos/aidreamy/co-sh.md)
@@ -281,6 +278,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [nousresearch/hermes-agent](../repos/nousresearch/hermes-agent.md)
 - [nvidia/nemo-agent-toolkit](../repos/nvidia/nemo-agent-toolkit.md)
 - [ordewell/ordewell](../repos/ordewell/ordewell.md)
+- [phpclaw-php/phpclaw-monorepo](../repos/phpclaw-php/phpclaw-monorepo.md)
 - [prapaa-ai/agav](../repos/prapaa-ai/agav.md)
 - [prime-radiant-inc/sprout](../repos/prime-radiant-inc/sprout.md)
 - [ringlochid/oh-my-subagents](../repos/ringlochid/oh-my-subagents.md)
@@ -301,7 +299,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [wuke123222/omnicode-agent](../repos/wuke123222/omnicode-agent.md)
 - [xerv-org/swades-agent](../repos/xerv-org/swades-agent.md)
 
-## stale (303)
+## stale (306)
 
 - [agentsmesh/agentsmesh](../repos/agentsmesh/agentsmesh.md) [coverage: partial]
 - [agnusdei1207/opencode-orchestrator](../repos/agnusdei1207/opencode-orchestrator.md) [coverage: partial]
@@ -470,3 +468,5 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [fy0/codekanban](../repos/fy0/codekanban.md) [coverage: partial]
 - [gabrielmaialva33/winx-code-agent](../repos/gabrielmaialva33/winx-code-agent.md) [coverage: partial]
 - [gastownhall/gastown](../repos/gastownhall/gastown.md) [coverage: partial]
+- [generalaction/emdash](../repos/generalaction/emdash.md) [coverage: partial]
+- [genia-dev/genia](../repos/genia-dev/genia.md) [coverage: partial]

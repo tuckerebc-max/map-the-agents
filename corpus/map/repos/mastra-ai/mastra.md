@@ -1,9 +1,9 @@
 # mastra-ai/mastra
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: agent-sdk
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit f04f724c6c58 @ 4a191eb4e779b79d
+Latest snapshot: commit b7fba9cd2ada @ d676adbb621b499d
 
 ## Summary (orientation draft, not independently verified)
 
