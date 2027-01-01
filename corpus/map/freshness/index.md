@@ -8,7 +8,7 @@ Page 1 of 3. [First page](index.md) | [Next](index.page-2.md)
 
 Current means the dossier matches the latest locally collected snapshot. A lookup does not check upstream HEAD. Freshness does not measure evidence depth; see `coverage` for that.
 
-## current (667)
+## current (663)
 
 - [101dotxyz/gpteam](../repos/101dotxyz/gpteam.md) [coverage: complete]
 - [1jehuang/jcode](../repos/1jehuang/jcode.md) [coverage: partial]
@@ -242,10 +242,6 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [marcusschiesser/edge-pi](../repos/marcusschiesser/edge-pi.md) [coverage: complete]
 - [martian56/lumnicode](../repos/martian56/lumnicode.md) [coverage: complete]
 - [mason131928/hashagent](../repos/mason131928/hashagent.md) [coverage: complete]
-- [math-ai-org/mathcode](../repos/math-ai-org/mathcode.md) [coverage: complete]
-- [matteraiorg/orbital-extension](../repos/matteraiorg/orbital-extension.md) [coverage: complete]
-- [matthewzmd/aidermacs](../repos/matthewzmd/aidermacs.md) [coverage: complete]
-- [mattolson/agent-sandbox](../repos/mattolson/agent-sandbox.md) [coverage: partial]
 - [maximerobeyns/self_improving_coding_agent](../repos/maximerobeyns/self_improving_coding_agent.md) [coverage: complete]
 - [maximilian-winter/llama-cpp-agent](../repos/maximilian-winter/llama-cpp-agent.md) [coverage: partial]
 - [maxkle1nz/m1nd](../repos/maxkle1nz/m1nd.md) [coverage: partial]
@@ -437,3 +433,7 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [sa4hnd/vibra-code](../repos/sa4hnd/vibra-code.md) [coverage: partial]
 - [saadnvd1/agent-os](../repos/saadnvd1/agent-os.md) [coverage: partial]
 - [sagentic-ai/sagentic-af](../repos/sagentic-ai/sagentic-af.md) [coverage: complete]
+- [sagiyaacoby/teamhero](../repos/sagiyaacoby/teamhero.md) [coverage: partial]
+- [sahil87/fab-kit](../repos/sahil87/fab-kit.md) [coverage: partial]
+- [sahil87/run-kit](../repos/sahil87/run-kit.md) [coverage: partial]
+- [sahithvibudhi/vibe-tree](../repos/sahithvibudhi/vibe-tree.md) [coverage: partial]

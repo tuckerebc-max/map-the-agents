@@ -262,11 +262,11 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [maruakshay/miii-cli](../repos/maruakshay/miii-cli.md) -- status=distilled, freshness=stale
 - [mason131928/hashagent](../repos/mason131928/hashagent.md) -- status=distilled, freshness=current
 - [mastra-ai/mastra](../repos/mastra-ai/mastra.md) -- status=distilled, freshness=stale
-- [math-ai-org/mathcode](../repos/math-ai-org/mathcode.md) -- status=distilled, freshness=current
-- [matsumo0922/agent-gui-plugin](../repos/matsumo0922/agent-gui-plugin.md) -- status=discovered, freshness=pending
-- [matteraiorg/orbital-extension](../repos/matteraiorg/orbital-extension.md) -- status=distilled, freshness=current
-- [matthewzmd/aidermacs](../repos/matthewzmd/aidermacs.md) -- status=distilled, freshness=current
-- [mattolson/agent-sandbox](../repos/mattolson/agent-sandbox.md) -- status=distilled, freshness=current
+- [math-ai-org/mathcode](../repos/math-ai-org/mathcode.md) -- status=distilled, freshness=stale
+- [matsumo0922/agent-gui-plugin](../repos/matsumo0922/agent-gui-plugin.md) -- status=snapshotted, freshness=pending
+- [matteraiorg/orbital-extension](../repos/matteraiorg/orbital-extension.md) -- status=distilled, freshness=refresh-failed
+- [matthewzmd/aidermacs](../repos/matthewzmd/aidermacs.md) -- status=distilled, freshness=stale
+- [mattolson/agent-sandbox](../repos/mattolson/agent-sandbox.md) -- status=distilled, freshness=stale
 - [maximerobeyns/self_improving_coding_agent](../repos/maximerobeyns/self_improving_coding_agent.md) -- status=distilled, freshness=current
 - [maximilian-winter/llama-cpp-agent](../repos/maximilian-winter/llama-cpp-agent.md) -- status=distilled, freshness=current
 - [maxkle1nz/m1nd](../repos/maxkle1nz/m1nd.md) -- status=distilled, freshness=current

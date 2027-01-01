@@ -2,6 +2,8 @@
 
 Page 4 of 4. [First page](index.md) | [Previous](index.page-3.md)
 
+- [wholiver/metis](../repos/wholiver/metis.md) -- status=discovered, freshness=pending
+- [whut09/opencode-plusplus](../repos/whut09/opencode-plusplus.md) -- status=distilled, freshness=current
 - [wienerdog-ai/wienerdog](../repos/wienerdog-ai/wienerdog.md) -- status=distilled, freshness=current
 - [willynikes2/agent-orchestrator](../repos/willynikes2/agent-orchestrator.md) -- status=distilled, freshness=current
 - [winfunc/opcode](../repos/winfunc/opcode.md) -- status=distilled, freshness=current

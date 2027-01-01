@@ -2,9 +2,6 @@
 
 Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 
-- [gensyn-ai/codeassist](../repos/gensyn-ai/codeassist.md) [coverage: complete]
-- [gerome-elassaad/codingit](../repos/gerome-elassaad/codingit.md) [coverage: partial]
-- [get-bb/bb](../repos/get-bb/bb.md) [coverage: partial]
 - [get-concord-ai/concord-mcp](../repos/get-concord-ai/concord-mcp.md) [coverage: partial]
 - [get-vix/vix](../repos/get-vix/vix.md) [coverage: complete]
 - [getkimchi/kimchi](../repos/getkimchi/kimchi.md) [coverage: partial]
@@ -139,8 +136,11 @@ Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 - [marsz42/awel](../repos/marsz42/awel.md) [coverage: complete]
 - [maruakshay/miii-cli](../repos/maruakshay/miii-cli.md) [coverage: complete]
 - [mastra-ai/mastra](../repos/mastra-ai/mastra.md) [coverage: partial]
+- [math-ai-org/mathcode](../repos/math-ai-org/mathcode.md) [coverage: complete]
+- [matthewzmd/aidermacs](../repos/matthewzmd/aidermacs.md) [coverage: complete]
+- [mattolson/agent-sandbox](../repos/mattolson/agent-sandbox.md) [coverage: partial]
 
-## refresh-failed (80)
+## refresh-failed (81)
 
 - [0xpayne/gpt-migrate](../repos/0xpayne/gpt-migrate.md) -- FetchFailed
 - [airtai/fastagency](../repos/airtai/fastagency.md) -- FetchFailed
@@ -190,6 +190,7 @@ Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 - [lekssays/codebadger](../repos/lekssays/codebadger.md) -- FetchFailed
 - [lidge-jun/ima2-gen](../repos/lidge-jun/ima2-gen.md) -- FetchFailed [coverage: partial]
 - [lostintangent/conduit-release](../repos/lostintangent/conduit-release.md) -- FetchFailed [coverage: complete]
+- [matteraiorg/orbital-extension](../repos/matteraiorg/orbital-extension.md) -- FetchFailed [coverage: complete]
 - [meta-ai/codellama](../repos/meta-ai/codellama.md) -- FetchFailed
 - [meta-ai/muse-code](../repos/meta-ai/muse-code.md) -- FetchFailed
 - [micro-agent/micro-agent](../repos/micro-agent/micro-agent.md) -- CollectError

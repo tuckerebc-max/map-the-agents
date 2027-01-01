@@ -69,12 +69,14 @@ Page 3 of 4. [First page](index.md) | [Previous](index.page-2.md) | [Next](index
 - [phodal/auto-dev](../repos/phodal/auto-dev.md) -- status=distilled, freshness=current
 - [phodal/routa](../repos/phodal/routa.md) -- status=distilled, freshness=current
 - [phpclaw-php/phpclaw-monorepo](../repos/phpclaw-php/phpclaw-monorepo.md) -- status=discovered, freshness=pending
+- [pi-pod/pipod](../repos/pi-pod/pipod.md) -- status=discovered, freshness=pending
 - [pingdotgg/t3code](../repos/pingdotgg/t3code.md) -- status=distilled, freshness=current
 - [pinskyrobin/llm---detect-ai-generated-text](../repos/pinskyrobin/llm---detect-ai-generated-text.md) -- status=distilled, freshness=current
 - [piotr1215/pairup.nvim](../repos/piotr1215/pairup.nvim.md) -- status=distilled, freshness=current
 - [piqoni/vogte](../repos/piqoni/vogte.md) -- status=distilled, freshness=current
 - [pirua-game/ai_game_base_analysis_cli_mcp_tool](../repos/pirua-game/ai_game_base_analysis_cli_mcp_tool.md) -- status=distilled, freshness=current
 - [pixelpilotailabs/pixelpilot-copilot](../repos/pixelpilotailabs/pixelpilot-copilot.md) -- status=blocked, freshness=refresh-failed
+- [pizza-agent/pizza](../repos/pizza-agent/pizza.md) -- status=discovered, freshness=pending
 - [plandex-ai/plandex](../repos/plandex-ai/plandex.md) -- status=distilled, freshness=current
 - [plasma-ai/fractal](../repos/plasma-ai/fractal.md) -- status=distilled, freshness=current
 - [podiom/podiom](../repos/podiom/podiom.md) -- status=distilled, freshness=current
@@ -350,5 +352,3 @@ Page 3 of 4. [First page](index.md) | [Previous](index.page-2.md) | [Next](index
 - [weiyangzen/mbti-coding-agents](../repos/weiyangzen/mbti-coding-agents.md) -- status=distilled, freshness=current
 - [wellingfeng/ultragamestudio](../repos/wellingfeng/ultragamestudio.md) -- status=distilled, freshness=current
 - [wendy7756/vibe-coding-guide](../repos/wendy7756/vibe-coding-guide.md) -- status=distilled, freshness=current
-- [wholiver/metis](../repos/wholiver/metis.md) -- status=discovered, freshness=pending
-- [whut09/opencode-plusplus](../repos/whut09/opencode-plusplus.md) -- status=distilled, freshness=current

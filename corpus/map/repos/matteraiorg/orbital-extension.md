@@ -1,9 +1,10 @@
 # matteraiorg/orbital-extension
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: refresh-failed
 Catalog classes: agent
 Origins: alltheagents.org-backing - Projects: none
 Latest snapshot: commit ac82a92110ac @ 9ba36631393dad88
+Last collection error: FetchFailed: http-404: https://api.github.com/repos/matteraiorg/orbital-extension
 
 ## Summary (orientation draft, not independently verified)
 

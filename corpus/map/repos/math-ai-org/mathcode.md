@@ -1,9 +1,9 @@
 # math-ai-org/mathcode
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: agent
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 6774236e088b @ c2426028962b88f5
+Latest snapshot: commit 8003f940e182 @ 52c851f4f1526ab2
 
 ## Summary (orientation draft, not independently verified)
 

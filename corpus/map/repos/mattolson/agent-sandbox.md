@@ -1,9 +1,9 @@
 # mattolson/agent-sandbox
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: agent
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 5df0b4bc6c57 @ 4c77988393ee6d90
+Latest snapshot: commit ea9d9ed82a19 @ b962134941d05228
 
 ## Summary (orientation draft, not independently verified)
 

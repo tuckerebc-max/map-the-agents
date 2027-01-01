@@ -1,9 +1,9 @@
 # matthewzmd/aidermacs
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: agent
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit b9a2512e54d8 @ 850313fb19af3739
+Latest snapshot: commit 68f55244b201 @ 8bb7fbdca611485e
 
 ## Summary (orientation draft, not independently verified)
 

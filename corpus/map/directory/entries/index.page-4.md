@@ -65,31 +65,31 @@ Page 4 of 5. [First page](index.md) | [Previous](index.page-3.md) | [Next](index
 - [Pi (`pi`)](pi-85b42e1702.md) -- published+backing+pages
 - [pi-agent-desktop (`pi-agent-desktop`)](pi-agent-desktop-b09aff9dfe.md) -- published+backing+pages
 - [Pi Agent Launcher (`pi-agent-launcher`)](pi-agent-launcher-923df1d1e7.md) -- backing+pages
-- [pi-boomerang (`pi-boomerang`)](pi-boomerang-bb7e336dfa.md) -- backing-only
-- [pi-coding-agent (`pi-coding-agent`)](pi-coding-agent-9baf21de11.md) -- backing-only
-- [pi-coding-agent-action (`pi-coding-agent-action`)](pi-coding-agent-action-90a6972dac.md) -- backing-only
-- [Pi Coding Agent (`pi-coding-agent-vscode`)](pi-coding-agent-vscode-fa04e670d8.md) -- backing-only
-- [pi-extensions (`pi-extensions`)](pi-extensions-9aca753388.md) -- backing-only
-- [pi-gui (`pi-gui`)](pi-gui-6e36f2e424.md) -- published+backing
-- [pi-hermes-memory (`pi-hermes-memory`)](pi-hermes-memory-a1a0b68c74.md) -- backing-only
-- [pi-interactive-shell (`pi-interactive-shell`)](pi-interactive-shell-a0f8819046.md) -- backing-only
-- [pi-mem (`pi-mem`)](pi-mem-d546503b06.md) -- backing-only
-- [pi pod (`pi-pod`)](pi-pod-3306dce758.md) -- published-only
-- [pi-reflect (`pi-reflect`)](pi-reflect-5935cde232.md) -- backing-only
-- [pi-web (`pi-web`)](pi-web-ba6bf77c6a.md) -- published+backing
-- [piclaw (`piclaw`)](piclaw-25aa1b1346.md) -- published+backing
-- [picocode (`picocode`)](picocode-9c314be853.md) -- published+backing
-- [Pieces for Developers (`pieces-for-developers`)](pieces-for-developers-891a2c0376.md) -- backing-only
-- [PilotDeck (`pilotdeck`)](pilotdeck-a33edf3343.md) -- published+backing
-- [Pineify (`pineify`)](pineify-002ec3cd07.md) -- published+backing
-- [pi.nvim (`pinvim`)](pinvim-1d500baae2.md) -- backing-only
-- [Pixee (`pixee`)](pixee-83504cbc49.md) -- published+backing
-- [PixelPilot Copilot (`pixelpilot-copilot`)](pixelpilot-copilot-6890dc642c.md) -- published+backing
-- [pixtuoid (`pixtuoid`)](pixtuoid-ec31b6d406.md) -- published+backing
-- [Pizza (`pizza`)](pizza-9ed1515819.md) -- published-only
-- [PKU_MDAgent (`pku-mdagent`)](pku-mdagent-879c6778f7.md) -- published+backing
-- [Plandex (`plandex`)](plandex-589ec82581.md) -- published+backing
-- [PlayAI (`playai`)](playai-969d35b7a9.md) -- backing-only
+- [pi-boomerang (`pi-boomerang`)](pi-boomerang-bb7e336dfa.md) -- backing+pages
+- [pi-coding-agent (`pi-coding-agent`)](pi-coding-agent-9baf21de11.md) -- backing+pages
+- [pi-coding-agent-action (`pi-coding-agent-action`)](pi-coding-agent-action-90a6972dac.md) -- backing+pages
+- [Pi Coding Agent (`pi-coding-agent-vscode`)](pi-coding-agent-vscode-fa04e670d8.md) -- backing+pages
+- [pi-extensions (`pi-extensions`)](pi-extensions-9aca753388.md) -- backing+pages
+- [pi-gui (`pi-gui`)](pi-gui-6e36f2e424.md) -- published+backing+pages
+- [pi-hermes-memory (`pi-hermes-memory`)](pi-hermes-memory-a1a0b68c74.md) -- backing+pages
+- [pi-interactive-shell (`pi-interactive-shell`)](pi-interactive-shell-a0f8819046.md) -- backing+pages
+- [pi-mem (`pi-mem`)](pi-mem-d546503b06.md) -- backing+pages
+- [pi pod (`pi-pod`)](pi-pod-3306dce758.md) -- published+pages
+- [pi-reflect (`pi-reflect`)](pi-reflect-5935cde232.md) -- backing+pages
+- [pi-web (`pi-web`)](pi-web-ba6bf77c6a.md) -- published+backing+pages
+- [piclaw (`piclaw`)](piclaw-25aa1b1346.md) -- published+backing+pages
+- [picocode (`picocode`)](picocode-9c314be853.md) -- published+backing+pages
+- [Pieces for Developers (`pieces-for-developers`)](pieces-for-developers-891a2c0376.md) -- backing+pages
+- [PilotDeck (`pilotdeck`)](pilotdeck-a33edf3343.md) -- published+backing+pages
+- [Pineify (`pineify`)](pineify-002ec3cd07.md) -- published+backing+pages
+- [pi.nvim (`pinvim`)](pinvim-1d500baae2.md) -- backing+pages
+- [Pixee (`pixee`)](pixee-83504cbc49.md) -- published+backing+pages
+- [PixelPilot Copilot (`pixelpilot-copilot`)](pixelpilot-copilot-6890dc642c.md) -- published+backing+pages
+- [pixtuoid (`pixtuoid`)](pixtuoid-ec31b6d406.md) -- published+backing+pages
+- [Pizza (`pizza`)](pizza-9ed1515819.md) -- published+pages
+- [PKU_MDAgent (`pku-mdagent`)](pku-mdagent-879c6778f7.md) -- published+backing+pages
+- [Plandex (`plandex`)](plandex-589ec82581.md) -- published+backing+pages
+- [PlayAI (`playai`)](playai-969d35b7a9.md) -- backing+pages
 - [PlayCode Agent (`playcode-agent`)](playcode-agent-b7a2a548d1.md) -- published+backing
 - [PlayerZero (`playerzero`)](playerzero-d3260a262f.md) -- published+backing
 - [plugins-coding-agents (`plugins-coding-agents`)](plugins-coding-agents-004a6198ff.md) -- backing-only
