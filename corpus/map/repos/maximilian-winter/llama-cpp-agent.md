@@ -1,9 +1,9 @@
 # maximilian-winter/llama-cpp-agent
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: agent-sdk
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 26848efd4f35 @ 1fc6ccd5a852d881
+Latest snapshot: commit 26848efd4f35 @ 39411968e02b23e1
 
 ## Summary (orientation draft, not independently verified)
 

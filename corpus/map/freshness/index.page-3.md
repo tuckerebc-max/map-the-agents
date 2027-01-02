@@ -2,9 +2,6 @@
 
 Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 
-- [get-concord-ai/concord-mcp](../repos/get-concord-ai/concord-mcp.md) [coverage: partial]
-- [get-vix/vix](../repos/get-vix/vix.md) [coverage: complete]
-- [getkimchi/kimchi](../repos/getkimchi/kimchi.md) [coverage: partial]
 - [getpaseo/paseo](../repos/getpaseo/paseo.md) [coverage: partial]
 - [getworkloop/gambit](../repos/getworkloop/gambit.md) [coverage: partial]
 - [gi-dellav/zerostack](../repos/gi-dellav/zerostack.md) [coverage: partial]
@@ -139,6 +136,9 @@ Page 3 of 3. [First page](index.md) | [Previous](index.page-2.md)
 - [math-ai-org/mathcode](../repos/math-ai-org/mathcode.md) [coverage: complete]
 - [matthewzmd/aidermacs](../repos/matthewzmd/aidermacs.md) [coverage: complete]
 - [mattolson/agent-sandbox](../repos/mattolson/agent-sandbox.md) [coverage: partial]
+- [maximilian-winter/llama-cpp-agent](../repos/maximilian-winter/llama-cpp-agent.md) [coverage: partial]
+- [maxkle1nz/m1nd](../repos/maxkle1nz/m1nd.md) [coverage: partial]
+- [mayday-wpf/snow-cli](../repos/mayday-wpf/snow-cli.md) [coverage: partial]
 
 ## refresh-failed (81)
 

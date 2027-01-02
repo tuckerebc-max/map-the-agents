@@ -268,10 +268,10 @@ Page 2 of 4. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [matthewzmd/aidermacs](../repos/matthewzmd/aidermacs.md) -- status=distilled, freshness=stale
 - [mattolson/agent-sandbox](../repos/mattolson/agent-sandbox.md) -- status=distilled, freshness=stale
 - [maximerobeyns/self_improving_coding_agent](../repos/maximerobeyns/self_improving_coding_agent.md) -- status=distilled, freshness=current
-- [maximilian-winter/llama-cpp-agent](../repos/maximilian-winter/llama-cpp-agent.md) -- status=distilled, freshness=current
-- [maxkle1nz/m1nd](../repos/maxkle1nz/m1nd.md) -- status=distilled, freshness=current
+- [maximilian-winter/llama-cpp-agent](../repos/maximilian-winter/llama-cpp-agent.md) -- status=distilled, freshness=stale
+- [maxkle1nz/m1nd](../repos/maxkle1nz/m1nd.md) -- status=distilled, freshness=stale
 - [maxktz/hitch](../repos/maxktz/hitch.md) -- status=distilled, freshness=current
-- [mayday-wpf/snow-cli](../repos/mayday-wpf/snow-cli.md) -- status=distilled, freshness=current
+- [mayday-wpf/snow-cli](../repos/mayday-wpf/snow-cli.md) -- status=distilled, freshness=stale
 - [mbruhler/claude-orchestration](../repos/mbruhler/claude-orchestration.md) -- status=distilled, freshness=current
 - [mckaywrigley/buildware-ai](../repos/mckaywrigley/buildware-ai.md) -- status=distilled, freshness=current
 - [md-ashraful-pramanik/mapcoder](../repos/md-ashraful-pramanik/mapcoder.md) -- status=distilled, freshness=current

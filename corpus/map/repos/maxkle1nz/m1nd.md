@@ -1,9 +1,9 @@
 # maxkle1nz/m1nd
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: none recorded
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 5e208d6ccdff @ 6b14714f4ee27673
+Latest snapshot: commit 1f8f23d3f809 @ 0690db1a7e3867db
 
 ## Summary (orientation draft, not independently verified)
 

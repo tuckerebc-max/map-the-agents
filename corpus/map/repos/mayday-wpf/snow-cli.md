@@ -1,9 +1,9 @@
 # mayday-wpf/snow-cli
 
-Status: distilled - Freshness: current
+Status: distilled - Freshness: stale
 Catalog classes: agent
 Origins: alltheagents.org-backing - Projects: none
-Latest snapshot: commit 063b72c5c055 @ d502391872fd4362
+Latest snapshot: commit 725940c6103a @ 5d47ba97ab447814
 
 ## Summary (orientation draft, not independently verified)
 

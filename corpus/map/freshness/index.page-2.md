@@ -2,9 +2,6 @@
 
 Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3.md)
 
-- [salt-nlp/swe-chat](../repos/salt-nlp/swe-chat.md) [coverage: complete]
-- [samholt/l2mac](../repos/samholt/l2mac.md) [coverage: partial]
-- [sammwyy/singulary](../repos/sammwyy/singulary.md) [coverage: partial]
 - [sanbuphy/learn-coding-agent](../repos/sanbuphy/learn-coding-agent.md) [coverage: partial]
 - [satomic/gitlab-copilot-coding-agent](../repos/satomic/gitlab-copilot-coding-agent.md) [coverage: partial]
 - [scaleapi/swe-interact](../repos/scaleapi/swe-interact.md) [coverage: complete]
@@ -297,7 +294,7 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [wuke123222/omnicode-agent](../repos/wuke123222/omnicode-agent.md)
 - [xerv-org/swades-agent](../repos/xerv-org/swades-agent.md)
 
-## stale (309)
+## stale (312)
 
 - [agentsmesh/agentsmesh](../repos/agentsmesh/agentsmesh.md) [coverage: partial]
 - [agnusdei1207/opencode-orchestrator](../repos/agnusdei1207/opencode-orchestrator.md) [coverage: partial]
@@ -471,3 +468,6 @@ Page 2 of 3. [First page](index.md) | [Previous](index.md) | [Next](index.page-3
 - [gensyn-ai/codeassist](../repos/gensyn-ai/codeassist.md) [coverage: complete]
 - [gerome-elassaad/codingit](../repos/gerome-elassaad/codingit.md) [coverage: partial]
 - [get-bb/bb](../repos/get-bb/bb.md) [coverage: partial]
+- [get-concord-ai/concord-mcp](../repos/get-concord-ai/concord-mcp.md) [coverage: partial]
+- [get-vix/vix](../repos/get-vix/vix.md) [coverage: complete]
+- [getkimchi/kimchi](../repos/getkimchi/kimchi.md) [coverage: partial]

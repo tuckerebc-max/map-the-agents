@@ -8,7 +8,7 @@ Page 1 of 3. [First page](index.md) | [Next](index.page-2.md)
 
 Current means the dossier matches the latest locally collected snapshot. A lookup does not check upstream HEAD. Freshness does not measure evidence depth; see `coverage` for that.
 
-## current (663)
+## current (660)
 
 - [101dotxyz/gpteam](../repos/101dotxyz/gpteam.md) [coverage: complete]
 - [1jehuang/jcode](../repos/1jehuang/jcode.md) [coverage: partial]
@@ -243,10 +243,7 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [martian56/lumnicode](../repos/martian56/lumnicode.md) [coverage: complete]
 - [mason131928/hashagent](../repos/mason131928/hashagent.md) [coverage: complete]
 - [maximerobeyns/self_improving_coding_agent](../repos/maximerobeyns/self_improving_coding_agent.md) [coverage: complete]
-- [maximilian-winter/llama-cpp-agent](../repos/maximilian-winter/llama-cpp-agent.md) [coverage: partial]
-- [maxkle1nz/m1nd](../repos/maxkle1nz/m1nd.md) [coverage: partial]
 - [maxktz/hitch](../repos/maxktz/hitch.md) [coverage: complete]
-- [mayday-wpf/snow-cli](../repos/mayday-wpf/snow-cli.md) [coverage: partial]
 - [mbruhler/claude-orchestration](../repos/mbruhler/claude-orchestration.md) [coverage: partial]
 - [mckaywrigley/buildware-ai](../repos/mckaywrigley/buildware-ai.md) [coverage: complete]
 - [md-ashraful-pramanik/mapcoder](../repos/md-ashraful-pramanik/mapcoder.md) [coverage: complete]
@@ -437,3 +434,6 @@ Current means the dossier matches the latest locally collected snapshot. A looku
 - [sahil87/fab-kit](../repos/sahil87/fab-kit.md) [coverage: partial]
 - [sahil87/run-kit](../repos/sahil87/run-kit.md) [coverage: partial]
 - [sahithvibudhi/vibe-tree](../repos/sahithvibudhi/vibe-tree.md) [coverage: partial]
+- [salt-nlp/swe-chat](../repos/salt-nlp/swe-chat.md) [coverage: complete]
+- [samholt/l2mac](../repos/samholt/l2mac.md) [coverage: partial]
+- [sammwyy/singulary](../repos/sammwyy/singulary.md) [coverage: partial]
